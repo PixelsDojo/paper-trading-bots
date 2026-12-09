@@ -1,0 +1,56 @@
+name: phantom
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  pass:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    concurrency:
+      group: phantom-pass          # one pass at a time: no overlapping runs, no double-logged trades
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run one paper pass (PAPER ONLY, no secrets used)
+        env:
+          LIVE: "false"   # going live later = add secret SOLANA_PRIVATE_KEY + flip this, with Lizzy's okay
+        run: python3 bots/phantom/phantom_bot.py
+      - name: Commit updated state
+        run: |
+          git config user.name "paper-bot"
+          git config user.email "paper-bot@users.noreply.github.com"
+          git add bots/phantom
+          git diff --cached --quiet && exit 0
+          git commit -m "phantom pass $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((RANDOM % 8 + 3))
+          done
+          exit 1
+  leaderboard:
+    needs: pass
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    concurrency:
+      group: leaderboard
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 leaderboard.py
+      - name: Commit leaderboard
+        run: |
+          git config user.name "paper-bot"
+          git config user.email "paper-bot@users.noreply.github.com"
+          git add leaderboard.md leaderboard.csv
+          git diff --cached --quiet && exit 0
+          git commit -m "leaderboard $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((RANDOM % 8 + 3))
+          done
+          exit 1

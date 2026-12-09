@@ -22,7 +22,7 @@ def hist(bot):
 def evaluate(folder):
     m = json.load(open(os.path.join(folder, "bot.json"))); rp = lambda p: os.path.normpath(os.path.join(folder, p)) if p else None
     st = json.load(open(rp(m["state"]))); pos = st.get("positions", {})
-    eq = st["cash"] + sum(p["qty"] * bid(sym) for sym, p in pos.items())
+    eq = st["equity"] if m.get("equity_from_state") else st["cash"] + sum(p["qty"] * bid(sym) for sym, p in pos.items())  # on-chain bots mark themselves
     sells = fees = 0; wins = 0; tf = rp(m["trades"])
     if tf and os.path.exists(tf):
         for r in csv.DictReader(open(tf)):
