@@ -1,2 +1,3 @@
 time_sast,kills_json
 2026-12-10T01:02:35+02:00,"{""few_holders"": 31, ""no_price"": 27, ""thin_liquidity"": 122, ""top10_concentrated"": 2}"
+2026-12-10T01:12:04+02:00,"{""few_holders"": 11, ""no_price"": 1, ""serial_dev"": 1, ""thin_liquidity"": 32}"
