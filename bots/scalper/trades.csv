@@ -46,3 +46,6 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-09T21:59:40+02:00,BUY,XRPUSDT,2.4,0.8054,0.003789,0,35.7141,breakout >0.8051 vol x2.5 atr 0.25% cost $1.933
 2026-12-09T21:59:41+02:00,BUY,ZECUSDT,0.002,746.75,0.001464,0,34.2191,breakout >747.65 vol x2.2 atr 0.22% cost $1.494
 2026-12-09T21:59:41+02:00,BUY,SUIUSDT,3.3,0.5929,0.001917,0,32.2606,breakout >0.5912 vol x2.1 atr 0.21% cost $1.957
+2026-12-09T22:08:13+02:00,SELL,ZECUSDT,0.002,752.724,0.001475,0.009009,33.7646,take-profit +0.80% (candle replay)
+2026-12-09T22:08:20+02:00,BUY,ONDOUSDT,8.75,0.2285,0.001959,0,31.7633,breakout >0.2282 vol x7.6 atr 0.22% cost $1.999
+2026-12-09T22:08:20+02:00,BUY,LTCUSDT,0.055,35.76,0.001927,0,29.7946,breakout >35.71 vol x3.2 atr 0.24% cost $1.967
