@@ -3,3 +3,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-09T19:33:06+02:00,SELL,Buttcoin-USDC,188.490796,0.00487250,0.00648,-0.08158,10.9184,hard stop -8.2% [jupiter]
 2026-12-09T19:47:34+02:00,BUY,arc-USDC,33.544995,0.02981071,0.00649,,9.9184,momentum 1h=+4.4% 5m=+2.3% 6h=+3.7% volx=2.5 buy=62% rt_cost=1.62% impact=0.35% [jupiter]
 2026-12-09T23:40:16+02:00,BUY,jellyjelly-USDC,22.574267,0.04429823,0.00647,,8.9184,momentum 1h=+4.3% 5m=+0.3% 6h=+7.9% volx=1.9 buy=64% rt_cost=1.12% impact=0.00% [jupiter]
+2026-12-10T01:52:01+02:00,SELL,arc-USDC,33.544995,0.02903581,0.00656,-0.02599,9.8924,max hold 6h [jupiter]
