@@ -1,2 +1,3 @@
 time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-09T18:49:33+02:00,BUY,Buttcoin-USDC,188.490796,0.00530530,0.00654,,10.0000,momentum 1h=+11.9% 5m=+8.6% 6h=+20.4% volx=2.6 buy=78% rt_cost=1.49% impact=0.00% [jupiter]
+2026-12-09T19:33:06+02:00,SELL,Buttcoin-USDC,188.490796,0.00487250,0.00648,-0.08158,10.9184,hard stop -8.2% [jupiter]
