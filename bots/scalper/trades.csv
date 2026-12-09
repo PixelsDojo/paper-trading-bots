@@ -55,3 +55,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-09T22:12:32+02:00,SELL,ONDOUSDT,8.75,0.22724382,0.001949,-0.0149,37.538,stop -0.50% (candle replay)
 2026-12-09T22:12:33+02:00,SELL,LTCUSDT,0.055,35.5634094,0.001917,-0.014657,39.4921,stop -0.50% (candle replay)
 2026-12-09T22:12:37+02:00,BUY,SOLUSDT,0.032,61.66,0.001934,0,37.5171,breakout >61.99 vol x2.9 atr 0.23% cost $1.973
+2026-12-09T22:16:50+02:00,SELL,SOLUSDT,0.032,61.32102415,0.001923,-0.014704,39.4774,stop -0.50% (candle replay)
