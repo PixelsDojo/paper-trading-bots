@@ -42,7 +42,7 @@ def main():
     for f in sorted(glob.glob(os.path.join(HERE, "bots", "*", "bot.json"))):
         try: rows.append(evaluate(os.path.dirname(f)))
         except Exception as e: print(f"[skip {f}: {type(e).__name__}: {e}]")
-    rows.sort(key=lambda r: -r["equity"])
+    rows.sort(key=lambda r: -r["ret"])  # sorted by return % (bots start with different balances)
     ts = dt.datetime.now(TZ).isoformat(timespec="seconds")
     new = not os.path.exists(LB)
     with open(LB, "a", newline="") as fh:
@@ -50,7 +50,7 @@ def main():
         if new: w.writerow(COLS)
         for r in rows:
             w.writerow([ts, r["bot"], round(r["equity"], 5), round(r["ret"], 4), r["trades"], "" if r["win"] is None else round(r["win"], 1), round(r["fees"], 5), round(r["dd"], 4), r["open"]])
-    md = [f"# Paper leaderboard (practice money only)", "", f"Updated {ts} SAST. Equity = cash + open positions at best bid. No real money, no keys.", "",
+    md = [f"# Paper leaderboard (practice money only)", "", f"Updated {ts} SAST. Sorted by return %. Equity = cash + open positions at best bid (on-chain bots: executable sell quote). No real money, no keys.", "",
           "| # | Bot | Equity $ | Return | Closed trades | Win % | Fees $ | Max DD % | Open |", "|---|---|---|---|---|---|---|---|---|"]
     for i, r in enumerate(rows, 1):
         md.append(f"| {i} | {r['title']} | {r['equity']:.4f} | {r['ret']:+.2f}% | {r['trades']} | {'n/a' if r['win'] is None else format(r['win'], '.0f') + '%'} | {r['fees']:.4f} | {r['dd']:.2f} | {r['open']} |")
