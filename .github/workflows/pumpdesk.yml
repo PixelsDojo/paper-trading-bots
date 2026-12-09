@@ -1,0 +1,58 @@
+name: pumpdesk
+on:
+  schedule:
+    - cron: '*/30 * * * *'     # backup only; ticker.yml dispatches it every 10 min
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  pass:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    concurrency:
+      group: pumpdesk-pass          # one pass at a time: no overlapping runs, no double-logged trades
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run one paper pass (PAPER ONLY, no secrets used; polls ~4.5 min)
+        env:
+          LIVE: "false"   # going live later = Lizzy's okay + funded wallet + secret + real swap code (stub refuses today)
+          DESK_PASS_S: "270"
+        run: python3 bots/pumpdesk/pumpdesk_bot.py
+      - name: Commit updated state
+        if: always()
+        run: |
+          git config user.name "paper-bot"
+          git config user.email "paper-bot@users.noreply.github.com"
+          git add bots/pumpdesk
+          git diff --cached --quiet && exit 0
+          git commit -m "pumpdesk pass $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((RANDOM % 8 + 3))
+          done
+          exit 1
+  leaderboard:
+    needs: pass
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    concurrency:
+      group: leaderboard
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 leaderboard.py
+      - name: Commit leaderboard
+        run: |
+          git config user.name "paper-bot"
+          git config user.email "paper-bot@users.noreply.github.com"
+          git add leaderboard.md leaderboard.csv
+          git diff --cached --quiet && exit 0
+          git commit -m "leaderboard $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((RANDOM % 8 + 3))
+          done
+          exit 1

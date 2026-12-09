@@ -11,7 +11,7 @@ import json, os, subprocess, sys, time, urllib.request, urllib.error, datetime a
 REPO = os.environ.get("GITHUB_REPOSITORY", "PixelsDojo/paper-trading-bots")
 API = "https://api.github.com"
 TZ = dt.timezone(dt.timedelta(hours=2))
-BOTS = {"hare": 5 * 60, "phantom": 15 * 60, "degen": 15 * 60, "tortoise": 30 * 60}   # intended intervals (seconds)
+BOTS = {"hare": 5 * 60, "pumpdesk": 10 * 60, "phantom": 15 * 60, "degen": 15 * 60, "tortoise": 30 * 60}   # intended intervals (seconds)
 LOOP_S = 30
 JOB_S = float(os.environ.get("TICKER_JOB_MIN", "330")) * 60     # ~5.5 h, well under the 6 h job limit
 HANDOFF_BEFORE_S = 10 * 60

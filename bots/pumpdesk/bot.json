@@ -1,0 +1,1 @@
+{"name": "pumpdesk", "title": "Desk (bot 5 pumpfun memory)", "start_equity": 11.0, "state": "state.json", "trades": "trades.csv", "equity": "equity.csv", "equity_from_state": true}
