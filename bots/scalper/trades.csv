@@ -40,3 +40,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-09T21:02:58+02:00,SELL,ZECUSDT,0.002,755.424099,0.001481,-0.011321,39.5281,stop -0.50% (candle replay)
 2026-12-09T21:42:16+02:00,BUY,ETHUSDT,0.0013,1483.97,0.001891,0,37.597,breakout >1486.43 vol x3.4 atr 0.24% cost $1.929
 2026-12-09T21:42:17+02:00,BUY,LTCUSDT,0.056,35.55,0.001951,0,35.6043,breakout >35.44 vol x2.4 atr 0.28% cost $1.991
+2026-12-09T21:50:59+02:00,SELL,LTCUSDT,0.056,35.35456387,0.00194,-0.014836,37.5822,stop -0.50% (candle replay)
