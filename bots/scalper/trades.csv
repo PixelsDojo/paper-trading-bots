@@ -32,3 +32,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-09T14:45:33+02:00,SELL,SUIUSDT,3.3,0.59399295,0.001921,-0.001883,35.5652,"lock-stop +0.15% (peak 0.54%, candle replay)"
 2026-12-09T17:48:48+02:00,SELL,LTCUSDT,0.056,35.91504,0.001971,0.012036,37.5745,take-profit +0.80% (candle replay)
 2026-12-09T17:48:49+02:00,SELL,AVAXUSDT,0.34,5.823216,0.00194,0.011848,39.5524,take-profit +0.80% (candle replay)
+2026-12-09T20:05:56+02:00,BUY,LTCUSDT,0.055,35.96,0.001938,0,37.5727,breakout >35.88 vol x3.7 atr 0.14% cost $1.978
