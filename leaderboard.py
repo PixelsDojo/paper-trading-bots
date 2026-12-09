@@ -37,6 +37,19 @@ def evaluate(folder):
     return dict(bot=m["name"], title=m.get("title", m["name"]), equity=eq, ret=(eq / m["start_equity"] - 1) * 100, trades=sells,
                 win=(wins / sells * 100 if sells else None), fees=fees, dd=max_dd(series), open=len(pos))
 
+def ticker_line():
+    """Freshness of the self-ticking dispatcher (ticker_status.json). Alive if heartbeat < 15 min old."""
+    p = os.path.join(HERE, "ticker_status.json")
+    if not os.path.exists(p): return "Ticker: no heartbeat file yet."
+    try:
+        st = json.load(open(p)); hb = st["heartbeat_sast"]
+        age = (dt.datetime.now(TZ) - dt.datetime.fromisoformat(hb)).total_seconds() / 60
+    except Exception: return "Ticker: heartbeat unreadable."
+    line = f"Ticker: {'ALIVE' if age < 15 else 'STALE'} (last heartbeat {hb} SAST, {age:.0f} min ago"
+    ld = st.get("last_dispatch_sast", {})
+    if ld: line += "; last dispatch " + ", ".join(f"{k} {v[11:16]}" for k, v in sorted(ld.items()))
+    return line + ")."
+
 def main():
     rows = []
     for f in sorted(glob.glob(os.path.join(HERE, "bots", "*", "bot.json"))):
@@ -54,6 +67,8 @@ def main():
           "| # | Bot | Equity $ | Return | Closed trades | Win % | Fees $ | Max DD % | Open |", "|---|---|---|---|---|---|---|---|---|"]
     for i, r in enumerate(rows, 1):
         md.append(f"| {i} | {r['title']} | {r['equity']:.4f} | {r['ret']:+.2f}% | {r['trades']} | {'n/a' if r['win'] is None else format(r['win'], '.0f') + '%'} | {r['fees']:.4f} | {r['dd']:.2f} | {r['open']} |")
+    tline = ticker_line()
+    if tline: md += ["", tline]
     open(os.path.join(HERE, "leaderboard.md"), "w").write("\n".join(md) + "\n")
     print(f"PAPER LEADERBOARD  {ts} SAST   (practice money only)")
     hdr = f"{'#':<2} {'bot':<28}{'equity':>10}{'return':>9}{'closed':>8}{'win%':>7}{'fees $':>9}{'maxDD%':>8}{'open':>6}"
