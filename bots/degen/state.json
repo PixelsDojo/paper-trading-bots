@@ -8,22 +8,22 @@
    "entry_px": 0.029810706485423534,
    "cost_usd": 1.0,
    "entry_ts": 1796838454.3340037,
-   "mark": 0.9693486812661455,
+   "mark": 0.9709646096162357,
    "peak": 0.9902484275451271,
-   "last_ok_ts": 1796840204.5985377
+   "last_ok_ts": 1796841072.5908504
   }
  },
  "day": "2026-12-09",
  "day_start_equity": 11.0,
- "day_pnl": -0.11223037456881535,
+ "day_pnl": -0.11061444621872596,
  "halted": false,
  "halt_reason": "",
  "realized_total": -0.0815790558349605,
  "start_equity": 11.0,
- "equity": 10.88777,
+ "equity": 10.889386,
  "cooldowns": {
   "Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump": 1796844786.0147202
  },
- "last_pass_ts": 1796840204.5985377,
+ "last_pass_ts": 1796841072.5908504,
  "mode": "paper"
 }
