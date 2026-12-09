@@ -71,3 +71,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-09T23:44:15+02:00,SELL,ZECUSDT,0.002,755.92135025,0.001482,-0.011329,37.4426,stop -0.50% (candle replay)
 2026-12-09T23:44:16+02:00,SELL,ONDOUSDT,8.67,0.22923283,0.001948,-0.014893,39.4281,stop -0.50% (candle replay)
 2026-12-10T00:19:43+02:00,BUY,ZECUSDT,0.002,765.89,0.001501,0,37.8949,breakout >762.72 vol x2.4 atr 0.14% cost $1.532
+2026-12-10T00:24:06+02:00,BUY,OKBUSDT,0.023,84.3,0.0019,0,35.9541,breakout >83.96 vol x6.1 atr 0.14% cost $1.939
