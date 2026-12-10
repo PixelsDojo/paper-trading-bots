@@ -5,3 +5,4 @@ time_sast,symbol,mint,decision,reason
 2026-12-10T18:56:24+02:00,STAKE,7VFvi7EmxwNWEWNwA4CzAa6CbpFDaFrCc6eDGxDXpump,SKIP,memory has 21/30 records: no memory is not a yes
 2026-12-10T19:17:05+02:00,cursed,28g7TkZXXvMcKM2c1m1cYE4nPhZrwDQtUaFBi1fApump,SKIP,memory has 21/30 records: no memory is not a yes
 2026-12-10T21:19:45+02:00,Massdriver,GMrFn8zBEy6y9UJsWdmbprjCz7Dw5J3kE2RE84Pipump,SKIP,memory has 23/30 records: no memory is not a yes
+2026-12-10T22:25:05+02:00,Artifact,m1M4E94Jdg4bEGh5K2rwX72LdWvweLLFyC5QpXDpump,SKIP,memory has 25/30 records: no memory is not a yes
