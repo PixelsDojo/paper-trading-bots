@@ -8,9 +8,9 @@
    "entry_px": 0.04429822682614678,
    "cost_usd": 1.0,
    "entry_ts": 1796852416.2672312,
-   "mark": 0.9898735788358805,
+   "mark": 0.9919396209019057,
    "peak": 1.015412205373489,
-   "last_ok_ts": 1796862097.8484147
+   "last_ok_ts": 1796862977.4819026
   },
   "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": {
    "sym": "ANSEM",
@@ -19,22 +19,22 @@
    "entry_px": 0.022123833111608277,
    "cost_usd": 1.0,
    "entry_ts": 1796861205.1418414,
-   "mark": 0.9845705788358805,
+   "mark": 0.9775056209019056,
    "peak": 0.9913449164581634,
-   "last_ok_ts": 1796862097.8484147
+   "last_ok_ts": 1796862977.4819026
   }
  },
  "day": "2026-12-10",
  "day_start_equity": 10.900173309083941,
- "day_pnl": -0.03330215706664852,
+ "day_pnl": -0.03830107293459939,
  "halted": false,
  "halt_reason": "",
  "realized_total": -0.10757300565446815,
  "start_equity": 11.0,
- "equity": 10.866871,
+ "equity": 10.861872,
  "cooldowns": {
   "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump": 1796867521.2284229
  },
- "last_pass_ts": 1796862097.8484147,
+ "last_pass_ts": 1796862977.4819026,
  "mode": "paper"
 }
