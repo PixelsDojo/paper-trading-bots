@@ -137,3 +137,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-10T13:11:49+02:00,BUY,ZECUSDT,0.002,802.21,0.001572,0,37.5891,breakout >799.44 vol x7.0 atr 0.20% cost $1.604
 2026-12-10T13:11:50+02:00,BUY,LTCUSDT,0.056,35.52,0.001949,0,35.5981,breakout >35.45 vol x2.7 atr 0.15% cost $1.989
 2026-12-10T13:11:51+02:00,BUY,TAOUSDT,0.013,150.91,0.001923,0,33.6343,breakout >150.85 vol x2.3 atr 0.14% cost $1.962
+2026-12-10T13:16:27+02:00,BUY,HYPEUSDT,0.03,63.637,0.001871,0,31.7233,breakout >63.576 vol x4.4 atr 0.14% cost $1.909
