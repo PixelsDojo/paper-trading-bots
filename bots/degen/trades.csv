@@ -6,3 +6,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-10T01:52:01+02:00,SELL,arc-USDC,33.544995,0.02903581,0.00656,-0.02599,9.8924,max hold 6h [jupiter]
 2026-12-10T02:06:45+02:00,BUY,ANSEM-USDC,45.200124,0.02212383,0.00654,,8.8924,momentum 1h=+7.1% 5m=+2.1% 6h=-4.1% volx=1.9 buy=67% rt_cost=1.52% impact=0.00% [jupiter]
 2026-12-10T03:49:58+02:00,SELL,ANSEM-USDC,45.200124,0.02038143,0.00634,-0.07876,9.8137,hard stop -7.9% [jupiter]
+2026-12-10T05:47:30+02:00,SELL,jellyjelly-USDC,22.574267,0.04420100,0.00639,-0.00219,10.8115,max hold 6h [jupiter]
