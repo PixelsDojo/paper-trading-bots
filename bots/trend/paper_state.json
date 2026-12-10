@@ -1,23 +1,17 @@
 {
- "cash": 37.41725742056268,
+ "cash": 38.44016178092848,
  "positions": {
   "XRPUSDT": {
    "qty": 1.3,
    "entry": 0.79729845,
    "entry_fee": 0.0020315164505999997,
    "time": "2026-12-08T08:02:37+02:00"
-  },
-  "SOLUSDT": {
-   "qty": 0.017,
-   "entry": 60.780375,
-   "entry_fee": 0.0010126010475,
-   "time": "2026-12-09T14:11:36+02:00"
   }
  },
  "day": "2026-12-10",
- "day_pnl": 0.0,
- "consec_losses": 1,
+ "day_pnl": -0.01137461568170002,
+ "consec_losses": 2,
  "halted": false,
  "halt_reason": "",
- "realized_total": -0.02994410193921974
+ "realized_total": -0.041318717620919765
 }
