@@ -1,11 +1,11 @@
 # Desk honesty check (paper)
 
-Rebuilt 2026-12-10T03:17:19+02:00 SAST. Outcome = what the coin did in the 60 min after the desk judged it (dumped = down 50%+ at any point; up2x = up 100%+ at any point).
+Rebuilt 2026-12-10T03:26:54+02:00 SAST. Outcome = what the coin did in the 60 min after the desk judged it (dumped = down 50%+ at any point; up2x = up 100%+ at any point).
 A block (SKIP) is only worth something if the coin really went bad.
 
 | Desk decision | dumped | flat | up2x | total | % up2x |
 |---|---|---|---|---|---|
-| KILL | 72 | 390 | 3 | 465 | 1% |
+| KILL | 73 | 390 | 3 | 466 | 1% |
 | SKIP | 1 | 0 | 0 | 1 | 0% |
 | CLEAR | 0 | 0 | 0 | 0 | 0% |
 | BOUGHT | 0 | 0 | 0 | 0 | 0% |
