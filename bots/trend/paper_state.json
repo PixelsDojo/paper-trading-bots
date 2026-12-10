@@ -8,8 +8,8 @@
    "time": "2026-12-10T19:19:28+02:00"
   }
  },
- "day": "2026-12-10",
- "day_pnl": -0.027364735583299948,
+ "day": "2026-12-11",
+ "day_pnl": 0.0,
  "consec_losses": 3,
  "halted": true,
  "halt_reason": "3 losses in a row",
