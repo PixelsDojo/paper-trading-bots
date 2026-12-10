@@ -148,3 +148,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-10T14:15:05+02:00,SELL,ZECUSDT,0.002,793.48370968,0.001555,-0.011892,39.1491,stop -0.50% (candle replay)
 2026-12-10T14:42:15+02:00,BUY,OKBUSDT,0.024,81.87,0.001926,0,37.1823,breakout >81.62 vol x13.2 atr 0.13% cost $1.965
 2026-12-10T14:42:16+02:00,BUY,LTCUSDT,0.055,35.78,0.001929,0,35.2124,breakout >35.71 vol x4.7 atr 0.13% cost $1.968
+2026-12-10T14:46:55+02:00,BUY,ZECUSDT,0.002,789.02,0.001546,0,33.6329,breakout >792.87 vol x7.2 atr 0.14% cost $1.578
