@@ -12,3 +12,4 @@ time_sast,kills_json
 2026-12-10T04:24:45+02:00,"{""few_holders"": 1, ""no_price"": 1, ""serial_dev"": 1, ""thin_liquidity"": 9}"
 2026-12-10T05:12:59+02:00,"{""dev_holds_big"": 1, ""few_holders"": 13, ""no_price"": 27, ""thin_liquidity"": 107}"
 2026-12-10T05:22:42+02:00,"{""few_holders"": 17, ""no_price"": 14, ""thin_liquidity"": 57}"
+2026-12-10T05:32:18+02:00,"{""few_holders"": 1, ""thin_liquidity"": 4}"
