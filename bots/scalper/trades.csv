@@ -114,3 +114,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-10T05:51:22+02:00,SELL,SUIUSDT,3.3,0.59640315,0.001929,-0.014748,39.2801,stop -0.50% (candle replay)
 2026-12-10T06:00:27+02:00,BUY,OKBUSDT,0.023,83.66,0.001886,0,37.3541,breakout >83.8 vol x4.9 atr 0.16% cost $1.924
 2026-12-10T06:09:36+02:00,BUY,ZECUSDT,0.002,806.23,0.00158,0,35.74,breakout >806.94 vol x4.0 atr 0.19% cost $1.612
+2026-12-10T06:14:09+02:00,SELL,OKBUSDT,0.023,83.20007915,0.001875,-0.014339,37.6517,stop -0.50% (candle replay)
