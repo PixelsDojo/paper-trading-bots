@@ -172,3 +172,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-10T18:57:03+02:00,BUY,AVAXUSDT,0.35,5.696,0.001954,0,35.0971,breakout >5.689 vol x3.0 atr 0.13% cost $1.994
 2026-12-10T19:11:00+02:00,SELL,LTCUSDT,0.055,35.76211,0.001928,-0.00484,37.0621,"lock-stop +0.15% (peak 0.53%, candle replay)"
 2026-12-10T19:18:18+02:00,SELL,AVAXUSDT,0.35,5.699,0.001955,-0.002858,39.0548,time-stop 21m +0.05%
+2026-12-10T19:49:30+02:00,BUY,XRPUSDT,2.5,0.7987,0.003914,0,37.0541,breakout >0.7989 vol x2.8 atr 0.12% cost $1.997
