@@ -1,3 +1,4 @@
 time_sast,symbol,mint,decision,reason
 2026-12-10T00:59:31+02:00,NRLS,aQfFnsFT9f2JmjbeKVbmz2vkEAhaHtctm4TJRAMpump,SKIP,memory has 0/30 records: no memory is not a yes
 2026-12-10T03:06:32+02:00,Gate,Hao1AWAgykUbR1TMdDJ1UNZn8Kdwqqhmxttf6SYT9RTp,SKIP,memory has 2/30 records: no memory is not a yes
+2026-12-10T18:02:54+02:00,PUMPOMEGLE,2cc7Pgq29cPC6F5Beox6sXAYJYQpcWFar6gyoNbnpump,SKIP,memory has 21/30 records: no memory is not a yes
