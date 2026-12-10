@@ -103,3 +103,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-10T04:55:17+02:00,BUY,SUIUSDT,3.3,0.5966,0.001929,0,37.367,breakout >0.5952 vol x3.7 atr 0.12% cost $1.969
 2026-12-10T05:18:03+02:00,SELL,SUIUSDT,3.3,0.5959,0.001927,-0.006167,39.3315,time-stop 23m -0.12%
 2026-12-10T05:18:07+02:00,BUY,OKBUSDT,0.024,83.1,0.001955,0,37.3352,breakout >83 vol x2.8 atr 0.13% cost $1.994
+2026-12-10T05:22:39+02:00,BUY,ONDOUSDT,8.71,0.2295,0.001959,0,35.3342,breakout >0.2289 vol x3.3 atr 0.14% cost $1.999
