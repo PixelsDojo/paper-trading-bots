@@ -125,3 +125,4 @@ time_sast,kills_json
 2026-12-11T07:46:55+02:00,"{""few_holders"": 5, ""no_price"": 6, ""thin_liquidity"": 44}"
 2026-12-11T07:56:40+02:00,"{""few_holders"": 8, ""no_price"": 21, ""thin_liquidity"": 41}"
 2026-12-11T08:06:29+02:00,"{""few_holders"": 6, ""no_price"": 4, ""serial_dev"": 2, ""thin_liquidity"": 42}"
+2026-12-11T08:16:15+02:00,"{""no_price"": 1, ""thin_liquidity"": 4, ""top10_concentrated"": 1}"
