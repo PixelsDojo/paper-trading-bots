@@ -15,3 +15,4 @@ time_sast,symbol,mint,decision,reason
 2026-12-11T05:39:48+02:00,keith,jCuB5YTp3xjaMCGxJ2Yy7APg34QgvQQHQ9yn82Wpump,WATCH,"closest V-28g7Tk (no_clear_pattern, dumped -65% within 60m) match=74 [feature twin]"
 2026-12-11T08:43:50+02:00,Solvicular,HDnUzzTRDT335h9XjzLDR5QtvHGycDE5xEuHMCyHpump,CLEAR-NOBUY,"closest V-Hao1AW (chased_pump, dumped -85% within 60m) match=21 [feature twin]; no entry signal"
 2026-12-11T08:51:35+02:00,DOTSPAD,GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots,WATCH,"closest V-BDuEX2 (chased_pump, dumped -84% within 60m) match=68 [feature twin]"
+2026-12-11T09:42:26+02:00,PUMPBEANS,3XfGBwzVR1oWwEGyusRN2ft7xF9QT7cPZPR8p2A7pump,CLEAR-NOBUY,"closest V-28g7Tk (no_clear_pattern, dumped -65% within 60m) match=19 [feature twin]; no entry signal"
