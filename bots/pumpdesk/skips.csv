@@ -13,3 +13,4 @@ time_sast,symbol,mint,decision,reason
 2026-12-11T04:38:53+02:00,MIM,AH5m9wvA6XUeWPxhGshijXzrSWwpd3r1X7LrHBYzETCH,CLEAR-NOBUY,"closest V-28g7Tk (no_clear_pattern, dumped -65% within 60m) match=59 [feature twin]; no entry signal"
 2026-12-11T04:42:01+02:00,Minechy,38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump,WATCH,"closest T-1796952283 (no_clear_pattern, -0.068 USD, hard stop -6.8%) match=79 [feature twin]"
 2026-12-11T05:39:48+02:00,keith,jCuB5YTp3xjaMCGxJ2Yy7APg34QgvQQHQ9yn82Wpump,WATCH,"closest V-28g7Tk (no_clear_pattern, dumped -65% within 60m) match=74 [feature twin]"
+2026-12-11T08:43:50+02:00,Solvicular,HDnUzzTRDT335h9XjzLDR5QtvHGycDE5xEuHMCyHpump,CLEAR-NOBUY,"closest V-Hao1AW (chased_pump, dumped -85% within 60m) match=21 [feature twin]; no entry signal"
