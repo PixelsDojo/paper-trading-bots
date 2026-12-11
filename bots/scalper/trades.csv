@@ -253,3 +253,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-11T18:48:51+02:00,SELL,ETHUSDT,0.0013,1436.99644235,0.001831,-0.013998,36.696,stop -0.50% (candle replay)
 2026-12-11T18:48:52+02:00,SELL,LTCUSDT,0.052,38.38464,0.001956,0.011945,38.69,take-profit +0.80% (candle replay)
 2026-12-11T19:10:46+02:00,BUY,SUIUSDT,3.4,0.5779,0.001926,0,36.7232,breakout >0.5761 vol x3.2 atr 0.15% cost $1.965
+2026-12-11T19:15:03+02:00,BUY,LTCUSDT,0.05,39.31,0.001926,0,34.7558,breakout >39.34 vol x2.6 atr 0.37% cost $1.966
