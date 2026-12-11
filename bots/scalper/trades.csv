@@ -229,3 +229,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-11T15:10:30+02:00,BUY,LTCUSDT,0.053,37.27,0.001936,0,36.8152,breakout >37.28 vol x2.5 atr 0.20% cost $1.975
 2026-12-11T15:14:40+02:00,SELL,LTCUSDT,0.053,37.06510818,0.001925,-0.01472,38.7778,stop -0.50% (candle replay)
 2026-12-11T16:20:18+02:00,BUY,LTCUSDT,0.053,37.43,0.001944,0,36.792,breakout >37.5 vol x7.9 atr 0.19% cost $1.984
+2026-12-11T16:29:05+02:00,SELL,LTCUSDT,0.053,37.22422857,0.001933,-0.014783,38.763,stop -0.50% (candle replay)
