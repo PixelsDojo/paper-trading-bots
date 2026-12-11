@@ -1,8 +1,8 @@
 {
  "cash": 39.44019925049865,
  "positions": {},
- "day": "2026-12-11",
- "day_pnl": -0.022491911978829774,
+ "day": "2026-12-12",
+ "day_pnl": 0.0,
  "consec_losses": 4,
  "halted": true,
  "halt_reason": "3 losses in a row",
