@@ -1,57 +1,27 @@
 {
- "cash": 9.931776226302887,
- "positions": {
-  "Ej4nWVYrnvS2VmA4Phb4RUsFqUzFJEqwp8rgFh63pump": {
-   "sym": "ABTC",
-   "qty": 31250.284126,
-   "qty_raw": 31250284126,
-   "entry_px": 3.199970905762126e-05,
-   "cost_usd": 1.0,
-   "entry_ts": 1796952314.5635703,
-   "mark": 0.9706492263028866,
-   "peak": 0.9706492263028866,
-   "last_ok_ts": 1796952345.7415578,
-   "dev": "D4JotWpi9PGN5fkU9aBLPD26NNTUrg5kJtHm8Z894Ncy",
-   "f": {
-    "age_min": 12.6,
-    "mcap": 31598.628226834255,
-    "holders": 121,
-    "liq": 10801.88513913542,
-    "top10": 23.7915918709489,
-    "dev_pct": null,
-    "dev_mints": 1,
-    "chg1h": 75.19457922025177,
-    "chg5m": 4.849827494031957,
-    "buy_share5m": 0.5939086294416244,
-    "net_buyers5m": 54,
-    "mint_off": true,
-    "freeze_off": true,
-    "px": 3.1598628226834254e-05,
-    "dev": "D4JotWpi9PGN5fkU9aBLPD26NNTUrg5kJtHm8Z894Ncy"
-   },
-   "why": "desk: clear [closest V-aQfFns (no_clear_pattern, dumped -87% within 60m) match=44 [feature twin]] 5m=+4.8% buy=59% age=12.6m mcap=31599 holders=121 rt"
-  }
- },
+ "cash": 11.44244649422166,
+ "positions": {},
  "day": "2026-12-11",
  "day_start_equity": 11.0,
- "day_pnl": -0.09757454739422577,
+ "day_pnl": 0.4424464942216595,
  "halted": false,
  "halt_reason": "",
- "realized_total": -0.0682237736971133,
+ "realized_total": 0.44244649422165916,
  "start_equity": 11.0,
- "equity": 10.902425,
+ "equity": 11.442446,
  "cooldowns": {
-  "H8NNcvRQxZ8as4dXEVsmMGosauKym66A43nNiGupump": 1796954083.2876675
+  "H8NNcvRQxZ8as4dXEVsmMGosauKym66A43nNiGupump": 1796954083.2876675,
+  "Ej4nWVYrnvS2VmA4Phb4RUsFqUzFJEqwp8rgFh63pump": 1796954625.2458472
  },
- "last_pass_ts": 1796952347.050125,
+ "last_pass_ts": 1796952919.3701046,
  "mode": "paper",
- "loss_streak": 1,
+ "loss_streak": 0,
  "pause_until": 0,
  "last_loss_ids": [],
  "stats": {
   "KILL": {
-   "dumped": 738,
-   "flat": 4761,
+   "dumped": 743,
+   "flat": 4825,
    "up2x": 23
   },
   "SKIP": {
