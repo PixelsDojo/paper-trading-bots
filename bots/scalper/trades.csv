@@ -215,3 +215,5 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-11T10:55:13+02:00,SELL,XRPUSDT,2.5,0.77670645,0.003806,-0.018367,36.8855,stop -0.50% (candle replay)
 2026-12-11T10:55:14+02:00,SELL,AVAXUSDT,0.35,5.57418651,0.001912,-0.014619,38.8345,stop -0.50% (candle replay)
 2026-12-11T11:17:03+02:00,BUY,SOLUSDT,0.035,57.01,0.001955,0,36.8372,breakout >56.87 vol x2.5 atr 0.14% cost $1.995
+2026-12-11T11:21:21+02:00,BUY,WLDUSDT,9.9,0.2002,0.001942,0,34.8533,breakout >0.2003 vol x4.5 atr 0.19% cost $1.982
+2026-12-11T11:21:22+02:00,BUY,LTCUSDT,0.054,36.44,0.001928,0,32.8836,breakout >36.45 vol x3.4 atr 0.15% cost $1.968
