@@ -11,3 +11,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-10T12:53:47+02:00,BUY,TROLL-USDC,47.167111,0.02120121,0.00627,,8.8115,momentum 1h=+4.7% 5m=+0.6% 6h=+2.6% volx=2.8 buy=77% rt_cost=1.65% impact=0.03% [jupiter]
 2026-12-10T16:04:51+02:00,SELL,VINE-USDC,138.379015,0.00692319,0.00633,-0.04198,9.7695,max hold 6h [jupiter]
 2026-12-10T18:59:50+02:00,SELL,TROLL-USDC,47.167111,0.02066600,0.00622,-0.02524,10.7443,max hold 6h [jupiter]
+2026-12-11T07:28:46+02:00,BUY,ACT-USDC,73.897559,0.01353225,0.00606,,9.7443,momentum 1h=+12.7% 5m=+2.4% 6h=+16.3% volx=3.7 buy=64% rt_cost=1.70% impact=0.41% [jupiter]
