@@ -6,3 +6,6 @@ time_sast,symbol,mint,decision,reason
 2026-12-10T19:17:05+02:00,cursed,28g7TkZXXvMcKM2c1m1cYE4nPhZrwDQtUaFBi1fApump,SKIP,memory has 21/30 records: no memory is not a yes
 2026-12-10T21:19:45+02:00,Massdriver,GMrFn8zBEy6y9UJsWdmbprjCz7Dw5J3kE2RE84Pipump,SKIP,memory has 23/30 records: no memory is not a yes
 2026-12-10T22:25:05+02:00,Artifact,m1M4E94Jdg4bEGh5K2rwX72LdWvweLLFyC5QpXDpump,SKIP,memory has 25/30 records: no memory is not a yes
+2026-12-11T03:22:08+02:00,POF,H8NNcvRQxZ8as4dXEVsmMGosauKym66A43nNiGupump,BUY,"desk: clear [closest V-28g7Tk (no_clear_pattern, dumped -65% within 60m) match=44 [feature twin]] 5m=+7.9% buy=68% age=18.1m mcap=12813 holders=66 rt_cost=3.72%"
+2026-12-11T03:24:44+02:00,POF,H8NNcvRQxZ8as4dXEVsmMGosauKym66A43nNiGupump,SELL,hard stop -6.8% pnl=-0.0682
+2026-12-11T03:25:15+02:00,ABTC,Ej4nWVYrnvS2VmA4Phb4RUsFqUzFJEqwp8rgFh63pump,BUY,"desk: clear [closest V-aQfFns (no_clear_pattern, dumped -87% within 60m) match=44 [feature twin]] 5m=+4.8% buy=59% age=12.6m mcap=31599 holders=121 rt_cost=3.96%"

@@ -1,0 +1,4 @@
+time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
+2026-12-11T03:22:08+02:00,BUY,POF-USDC,76931.256597,0.00001300,0.00615,,10.0000,"desk: clear [closest V-28g7Tk (no_clear_pattern, dumped -65% within 60m) match=44 [feature twin]] 5m=+7.9% buy=68% age=18.1m mcap=12813 holders=66 rt_cost=3.72% [jupiter]"
+2026-12-11T03:24:44+02:00,SELL,POF-USDC,76931.256597,0.00001211,0.00615,-0.06822,10.9318,hard stop -6.8% [jupiter]
+2026-12-11T03:25:15+02:00,BUY,ABTC-USDC,31250.284126,0.00003200,0.00615,,9.9318,"desk: clear [closest V-aQfFns (no_clear_pattern, dumped -87% within 60m) match=44 [feature twin]] 5m=+4.8% buy=59% age=12.6m mcap=31599 holders=121 rt_cost=3.96% [jupiter]"
