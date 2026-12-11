@@ -10,3 +10,5 @@ time_sast,symbol,mint,decision,reason
 2026-12-11T03:24:44+02:00,POF,H8NNcvRQxZ8as4dXEVsmMGosauKym66A43nNiGupump,SELL,hard stop -6.8% pnl=-0.0682
 2026-12-11T03:25:15+02:00,ABTC,Ej4nWVYrnvS2VmA4Phb4RUsFqUzFJEqwp8rgFh63pump,BUY,"desk: clear [closest V-aQfFns (no_clear_pattern, dumped -87% within 60m) match=44 [feature twin]] 5m=+4.8% buy=59% age=12.6m mcap=31599 holders=121 rt_cost=3.96%"
 2026-12-11T03:33:46+02:00,ABTC,Ej4nWVYrnvS2VmA4Phb4RUsFqUzFJEqwp8rgFh63pump,SELL,"trailing stop (peak +59.4%, now +51.1%) pnl=+0.5107"
+2026-12-11T04:38:53+02:00,MIM,AH5m9wvA6XUeWPxhGshijXzrSWwpd3r1X7LrHBYzETCH,CLEAR-NOBUY,"closest V-28g7Tk (no_clear_pattern, dumped -65% within 60m) match=59 [feature twin]; no entry signal"
+2026-12-11T04:42:01+02:00,Minechy,38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump,WATCH,"closest T-1796952283 (no_clear_pattern, -0.068 USD, hard stop -6.8%) match=79 [feature twin]"
