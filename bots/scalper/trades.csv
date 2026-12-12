@@ -311,3 +311,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-12T13:10:20+02:00,BUY,OKBUSDT,0.023,85.65,0.001931,0,36.4396,breakout >85.39 vol x4.4 atr 0.13% cost $1.970
 2026-12-12T13:32:05+02:00,SELL,OKBUSDT,0.023,85.75,0.001933,-0.001563,38.4099,time-stop 22m +0.12%
 2026-12-12T14:33:38+02:00,BUY,LTCUSDT,0.051,39.16,0.001957,0,36.4108,breakout >39.02 vol x2.0 atr 0.19% cost $1.997
+2026-12-12T14:37:57+02:00,SELL,LTCUSDT,0.051,38.9447179,0.001946,-0.014883,38.395,stop -0.50% (candle replay)
