@@ -1,22 +1,13 @@
 {
- "cash": 36.36341090041444,
- "positions": {
-  "LTCUSDT": {
-   "qty": 0.05,
-   "entry": 39.69,
-   "entry_fee": 0.00194481,
-   "time": "2026-12-12T18:57:51+02:00",
-   "t0": 1797094671.704456,
-   "peak": 0.0
-  }
- },
+ "cash": 38.33506699325742,
+ "positions": {},
  "day": "2026-12-12",
  "day_start_equity": 38.620951062682416,
- "day_pnl": -0.270981338667978,
- "consec_losses": 24,
+ "day_pnl": -0.2857700558250029,
+ "consec_losses": 25,
  "halted": false,
  "halt_reason": "",
- "realized_total": -1.170144289585593,
+ "realized_total": -1.1849330067426178,
  "start_equity": 39.52,
  "cooldowns": {
   "ZECUSDT": 1797061223.9936767,
@@ -25,7 +16,7 @@
   "BCHUSDT": 1797053673.707892,
   "ETHUSDT": 1797008331.4781182,
   "HYPEUSDT": 1797003620.8633099,
-  "LTCUSDT": 1797088125.857258,
+  "LTCUSDT": 1797095795.5886412,
   "TAOUSDT": 1797012519.0282753,
   "AVAXUSDT": 1797052100.6640918,
   "XRPUSDT": 1797013037.1011267,
