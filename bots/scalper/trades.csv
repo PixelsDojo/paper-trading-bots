@@ -298,3 +298,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-12T07:07:05+02:00,BUY,BCHUSDT,0.01,187.2,0.001835,0,34.6518,breakout >186.9 vol x3.7 atr 0.18% cost $1.872
 2026-12-12T07:24:33+02:00,SELL,LTCUSDT,0.051,38.44746665,0.001922,-0.014693,36.6107,stop -0.50% (candle replay)
 2026-12-12T07:24:33+02:00,SELL,BCHUSDT,0.01,186.170868,0.001824,-0.01395,38.4706,stop -0.50% (candle replay)
+2026-12-12T07:37:46+02:00,BUY,ZECUSDT,0.002,743.09,0.001456,0,36.9829,breakout >742.56 vol x2.5 atr 0.16% cost $1.486
