@@ -316,3 +316,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-12T15:48:30+02:00,BUY,BTWUSDT,0.4,4.5707,0.001792,0,34.5721,breakout >4.6106 vol x2.2 atr 0.43% cost $1.828
 2026-12-12T15:52:45+02:00,SELL,BTWUSDT,0.4,4.54557258,0.001782,-0.013625,36.3885,stop -0.50% (candle replay)
 2026-12-12T15:57:10+02:00,SELL,WLDUSDT,9.9,0.2003,0.001943,-0.011814,38.3696,time-stop 22m -0.40%
+2026-12-12T16:10:27+02:00,BUY,LTCUSDT,0.05,39.29,0.001925,0,36.4031,breakout >39.17 vol x3.1 atr 0.18% cost $1.965
