@@ -3,3 +3,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-12T01:46:46+02:00,SELL,SOLUSDC,0.017509,57.1434,0.00143,-0.00089,10.9991,breakeven-lock stop [jupiter]
 2026-12-13T07:27:09+02:00,BUY,SOLUSDC,0.017130,58.2914,0.00146,,9.9991,trend breakout tp=0.93% sl=0.50% rt_cost=0.29% [jupiter]
 2026-12-13T08:10:49+02:00,SELL,SOLUSDC,0.017130,57.9419,0.00145,-0.00890,10.9902,stop [jupiter]
+2026-12-13T20:08:36+02:00,BUY,SOLUSDC,0.017269,57.8220,0.00144,,9.9902,trend breakout tp=1.01% sl=0.50% rt_cost=0.30% [jupiter]
