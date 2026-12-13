@@ -1,27 +1,17 @@
 {
- "cash": 9.606058328338747,
- "positions": {
-  "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": {
-   "sym": "Punch",
-   "qty": 549.527587,
-   "qty_raw": 549527587,
-   "entry_px": 0.0018197448565944333,
-   "cost_usd": 1.0,
-   "entry_ts": 1797177354.7635164,
-   "mark": 0.9426995557065823,
-   "peak": 0.9884837965434765,
-   "last_ok_ts": 1797178244.0436552
-  }
- },
+ "cash": 10.543866226586628,
+ "positions": {},
  "day": "2026-12-13",
  "day_start_equity": 10.744953566513086,
- "day_pnl": -0.19619568246775643,
+ "day_pnl": -0.2010873399264579,
  "halted": false,
  "halt_reason": "",
- "realized_total": -0.3939416716612527,
+ "realized_total": -0.456133773413372,
  "start_equity": 11.0,
- "equity": 10.548758,
- "cooldowns": {},
- "last_pass_ts": 1797178244.0436552,
+ "equity": 10.543866,
+ "cooldowns": {
+  "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797186336.2533457
+ },
+ "last_pass_ts": 1797179136.2533457,
  "mode": "paper"
 }

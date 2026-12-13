@@ -20,3 +20,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-13T12:19:04+02:00,BUY,GIGA-USDC,682.793190,0.00146457,0.00609,,9.6718,momentum 1h=+4.9% 5m=+2.4% 6h=+3.4% volx=2.6 buy=64% rt_cost=1.55% impact=0.00% [jupiter]
 2026-12-13T13:32:18+02:00,SELL,GIGA-USDC,682.793190,0.00136823,0.00606,-0.06579,10.6061,hard stop -6.6% [jupiter]
 2026-12-13T17:55:54+02:00,BUY,Punch-USDC,549.527587,0.00181974,0.00605,,9.6061,momentum 1h=+13.4% 5m=+0.5% 6h=+1.5% volx=1.9 buy=56% rt_cost=1.76% impact=0.00% [jupiter]
+2026-12-13T18:25:36+02:00,SELL,Punch-USDC,549.527587,0.00170657,0.00604,-0.06219,10.5439,hard stop -6.2% [jupiter]
