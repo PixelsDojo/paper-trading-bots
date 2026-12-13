@@ -347,3 +347,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-13T10:39:21+02:00,BUY,LTCUSDT,0.049,40.55,0.001947,0,36.3226,breakout >40.54 vol x4.0 atr 0.18% cost $1.987
 2026-12-13T10:56:31+02:00,SELL,LTCUSDT,0.049,40.53972,0.001947,-0.004398,38.3071,"lock-stop +0.15% (peak 0.57%, candle replay)"
 2026-12-13T14:42:24+02:00,BUY,LINKUSDT,0.27,7.22,0.00191,0,36.3557,breakout >7.22 vol x6.5 atr 0.19% cost $1.949
+2026-12-13T15:04:16+02:00,SELL,LINKUSDT,0.27,7.19,0.001902,-0.011913,38.2951,time-stop 22m -0.42%
