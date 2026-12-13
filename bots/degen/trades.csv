@@ -17,3 +17,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-12T07:06:30+02:00,SELL,USELESS-USDC,12.907966,0.07800902,0.00609,0.00694,10.6839,max hold 6h [jupiter]
 2026-12-12T23:30:27+02:00,BUY,GIGA-USDC,692.248410,0.00144457,0.00604,,9.6839,momentum 1h=+23.8% 5m=+0.6% 6h=+24.1% volx=5.9 buy=65% rt_cost=1.71% impact=0.08% [jupiter]
 2026-12-13T00:41:31+02:00,SELL,GIGA-USDC,692.248410,0.00142721,0.00605,-0.01202,10.6718,"trailing stop (peak +6.1%, now -1.2%) [jupiter]"
+2026-12-13T12:19:04+02:00,BUY,GIGA-USDC,682.793190,0.00146457,0.00609,,9.6718,momentum 1h=+4.9% 5m=+2.4% 6h=+3.4% volx=2.6 buy=64% rt_cost=1.55% impact=0.00% [jupiter]
