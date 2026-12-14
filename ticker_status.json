@@ -3,13 +3,13 @@
  "chain_started_sast": "2026-12-09T18:10:12+02:00",
  "ticker_run_id": "49290960369",
  "last_dispatch_sast": {
-  "hare": "2026-12-15T01:44:00+02:00",
+  "hare": "2026-12-15T01:52:48+02:00",
   "phantom": "2026-12-15T01:41:49+02:00",
   "tortoise": "2026-12-15T01:40:10+02:00",
-  "degen": "2026-12-15T01:34:40+02:00",
+  "degen": "2026-12-15T01:48:59+02:00",
   "pumpdesk": "2026-12-15T01:47:16+02:00"
  },
- "heartbeat_sast": "2026-12-15T01:47:49+02:00",
- "job_elapsed_min": 323.3,
+ "heartbeat_sast": "2026-12-15T01:54:26+02:00",
+ "job_elapsed_min": 329.9,
  "handoff_queued": true
 }
