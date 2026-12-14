@@ -21,3 +21,5 @@ time_sast,symbol,mint,decision,reason
 2026-12-14T09:50:37+02:00,SAT,5A6PhLvYxUBMnHmcwp8RCLcJraoxTBhE3q9pFgraETCH,SKIP,"closest V-GMrFn8 (thin_holders, dumped -71% within 60m) match=82 [feature twin]"
 2026-12-14T10:38:57+02:00,DEARAI,AfAo1xCWemStArVvrA4xtvQxjUShXJpjBifFBimPETCH,CLEAR-NOBUY,"closest V-HDnUzz (sellers_in_control, dumped -74% within 60m) match=32 [feature twin]; no entry signal"
 2026-12-14T10:41:59+02:00,DEARAI,CJ7nytsRszcZvfqUSJTBse5y63yUBc7EWu3jjcJHETCH,WATCH,"closest T-1796952283 (no_clear_pattern, -0.068 USD, hard stop -6.8%) match=71 [feature twin]"
+2026-12-14T10:56:52+02:00,LUDO,9u38nWmdmNcCx69P19yrTansgsuALjvXD4x9pRuXpump,WATCH,"closest V-28g7Tk (no_clear_pattern, dumped -65% within 60m) match=62 [feature twin]"
+2026-12-14T10:56:52+02:00,HEARTWOOF,5LxS6swEdeT37xJzhFtjVeiKMQmCG3jhL7fbQAWdpump,SKIP,"closest V-GMrFn8 (thin_holders, dumped -71% within 60m) match=87 [feature twin]"
