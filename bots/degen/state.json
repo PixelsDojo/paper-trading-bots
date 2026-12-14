@@ -1,17 +1,27 @@
 {
- "cash": 10.500337100147922,
- "positions": {},
+ "cash": 9.500337100147922,
+ "positions": {
+  "Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump": {
+   "sym": "HODL",
+   "qty": 411.8722,
+   "qty_raw": 411872200,
+   "entry_px": 0.002427937598119028,
+   "cost_usd": 1.0,
+   "entry_ts": 1797290404.8949523,
+   "mark": 0.9812728618077158,
+   "peak": 0.9812728618077158,
+   "last_ok_ts": 1797290404.8949523
+  }
+ },
  "day": "2026-12-15",
  "day_start_equity": 10.500337100147922,
- "day_pnl": 0.0,
+ "day_pnl": -0.018727138192284443,
  "halted": false,
  "halt_reason": "",
  "realized_total": -0.4996628998520769,
  "start_equity": 11.0,
- "equity": 10.500337,
- "cooldowns": {
-  "63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9": 1797289683.1330228
- },
- "last_pass_ts": 1797289512.2461905,
+ "equity": 10.48161,
+ "cooldowns": {},
+ "last_pass_ts": 1797290404.8949523,
  "mode": "paper"
 }
