@@ -1,27 +1,17 @@
 {
- "cash": 9.624289474774852,
- "positions": {
-  "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN": {
-   "sym": "TRUMP",
-   "qty": 1.21,
-   "qty_raw": 1210000,
-   "entry_px": 0.8264462809917356,
-   "cost_usd": 1.0,
-   "entry_ts": 1797244673.1810954,
-   "mark": 0.9407924285890394,
-   "peak": 1.0234802731832293,
-   "last_ok_ts": 1797263936.2693813
-  }
- },
+ "cash": 10.56164831169702,
+ "positions": {},
  "day": "2026-12-14",
  "day_start_equity": 10.543866226586628,
- "day_pnl": 0.021215676777263326,
+ "day_pnl": 0.017782085110392032,
  "halted": false,
  "halt_reason": "",
- "realized_total": -0.37571052522514814,
+ "realized_total": -0.4383516883029789,
  "start_equity": 11.0,
- "equity": 10.565082,
- "cooldowns": {},
- "last_pass_ts": 1797263936.2693813,
+ "equity": 10.561648,
+ "cooldowns": {
+  "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN": 1797272023.5764322
+ },
+ "last_pass_ts": 1797264823.5764322,
  "mode": "paper"
 }

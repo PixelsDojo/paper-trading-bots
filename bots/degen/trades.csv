@@ -26,3 +26,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-14T06:03:42+02:00,SELL,GIGA-USDC,771.085320,0.00133185,0.00606,0.02697,9.5708,max hold 6h [jupiter]
 2026-12-14T08:43:45+02:00,SELL,ACT-USDC,98.762488,0.01066649,0.00610,0.05345,10.6243,"trailing stop (peak +11.0%, now +5.3%) [jupiter]"
 2026-12-14T12:37:53+02:00,BUY,TRUMP-USDC,1.210000,0.82644628,0.00602,,9.6243,momentum 1h=+5.0% 5m=+1.1% 6h=+8.8% volx=3.6 buy=56% rt_cost=1.22% impact=0.00% [jupiter]
+2026-12-14T18:13:43+02:00,SELL,TRUMP-USDC,1.210000,0.77467672,0.00605,-0.06264,10.5616,hard stop -6.3% [jupiter]
