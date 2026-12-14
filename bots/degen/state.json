@@ -1,27 +1,17 @@
 {
- "cash": 9.570839890573895,
- "positions": {
-  "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": {
-   "sym": "ACT",
-   "qty": 98.762488,
-   "qty_raw": 98762488,
-   "entry_px": 0.010125301825122104,
-   "cost_usd": 1.0,
-   "entry_ts": 1797216665.1488323,
-   "mark": 1.0943553502944579,
-   "peak": 1.1098273344844407,
-   "last_ok_ts": 1797229749.8211772
-  }
- },
+ "cash": 10.624289474774852,
+ "positions": {},
  "day": "2026-12-14",
  "day_start_equity": 10.543866226586628,
- "day_pnl": 0.12132901428172538,
+ "day_pnl": 0.08042324818822344,
  "halted": false,
  "halt_reason": "",
- "realized_total": -0.42916010942610494,
+ "realized_total": -0.37571052522514814,
  "start_equity": 11.0,
- "equity": 10.665195,
- "cooldowns": {},
- "last_pass_ts": 1797229749.8211772,
+ "equity": 10.624289,
+ "cooldowns": {
+  "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": 1797237824.983068
+ },
+ "last_pass_ts": 1797230624.983068,
  "mode": "paper"
 }
