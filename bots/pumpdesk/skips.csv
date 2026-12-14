@@ -26,3 +26,4 @@ time_sast,symbol,mint,decision,reason
 2026-12-14T14:52:49+02:00,MONO,C69Trh2PsDqoBdRzwD8aoZ3naLQvPco81YtunqgKpump,WATCH,"closest V-aQfFns (no_clear_pattern, dumped -87% within 60m) match=73 [feature twin]"
 2026-12-14T15:55:37+02:00,q-proof,5taXap3NKj5Yiwi1rVuMhv8FoiWu7HJdEBBoxHhLpump,WATCH,"closest V-28g7Tk (no_clear_pattern, dumped -65% within 60m) match=61 [feature twin]"
 2026-12-14T15:55:37+02:00,GBOX,GmznRMK6rSVuxhusVuANSZFzWxmTiaqASdc89pM6pump,WATCH,"closest V-28g7Tk (no_clear_pattern, dumped -65% within 60m) match=66 [feature twin]"
+2026-12-14T16:05:01+02:00,Blackball,CKoxbumpCdLURg5xFo2erTvHjwhnvxwypbEogkDHpump,SKIP,"closest V-BDuEX2 (chased_pump, dumped -84% within 60m) match=80 [feature twin]"
