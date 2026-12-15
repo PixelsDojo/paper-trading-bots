@@ -1,22 +1,13 @@
 {
- "cash": 35.97213311362346,
- "positions": {
-  "AVAXUSDT": {
-   "qty": 0.36,
-   "entry": 5.545,
-   "entry_fee": 0.001956276,
-   "time": "2026-12-15T04:09:04+02:00",
-   "t0": 1797300544.7908123,
-   "peak": 0.0
-  }
- },
+ "cash": 37.955947068823455,
+ "positions": {},
  "day": "2026-12-15",
  "day_start_equity": 37.98908405132023,
- "day_pnl": -0.018794661696776443,
- "consec_losses": 2,
+ "day_pnl": -0.03313698249677641,
+ "consec_losses": 3,
  "halted": false,
  "halt_reason": "",
- "realized_total": -1.5497106103765814,
+ "realized_total": -1.5640529311765814,
  "start_equity": 39.52,
  "cooldowns": {
   "ZECUSDT": 1797266083.4937456,
@@ -27,7 +18,7 @@
   "HYPEUSDT": 1797277154.1143165,
   "LTCUSDT": 1797295139.0443742,
   "TAOUSDT": 1797277671.1710389,
-  "AVAXUSDT": 1797296429.5746164,
+  "AVAXUSDT": 1797301913.4002888,
   "XRPUSDT": 1797261874.4409888,
   "ONDOUSDT": 1796890951.206666,
   "OKBUSDT": 1797075725.5434403,
