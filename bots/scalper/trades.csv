@@ -537,3 +537,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-15T21:19:54+02:00,BUY,HYPEUSDT,0.03,64.661,0.001901,0,27.9235,breakout >64.616 vol x2.7 atr 0.13% cost $1.940
 2026-12-15T21:24:37+02:00,SELL,TAOUSDT,0.013,146.26683,0.001863,-0.004289,29.8231,"lock-stop +0.15% (peak 0.72%, candle replay)"
 2026-12-15T21:24:47+02:00,BUY,SOLUSDT,0.035,56.38,0.001934,0,27.8479,breakout >56.23 vol x2.5 atr 0.13% cost $1.973
+2026-12-15T21:28:52+02:00,SELL,ZECUSDT,0.003,630.77616,0.001854,0.011324,29.7383,take-profit +0.80% (candle replay)
