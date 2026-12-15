@@ -40,3 +40,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-15T19:22:52+02:00,BUY,jellyjelly-USDC,17.254837,0.05795476,0.00581,,7.4631,momentum 1h=+5.6% 5m=+1.2% 6h=+28.8% volx=2.2 buy=57% rt_cost=1.30% impact=0.00% [jupiter]
 2026-12-15T20:20:51+02:00,SELL,HODL-USDC,192.185175,0.00487492,0.00589,-0.06311,8.4000,hard stop -6.3% [jupiter]
 2026-12-15T20:20:51+02:00,SELL,jellyjelly-USDC,17.254837,0.05406408,0.00589,-0.06713,9.3329,hard stop -6.7% [jupiter]
+2026-12-15T20:49:51+02:00,SELL,neet-USDC,51.206676,0.01861203,0.00585,-0.04694,10.2859,max hold 6h [jupiter]
