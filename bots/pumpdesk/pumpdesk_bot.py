@@ -222,7 +222,7 @@ def main():
             if "ev" in v:                                   # already evaluated: track price path for the outcome
                 px = f["px"] if f else None
                 v["miss"] = 0 if px else v.get("miss", 0) + 1
-                if px: v["lo"] = min(v.get("lo", px), px); v["hi"] = max(v.get("hi", px), px); v["last"] = px
+                if px: v["lo"] = min(v.get("lo") or px, px); v["hi"] = max(v.get("hi") or px, px); v["last"] = px
                 if t_unix - v["ev_ts"] >= CFG["horizon_s"] or v["miss"] >= 3:
                     last = v.get("last") if v["miss"] < 3 else 0
                     cat = outcome_cat(v["ev"]["px"], v.get("lo"), v.get("hi"), last)
