@@ -445,3 +445,5 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-15T09:06:20+02:00,BUY,SOLUSDT,0.036,55.12,0.001945,0,35.8851,breakout >55 vol x6.6 atr 0.16% cost $1.984
 2026-12-15T09:06:21+02:00,BUY,SUIUSDT,3.7,0.5374,0.001949,0,33.8948,breakout >0.5378 vol x4.4 atr 0.15% cost $1.988
 2026-12-15T09:06:22+02:00,BUY,AVAXUSDT,0.36,5.475,0.001932,0,31.9218,breakout >5.472 vol x2.8 atr 0.16% cost $1.971
+2026-12-15T09:15:06+02:00,BUY,TAOUSDT,0.013,144.11,0.001836,0,30.0466,breakout >143.76 vol x2.5 atr 0.20% cost $1.873
+2026-12-15T09:15:07+02:00,BUY,ZECUSDT,0.003,631.59,0.001857,0,28.1499,breakout >631.25 vol x2.4 atr 0.18% cost $1.895
