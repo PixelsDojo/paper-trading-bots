@@ -33,3 +33,5 @@ time_sast,symbol,mint,decision,reason
 2026-12-15T12:17:07+02:00,Benchpad,4oZa5VFsMhF35anjtMP9ygfjhqGasovwTmidDmTDpump,WATCH,"closest V-CKoxbu (chased_pump, dumped -75% within 60m) match=68 [feature twin]"
 2026-12-15T13:22:33+02:00,Loudr,2AApKXY3mNpn3NFpKXuB1sZLbEMTYyKjVNZSK3kuduRu,WATCH,"closest T-1796952283 (no_clear_pattern, -0.068 USD, hard stop -6.8%) match=65 [feature twin]"
 2026-12-15T13:23:03+02:00,Loudr,2AApKXY3mNpn3NFpKXuB1sZLbEMTYyKjVNZSK3kuduRu,CLEAR-NOBUY,"closest V-28g7Tk (no_clear_pattern, dumped -65% within 60m) match=50 [feature twin]; no entry signal"
+2026-12-15T16:32:27+02:00,ELIE,GEqFkYyYKWxSRdJ5zGQNS5uabaofXk94RAExr6Qvpump,SKIP,"closest V-GMrFn8 (thin_holders, dumped -71% within 60m) match=83 [feature twin]"
+2026-12-15T16:34:28+02:00,ETHY,4zTzKB51ujy1EJyqMePjmgJ2gipN39etvXt32a2vpump,CLEAR-NOBUY,"closest V-28g7Tk (no_clear_pattern, dumped -65% within 60m) match=56 [feature twin]; no entry signal"
