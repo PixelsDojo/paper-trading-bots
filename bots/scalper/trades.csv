@@ -464,3 +464,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-15T11:16:57+02:00,SELL,TAOUSDT,0.013,145.677125,0.001856,-0.00414,37.813,"lock-stop +0.15% (peak 0.58%, candle replay)"
 2026-12-15T11:21:20+02:00,BUY,SUIUSDT,3.6,0.542,0.001912,0,35.8599,breakout >0.5436 vol x5.4 atr 0.15% cost $1.951
 2026-12-15T11:34:30+02:00,BUY,TAOUSDT,0.013,146.91,0.001872,0,33.9482,breakout >147.46 vol x2.2 atr 0.19% cost $1.910
+2026-12-15T11:43:10+02:00,SELL,SUIUSDT,3.6,0.5419,0.001912,-0.004184,35.8971,time-stop 22m -0.02%
