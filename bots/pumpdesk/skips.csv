@@ -31,3 +31,5 @@ time_sast,symbol,mint,decision,reason
 2026-12-15T07:06:47+02:00,LUCI,r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump,BUY,"desk: clear [closest V-aQfFns (no_clear_pattern, dumped -87% within 60m) match=56 [feature twin]] 5m=+64.1% buy=59% age=9.7m mcap=21089 holders=463 rt_cost=3.67%"
 2026-12-15T07:16:30+02:00,LUCI,r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump,SELL,"trailing stop (peak +80.0%, now +8.8%) pnl=+0.0883"
 2026-12-15T12:17:07+02:00,Benchpad,4oZa5VFsMhF35anjtMP9ygfjhqGasovwTmidDmTDpump,WATCH,"closest V-CKoxbu (chased_pump, dumped -75% within 60m) match=68 [feature twin]"
+2026-12-15T13:22:33+02:00,Loudr,2AApKXY3mNpn3NFpKXuB1sZLbEMTYyKjVNZSK3kuduRu,WATCH,"closest T-1796952283 (no_clear_pattern, -0.068 USD, hard stop -6.8%) match=65 [feature twin]"
+2026-12-15T13:23:03+02:00,Loudr,2AApKXY3mNpn3NFpKXuB1sZLbEMTYyKjVNZSK3kuduRu,CLEAR-NOBUY,"closest V-28g7Tk (no_clear_pattern, dumped -65% within 60m) match=50 [feature twin]; no entry signal"
