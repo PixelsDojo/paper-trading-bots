@@ -30,3 +30,4 @@ time_sast,symbol,mint,decision,reason
 2026-12-14T22:33:47+02:00,PEP,GLm3kpRqrFZ7iCjadFuqQfN9LtcXLxSu1JK9mSznpump,WATCH,"closest V-GMrFn8 (thin_holders, dumped -71% within 60m) match=69 [feature twin]"
 2026-12-15T07:06:47+02:00,LUCI,r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump,BUY,"desk: clear [closest V-aQfFns (no_clear_pattern, dumped -87% within 60m) match=56 [feature twin]] 5m=+64.1% buy=59% age=9.7m mcap=21089 holders=463 rt_cost=3.67%"
 2026-12-15T07:16:30+02:00,LUCI,r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump,SELL,"trailing stop (peak +80.0%, now +8.8%) pnl=+0.0883"
+2026-12-15T12:17:07+02:00,Benchpad,4oZa5VFsMhF35anjtMP9ygfjhqGasovwTmidDmTDpump,WATCH,"closest V-CKoxbu (chased_pump, dumped -75% within 60m) match=68 [feature twin]"
