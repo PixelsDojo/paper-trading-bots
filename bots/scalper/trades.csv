@@ -437,3 +437,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-15T07:08:00+02:00,SELL,ZECUSDT,0.003,635.82193,0.001869,-0.001991,36.0232,"lock-stop +0.15% (peak 0.53%, candle replay)"
 2026-12-15T07:12:12+02:00,SELL,TAOUSDT,0.013,145.50566078,0.001854,-0.014174,37.9129,stop -0.50% (candle replay)
 2026-12-15T07:47:14+02:00,BUY,LTCUSDT,0.051,39.21,0.00196,0,35.9113,breakout >39.14 vol x4.9 atr 0.20% cost $2.000
+2026-12-15T08:09:06+02:00,SELL,LTCUSDT,0.051,39.05,0.001952,-0.012071,37.9008,time-stop 22m -0.41%
