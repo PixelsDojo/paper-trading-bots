@@ -31,3 +31,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-14T23:08:03+02:00,SELL,GIGA-USDC,781.292150,0.00120146,0.00591,-0.06131,10.5003,hard stop -6.1% [jupiter]
 2026-12-15T01:20:05+02:00,BUY,HODL-USDC,411.872200,0.00242794,0.00582,,9.5003,momentum 1h=+19.8% 5m=+1.5% 6h=+8.9% volx=3.3 buy=59% rt_cost=2.45% impact=0.19% [jupiter]
 2026-12-15T02:32:41+02:00,SELL,HODL-USDC,411.872200,0.00225566,0.00587,-0.07095,10.4294,hard stop -7.1% [jupiter]
+2026-12-15T11:18:02+02:00,BUY,USELESS-USDC,12.460288,0.08025497,0.00585,,9.4294,momentum 1h=+6.6% 5m=+1.2% 6h=+2.8% volx=1.9 buy=70% rt_cost=1.30% impact=0.00% [jupiter]
