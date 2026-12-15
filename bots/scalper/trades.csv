@@ -489,3 +489,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-15T14:38:47+02:00,BUY,SUIUSDT,3.6,0.5517,0.001946,0,31.9704,breakout >0.5487 vol x3.7 atr 0.24% cost $1.986
 2026-12-15T14:47:17+02:00,SELL,HYPEUSDT,0.03,61.7541075,0.001816,-0.00533,33.8212,"lock-stop +0.15% (peak 0.63%, candle replay)"
 2026-12-15T14:56:03+02:00,SELL,ETHUSDT,0.0014,1404.97,0.001928,-0.003603,35.7862,time-stop 22m +0.01%
+2026-12-15T15:00:27+02:00,SELL,SUIUSDT,3.6,0.55082445,0.001943,-0.007042,37.7672,"lock-stop +0.15% (peak 0.51%, candle replay)"
