@@ -37,3 +37,4 @@ time_sast,symbol,mint,decision,reason
 2026-12-15T16:34:28+02:00,ETHY,4zTzKB51ujy1EJyqMePjmgJ2gipN39etvXt32a2vpump,CLEAR-NOBUY,"closest V-28g7Tk (no_clear_pattern, dumped -65% within 60m) match=56 [feature twin]; no entry signal"
 2026-12-15T17:38:09+02:00,TrenchWorld,HbAXfijC1radeosfLzJaQEjoNi7vfVtEoDbCqxmwLbnt,WATCH,"closest V-28g7Tk (no_clear_pattern, dumped -65% within 60m) match=70 [feature twin]"
 2026-12-15T23:14:59+02:00,Teslacat,Au2CH8qxmhUi57qYnU9q3YymuXQbTV7kLyTLv5Aipump,WATCH,"closest V-HDnUzz (sellers_in_control, dumped -74% within 60m) match=64 [feature twin]"
+2026-12-16T00:04:17+02:00,ME,CcPxz7TweAsLgQTPjQhAnRwrHmQJ7GhUs7yibpvspump,CLEAR-NOBUY,"closest V-28g7Tk (no_clear_pattern, dumped -65% within 60m) match=56 [feature twin]; no entry signal"
