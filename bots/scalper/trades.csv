@@ -642,3 +642,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-16T14:35:32+02:00,SELL,ZECUSDT,0.003,619.50842583,0.001821,-0.001786,33.1229,"lock-stop +0.15% (peak 0.63%, candle replay)"
 2026-12-16T14:35:33+02:00,SELL,XRPUSDT,2.7,0.73683555,0.003899,-0.005809,35.1084,"lock-stop +0.15% (peak 0.50%, candle replay)"
 2026-12-16T14:35:37+02:00,BUY,HYPEUSDT,0.03,63.997,0.001882,0,33.1866,breakout >64.026 vol x2.4 atr 0.14% cost $1.920
+2026-12-16T14:48:32+02:00,SELL,HYPEUSDT,0.03,63.64517649,0.001871,-0.014307,35.0941,stop -0.50% (candle replay)
