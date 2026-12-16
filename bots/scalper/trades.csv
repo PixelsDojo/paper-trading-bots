@@ -639,3 +639,6 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-16T14:31:21+02:00,BUY,SOLUSDT,0.036,55.37,0.001953,0,35.116,breakout >55.42 vol x5.0 atr 0.15% cost $1.993
 2026-12-16T14:31:21+02:00,BUY,ZECUSDT,0.003,618.89,0.00182,0,33.2575,breakout >617.88 vol x4.7 atr 0.14% cost $1.857
 2026-12-16T14:31:22+02:00,BUY,XRPUSDT,2.7,0.7361,0.003895,0,31.2662,breakout >0.7376 vol x2.4 atr 0.14% cost $1.987
+2026-12-16T14:35:32+02:00,SELL,ZECUSDT,0.003,619.50842583,0.001821,-0.001786,33.1229,"lock-stop +0.15% (peak 0.63%, candle replay)"
+2026-12-16T14:35:33+02:00,SELL,XRPUSDT,2.7,0.73683555,0.003899,-0.005809,35.1084,"lock-stop +0.15% (peak 0.50%, candle replay)"
+2026-12-16T14:35:37+02:00,BUY,HYPEUSDT,0.03,63.997,0.001882,0,33.1866,breakout >64.026 vol x2.4 atr 0.14% cost $1.920
