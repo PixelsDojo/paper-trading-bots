@@ -676,3 +676,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-16T20:56:06+02:00,SELL,SUIUSDT,3.8,0.528192,0.001967,0.012011,33.006,take-profit +0.80% (candle replay)
 2026-12-16T20:56:12+02:00,BUY,TAOUSDT,0.013,150.31,0.001915,0,31.05,breakout >150.14 vol x4.7 atr 0.27% cost $1.954
 2026-12-16T20:56:13+02:00,BUY,AVAXUSDT,0.35,5.58,0.001914,0,29.0951,breakout >5.576 vol x2.1 atr 0.22% cost $1.953
+2026-12-16T21:00:26+02:00,SELL,XRPUSDT,2.7,0.7260368,0.003842,-0.005962,31.0516,"lock-stop +0.15% (peak 0.77%, candle replay)"
