@@ -1,15 +1,27 @@
 {
- "cash": 10.17719684116705,
- "positions": {},
+ "cash": 9.17719684116705,
+ "positions": {
+  "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk": {
+   "sym": "USELESS",
+   "qty": 11.668777,
+   "qty_raw": 11668777,
+   "entry_px": 0.0856987840285233,
+   "cost_usd": 1.0,
+   "entry_ts": 1797452879.6443086,
+   "mark": 0.9943216873495861,
+   "peak": 0.9943216873495861,
+   "last_ok_ts": 1797452879.6443086
+  }
+ },
  "day": "2026-12-16",
  "day_start_equity": 10.285942498942319,
- "day_pnl": -0.10874565777526968,
+ "day_pnl": -0.11442397042568331,
  "halted": false,
  "halt_reason": "",
  "realized_total": -0.82280315883295,
  "start_equity": 11.0,
- "equity": 10.177197,
+ "equity": 10.171519,
  "cooldowns": {},
- "last_pass_ts": 1797452003.055596,
+ "last_pass_ts": 1797452879.6443086,
  "mode": "paper"
 }
