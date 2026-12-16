@@ -583,3 +583,5 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-16T04:39:35+02:00,BUY,LTCUSDT,0.047,42.55,0.00196,0,35.4018,breakout >42.41 vol x3.0 atr 0.31% cost $2.000
 2026-12-16T04:39:35+02:00,BUY,AVAXUSDT,0.35,5.582,0.001915,0,33.4462,breakout >5.564 vol x2.6 atr 0.16% cost $1.954
 2026-12-16T04:39:36+02:00,BUY,LINKUSDT,0.28,7.03,0.001929,0,31.4759,breakout >7 vol x2.5 atr 0.26% cost $1.968
+2026-12-16T04:43:48+02:00,BUY,ETHUSDT,0.0014,1398.11,0.001918,0,29.5166,breakout >1396.57 vol x2.7 atr 0.12% cost $1.957
+2026-12-16T04:43:49+02:00,BUY,ZECUSDT,0.003,629.97,0.001852,0,27.6249,breakout >628.48 vol x2.6 atr 0.13% cost $1.890
