@@ -687,3 +687,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-16T22:11:08+02:00,SELL,AVAXUSDT,0.35,5.575211,0.001912,-0.005853,31.1047,"lock-stop +0.15% (peak 0.54%, candle replay)"
 2026-12-16T22:15:42+02:00,SELL,SUIUSDT,3.7,0.5274,0.001912,-0.000491,33.0542,time-stop 23m +0.17%
 2026-12-16T22:20:12+02:00,BUY,HYPEUSDT,0.03,63.517,0.001867,0,31.1468,breakout >63.426 vol x2.7 atr 0.15% cost $1.906
+2026-12-16T22:24:34+02:00,SELL,ZECUSDT,0.003,634.12462908,0.001864,-0.014255,33.0473,stop -0.50% (candle replay)
