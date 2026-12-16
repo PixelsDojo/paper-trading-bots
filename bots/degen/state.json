@@ -1,5 +1,5 @@
 {
- "cash": 9.285942498942319,
+ "cash": 8.285942498942319,
  "positions": {
   "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump": {
    "sym": "Fartcoin",
@@ -8,20 +8,31 @@
    "entry_px": 0.06191728865678987,
    "cost_usd": 1.0,
    "entry_ts": 1797391823.8910017,
-   "mark": 0.9608759568294152,
+   "mark": 0.960032874592491,
    "peak": 0.992163899946414,
-   "last_ok_ts": 1797408570.933794
+   "last_ok_ts": 1797409439.1586018
+  },
+  "Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump": {
+   "sym": "HODL",
+   "qty": 251.223776,
+   "qty_raw": 251223776,
+   "entry_px": 0.00398051496527144,
+   "cost_usd": 1.0,
+   "entry_ts": 1797409439.1586018,
+   "mark": 0.9851928745924909,
+   "peak": 0.9851928745924909,
+   "last_ok_ts": 1797409439.1586018
   }
  },
  "day": "2026-12-16",
  "day_start_equity": 10.285942498942319,
- "day_pnl": -0.0391240431705846,
+ "day_pnl": -0.05477425081501863,
  "halted": false,
  "halt_reason": "",
  "realized_total": -0.7140575010576805,
  "start_equity": 11.0,
- "equity": 10.246818,
+ "equity": 10.231168,
  "cooldowns": {},
- "last_pass_ts": 1797408570.933794,
+ "last_pass_ts": 1797409439.1586018,
  "mode": "paper"
 }
