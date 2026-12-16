@@ -43,3 +43,5 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-15T20:49:51+02:00,SELL,neet-USDC,51.206676,0.01861203,0.00585,-0.04694,10.2859,max hold 6h [jupiter]
 2026-12-16T05:30:24+02:00,BUY,Fartcoin-USDC,16.150578,0.06191729,0.00584,,9.2859,momentum 1h=+4.7% 5m=+0.3% 6h=+7.0% volx=2.2 buy=69% rt_cost=1.37% impact=0.17% [jupiter]
 2026-12-16T10:23:59+02:00,BUY,HODL-USDC,251.223776,0.00398051,0.00584,,8.2859,momentum 1h=+5.5% 5m=+0.5% 6h=+1.5% volx=3.2 buy=79% rt_cost=2.06% impact=0.00% [jupiter]
+2026-12-16T11:36:49+02:00,SELL,Fartcoin-USDC,16.150578,0.05910653,0.00580,-0.04540,9.2405,max hold 6h [jupiter]
+2026-12-16T11:36:49+02:00,BUY,Ban-USDC,21.678883,0.04612784,0.00580,,8.2405,momentum 1h=+4.7% 5m=+6.1% 6h=+2.3% volx=3.2 buy=62% rt_cost=1.66% impact=0.36% [jupiter]
