@@ -643,3 +643,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-16T14:35:33+02:00,SELL,XRPUSDT,2.7,0.73683555,0.003899,-0.005809,35.1084,"lock-stop +0.15% (peak 0.50%, candle replay)"
 2026-12-16T14:35:37+02:00,BUY,HYPEUSDT,0.03,63.997,0.001882,0,33.1866,breakout >64.026 vol x2.4 atr 0.14% cost $1.920
 2026-12-16T14:48:32+02:00,SELL,HYPEUSDT,0.03,63.64517649,0.001871,-0.014307,35.0941,stop -0.50% (candle replay)
+2026-12-16T14:52:50+02:00,SELL,SOLUSDT,0.036,55.31,0.001951,-0.006065,37.0833,time-stop 21m -0.11%
