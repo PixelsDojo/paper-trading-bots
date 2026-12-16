@@ -664,3 +664,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-16T20:08:00+02:00,SELL,ETHUSDT,0.0015,1313.32301,0.001931,-0.015148,36.9698,stop -0.50% (candle replay)
 2026-12-16T20:08:04+02:00,BUY,SUIUSDT,3.8,0.5198,0.001936,0,34.9926,breakout >0.5186 vol x2.6 atr 0.12% cost $1.975
 2026-12-16T20:16:53+02:00,BUY,ZECUSDT,0.003,610.36,0.001794,0,33.1597,breakout >608.98 vol x4.1 atr 0.16% cost $1.831
+2026-12-16T20:30:01+02:00,SELL,SUIUSDT,3.8,0.5185,0.001931,-0.008807,35.1281,time-stop 22m -0.25%
