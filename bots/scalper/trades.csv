@@ -745,3 +745,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-17T05:19:27+02:00,SELL,LINKUSDT,0.27,7.166415,0.001896,-0.007464,34.8003,"lock-stop +0.15% (peak 0.70%, candle replay)"
 2026-12-17T05:37:08+02:00,SELL,AVAXUSDT,0.34,5.828,0.001942,-0.001842,36.7799,time-stop 22m +0.10%
 2026-12-17T05:41:33+02:00,BUY,BCHUSDT,0.011,181.5,0.001957,0,34.7815,breakout >181.1 vol x3.2 atr 0.17% cost $1.996
+2026-12-17T05:50:20+02:00,SELL,BCHUSDT,0.011,180.50220375,0.001946,-0.014878,36.765,stop -0.50% (candle replay)
