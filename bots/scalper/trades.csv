@@ -831,3 +831,5 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-17T18:30:47+02:00,SELL,ZECUSDT,0.003,660.819425,0.001943,-0.00647,34.5055,"lock-stop +0.15% (peak 0.56%, candle replay)"
 2026-12-17T18:34:56+02:00,SELL,TAOUSDT,0.012,161.49,0.001899,0.003169,36.4415,time-stop 22m +0.36%
 2026-12-17T18:39:15+02:00,BUY,SUIUSDT,3.5,0.5708,0.001958,0,34.4417,breakout >0.5699 vol x4.4 atr 0.14% cost $1.998
+2026-12-17T18:43:41+02:00,BUY,AVAXUSDT,0.33,5.987,0.001936,0,32.4641,breakout >5.984 vol x10.7 atr 0.15% cost $1.976
+2026-12-17T18:43:42+02:00,BUY,LTCUSDT,0.047,41.72,0.001922,0,30.5013,breakout >41.8 vol x4.4 atr 0.29% cost $1.961
