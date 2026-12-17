@@ -784,3 +784,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-17T11:53:36+02:00,SELL,SUIUSDT,3.6,0.5538,0.001954,-0.007871,36.6379,time-stop 22m -0.20%
 2026-12-17T12:02:19+02:00,BUY,LTCUSDT,0.049,40.39,0.00194,0,34.6569,breakout >40.36 vol x2.6 atr 0.18% cost $1.979
 2026-12-17T12:06:36+02:00,SELL,LTCUSDT,0.049,40.16795597,0.001929,-0.014749,36.6232,stop -0.50% (candle replay)
+2026-12-17T12:15:20+02:00,BUY,SUIUSDT,3.5,0.5556,0.001906,0,34.6767,breakout >0.5548 vol x3.9 atr 0.16% cost $1.945
