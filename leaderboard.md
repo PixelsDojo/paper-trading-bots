@@ -1,6 +1,6 @@
 # Paper leaderboard (practice money only)
 
-Updated 2026-12-17T18:35:13+02:00 SAST. Sorted by return %. Equity = cash + open positions at best bid (on-chain bots: executable sell quote). No real money, no keys.
+Updated 2026-12-17T18:37:09+02:00 SAST. Sorted by return %. Equity = cash + open positions at best bid (on-chain bots: executable sell quote). No real money, no keys.
 
 | # | Bot | Equity $ | Return | Closed trades | Win % | Fees $ | Max DD % | Open |
 |---|---|---|---|---|---|---|---|---|
@@ -10,4 +10,4 @@ Updated 2026-12-17T18:35:13+02:00 SAST. Sorted by return %. Equity = cash + open
 | 4 | Degen (bot 4 memecoins) | 10.1775 | -7.48% | 27 | 26% | 0.3435 | 7.81 | 3 |
 | 5 | Hare (bot 2 scalper) | 36.4415 | -7.79% | 416 | 12% | 1.6230 | 7.92 | 0 |
 
-Ticker: ALIVE (last heartbeat 2026-12-17T18:27:14+02:00 SAST, 8 min ago; last dispatch degen 18:26, hare 18:26, phantom 18:22, pumpdesk 18:22, tortoise 18:21).
+Ticker: ALIVE (last heartbeat 2026-12-17T18:27:14+02:00 SAST, 10 min ago; last dispatch degen 18:26, hare 18:26, phantom 18:22, pumpdesk 18:22, tortoise 18:21).
