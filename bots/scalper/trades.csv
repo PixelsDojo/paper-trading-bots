@@ -790,3 +790,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-17T12:32:46+02:00,BUY,SOLUSDT,0.034,57.19,0.001906,0,32.6925,breakout >56.83 vol x4.0 atr 0.15% cost $1.944
 2026-12-17T12:32:47+02:00,BUY,AVAXUSDT,0.33,5.927,0.001917,0,30.7347,breakout >5.91 vol x3.7 atr 0.18% cost $1.956
 2026-12-17T12:32:48+02:00,BUY,LTCUSDT,0.049,40.42,0.001941,0,28.7522,breakout >40.24 vol x3.5 atr 0.15% cost $1.981
+2026-12-17T12:37:10+02:00,BUY,BCHUSDT,0.01,186.3,0.001826,0,26.8873,breakout >186.1 vol x49.4 atr 0.25% cost $1.863
