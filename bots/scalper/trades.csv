@@ -872,3 +872,5 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-17T22:17:17+02:00,SELL,TAOUSDT,0.012,164.79,0.001938,-0.004116,36.3168,time-stop 24m -0.01%
 2026-12-17T22:17:20+02:00,BUY,XRPUSDT,2.5,0.7851,0.003847,0,34.3502,breakout >0.7834 vol x2.9 atr 0.12% cost $1.963
 2026-12-17T22:26:00+02:00,SELL,XRPUSDT,2.5,0.78588451,0.003851,-0.005737,36.311,"lock-stop +0.15% (peak 0.51%, candle replay)"
+2026-12-17T23:10:16+02:00,BUY,LTCUSDT,0.047,41.94,0.001932,0,34.3379,breakout >41.94 vol x4.8 atr 0.20% cost $1.971
+2026-12-17T23:10:17+02:00,BUY,XRPUSDT,2.5,0.7875,0.003859,0,32.3653,breakout >0.7911 vol x4.4 atr 0.19% cost $1.969
