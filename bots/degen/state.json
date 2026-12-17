@@ -1,27 +1,17 @@
 {
- "cash": 9.19091111782653,
- "positions": {
-  "AyrQpt5xsVYiN4BqgZdd2tZJAWswT9yLUZmP1jKqpump": {
-   "sym": "jobcoin",
-   "qty": 80.618552,
-   "qty_raw": 80618552,
-   "entry_px": 0.012404092794918968,
-   "cost_usd": 1.0,
-   "entry_ts": 1797477238.857144,
-   "mark": 1.0489939653487885,
-   "peak": 1.055825352738333,
-   "last_ok_ts": 1797498510.2549968
-  }
- },
+ "cash": 10.230470514342471,
+ "positions": {},
  "day": "2026-12-17",
  "day_start_equity": 10.144616062780756,
- "day_pnl": 0.09528902039456355,
+ "day_pnl": 0.08585445156171545,
  "halted": false,
  "halt_reason": "",
- "realized_total": -0.8090888821734682,
+ "realized_total": -0.7695294856575267,
  "start_equity": 11.0,
- "equity": 10.239905,
- "cooldowns": {},
- "last_pass_ts": 1797498510.2549968,
+ "equity": 10.230471,
+ "cooldowns": {
+  "AyrQpt5xsVYiN4BqgZdd2tZJAWswT9yLUZmP1jKqpump": 1797506591.6219912
+ },
+ "last_pass_ts": 1797499391.6219912,
  "mode": "paper"
 }
