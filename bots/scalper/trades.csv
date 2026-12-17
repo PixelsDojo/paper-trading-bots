@@ -817,3 +817,5 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-17T16:59:21+02:00,BUY,ETHUSDT,0.0013,1483.81,0.00189,0,30.7839,breakout >1463.09 vol x10.6 atr 0.31% cost $1.929
 2026-12-17T16:59:22+02:00,BUY,AVAXUSDT,0.33,6.029,0.00195,0,28.7923,breakout >5.975 vol x8.2 atr 0.25% cost $1.990
 2026-12-17T16:59:26+02:00,BUY,SOLUSDT,0.034,57.94,0.001931,0,26.8204,breakout >57.88 vol x2.7 atr 0.27% cost $1.970
+2026-12-17T17:03:54+02:00,SELL,BCHUSDT,0.01,186.0,0.001823,-0.003646,28.6786,lock-stop +0.00% (peak 0.54%)
+2026-12-17T17:03:57+02:00,BUY,ZECUSDT,0.002,679.34,0.001332,0,27.3186,breakout >678.36 vol x3.0 atr 0.30% cost $1.359
