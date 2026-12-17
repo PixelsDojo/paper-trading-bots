@@ -709,3 +709,5 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-17T01:46:23+02:00,BUY,ZECUSDT,0.003,651.15666667,0.001914,0,34.894,breakout >649.37 vol x3.2 atr 0.14% cost $1.953
 2026-12-17T01:50:48+02:00,SELL,ZECUSDT,0.003,656.36592,0.00193,0.011784,36.8612,take-profit +0.80% (candle replay)
 2026-12-17T01:59:53+02:00,BUY,TAOUSDT,0.013,151.21,0.001926,0,34.8935,breakout >151.16 vol x2.8 atr 0.14% cost $1.966
+2026-12-17T02:04:23+02:00,BUY,AVAXUSDT,0.35,5.706,0.001957,0,32.8945,breakout >5.699 vol x7.9 atr 0.14% cost $1.997
+2026-12-17T02:04:24+02:00,BUY,BCHUSDT,0.011,176.0,0.001897,0,30.9566,breakout >176.1 vol x3.5 atr 0.18% cost $1.936
