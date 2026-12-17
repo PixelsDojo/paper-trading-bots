@@ -56,3 +56,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-17T12:36:28+02:00,BUY,TROLL-USDC,51.481342,0.01942451,0.00599,,9.2305,momentum 1h=+4.6% 5m=+0.6% 6h=+7.6% volx=2.7 buy=68% rt_cost=1.59% impact=0.29% [jupiter]
 2026-12-17T16:59:54+02:00,BUY,neet-USDC,47.962894,0.02084945,0.00606,,8.2305,momentum 1h=+4.6% 5m=+1.4% 6h=+5.5% volx=2.2 buy=75% rt_cost=1.37% impact=0.15% [jupiter]
 2026-12-17T18:26:54+02:00,BUY,jellyjelly-USDC,13.861403,0.07214277,0.00602,,7.2305,momentum 1h=+5.8% 5m=+1.1% 6h=+4.5% volx=2.1 buy=61% rt_cost=1.61% impact=0.52% [jupiter]
+2026-12-17T18:41:21+02:00,SELL,TROLL-USDC,51.481342,0.01965503,0.00603,0.01187,8.2423,max hold 6h [jupiter]
