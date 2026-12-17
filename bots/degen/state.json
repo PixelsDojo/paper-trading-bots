@@ -8,9 +8,9 @@
    "entry_px": 0.02084945082755015,
    "cost_usd": 1.0,
    "entry_ts": 1797519594.7747726,
-   "mark": 0.9626817713232709,
+   "mark": 0.9608055582299669,
    "peak": 1.0027026527296865,
-   "last_ok_ts": 1797539702.9502766
+   "last_ok_ts": 1797540591.7411935
   },
   "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump": {
    "sym": "jellyjelly",
@@ -19,22 +19,22 @@
    "entry_px": 0.07214276938633124,
    "cost_usd": 1.0,
    "entry_ts": 1797524814.200623,
-   "mark": 0.965991771323271,
+   "mark": 0.964155558229967,
    "peak": 1.041790456228494,
-   "last_ok_ts": 1797539702.9502766
+   "last_ok_ts": 1797540591.7411935
   }
  },
  "day": "2026-12-17",
  "day_start_equity": 10.144616062780756,
- "day_pnl": 0.024948978509758746,
+ "day_pnl": 0.021236552323149027,
  "halted": false,
  "halt_reason": "",
  "realized_total": -0.7591085013560258,
  "start_equity": 11.0,
- "equity": 10.169565,
+ "equity": 10.165853,
  "cooldowns": {
   "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1797543419.996231
  },
- "last_pass_ts": 1797539702.9502766,
+ "last_pass_ts": 1797540591.7411935,
  "mode": "paper"
 }
