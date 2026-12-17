@@ -874,3 +874,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-17T22:26:00+02:00,SELL,XRPUSDT,2.5,0.78588451,0.003851,-0.005737,36.311,"lock-stop +0.15% (peak 0.51%, candle replay)"
 2026-12-17T23:10:16+02:00,BUY,LTCUSDT,0.047,41.94,0.001932,0,34.3379,breakout >41.94 vol x4.8 atr 0.20% cost $1.971
 2026-12-17T23:10:17+02:00,BUY,XRPUSDT,2.5,0.7875,0.003859,0,32.3653,breakout >0.7911 vol x4.4 atr 0.19% cost $1.969
+2026-12-17T23:19:07+02:00,SELL,XRPUSDT,2.5,0.78317072,0.003838,-0.018519,34.3194,stop -0.50% (candle replay)
