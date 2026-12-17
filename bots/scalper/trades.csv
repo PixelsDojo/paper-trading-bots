@@ -801,3 +801,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-17T13:07:44+02:00,BUY,TAOUSDT,0.012,162.71,0.001913,0,30.6839,breakout >162.26 vol x2.3 atr 0.19% cost $1.953
 2026-12-17T13:07:45+02:00,BUY,LTCUSDT,0.049,40.69,0.001954,0,28.6881,breakout >40.68 vol x2.1 atr 0.18% cost $1.994
 2026-12-17T13:12:07+02:00,BUY,BCHUSDT,0.01,185.0,0.001813,0,26.8363,breakout >185.1 vol x14.5 atr 0.17% cost $1.850
+2026-12-17T13:16:25+02:00,SELL,SUIUSDT,3.5,0.56221875,0.001928,-0.004842,28.8021,"lock-stop +0.15% (peak 0.52%, candle replay)"
