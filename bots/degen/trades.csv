@@ -53,3 +53,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-17T04:30:36+02:00,SELL,USELESS-USDC,11.668777,0.08687408,0.00579,0.01371,10.1909,max hold 6h [jupiter]
 2026-12-17T05:13:58+02:00,BUY,jobcoin-USDC,80.618552,0.01240409,0.00581,,9.1909,momentum 1h=+7.7% 5m=+0.3% 6h=+13.7% volx=2.7 buy=92% rt_cost=1.44% impact=0.00% [jupiter]
 2026-12-17T11:23:11+02:00,SELL,jobcoin-USDC,80.618552,0.01289479,0.00591,0.03956,10.2305,max hold 6h [jupiter]
+2026-12-17T12:36:28+02:00,BUY,TROLL-USDC,51.481342,0.01942451,0.00599,,9.2305,momentum 1h=+4.6% 5m=+0.6% 6h=+7.6% volx=2.7 buy=68% rt_cost=1.59% impact=0.29% [jupiter]
