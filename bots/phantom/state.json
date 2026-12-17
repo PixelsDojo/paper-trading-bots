@@ -16,13 +16,13 @@
  },
  "day": "2026-12-17",
  "day_start_equity": 10.964377771247158,
- "day_pnl": -0.02273325809584037,
+ "day_pnl": -0.025135083815840176,
  "halted": false,
  "halt_reason": "",
  "realized_total": -0.054255365748683504,
  "start_equity": 11.0,
- "equity": 10.940982,
+ "equity": 10.937498,
  "cooldown_until": 1797524674.3433025,
- "last_pass_ts": 1797532140.7442658,
+ "last_pass_ts": 1797533011.0867357,
  "mode": "paper"
 }
