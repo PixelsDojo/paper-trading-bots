@@ -769,3 +769,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-17T09:08:33+02:00,BUY,AVAXUSDT,0.33,5.883,0.001903,0,34.7502,breakout >5.876 vol x2.1 atr 0.14% cost $1.941
 2026-12-17T09:21:40+02:00,BUY,LTCUSDT,0.049,40.14,0.001928,0,32.7814,breakout >40.08 vol x3.7 atr 0.12% cost $1.967
 2026-12-17T09:25:59+02:00,BUY,SUIUSDT,3.6,0.5489,0.001937,0,30.8034,breakout >0.5488 vol x4.1 atr 0.12% cost $1.976
+2026-12-17T09:30:17+02:00,SELL,AVAXUSDT,0.33,5.877,0.001901,-0.005783,32.7409,time-stop 22m -0.10%
