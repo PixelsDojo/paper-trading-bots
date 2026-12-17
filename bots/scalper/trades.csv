@@ -717,3 +717,6 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-17T02:31:13+02:00,BUY,HYPEUSDT,0.03,64.137,0.001886,0,34.8987,breakout >63.986 vol x9.0 atr 0.12% cost $1.924
 2026-12-17T02:35:43+02:00,BUY,ETHUSDT,0.0014,1373.79,0.001885,0,32.9735,breakout >1366.22 vol x12.4 atr 0.17% cost $1.923
 2026-12-17T02:35:44+02:00,BUY,AVAXUSDT,0.34,5.74,0.001913,0,31.02,breakout >5.713 vol x2.4 atr 0.21% cost $1.952
+2026-12-17T02:40:05+02:00,SELL,HYPEUSDT,0.03,64.2010889,0.001888,-0.00185,32.9441,"lock-stop +0.15% (peak 0.55%, candle replay)"
+2026-12-17T02:40:07+02:00,SELL,AVAXUSDT,0.34,5.78592,0.001928,0.011772,34.9094,take-profit +0.80% (candle replay)
+2026-12-17T02:40:12+02:00,BUY,BCHUSDT,0.011,177.3,0.001911,0,32.9572,breakout >177.2 vol x3.9 atr 0.23% cost $1.950
