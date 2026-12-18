@@ -61,3 +61,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-17T21:37:00+02:00,SELL,ANSEM-USDC,65.446356,0.01525759,0.00606,-0.00145,8.2409,"trailing stop (peak +6.0%, now -0.1%) [jupiter]"
 2026-12-17T23:04:06+02:00,SELL,neet-USDC,47.962894,0.02004129,0.00609,-0.03876,9.2021,max hold 6h [jupiter]
 2026-12-17T23:50:27+02:00,SELL,jellyjelly-USDC,13.861403,0.06606751,0.00602,-0.08421,10.1179,hard stop -8.4% [jupiter]
+2026-12-18T05:21:48+02:00,BUY,Ban-USDC,21.348780,0.04684108,0.00582,,9.1179,momentum 1h=+6.6% 5m=+6.9% 6h=+3.8% volx=3.3 buy=76% rt_cost=1.31% impact=0.00% [jupiter]
