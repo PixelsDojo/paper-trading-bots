@@ -962,3 +962,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-18T18:47:07+02:00,BUY,ETHUSDT,0.0013,1506.26,0.001919,0,32.1508,breakout >1503.22 vol x7.2 atr 0.22% cost $1.958
 2026-12-18T18:51:08+02:00,SELL,SUIUSDT,3.4,0.58060955,0.001935,-0.004858,34.123,"lock-stop +0.15% (peak 0.59%, candle replay)"
 2026-12-18T19:08:47+02:00,SELL,ETHUSDT,0.0013,1496.38,0.001906,-0.016669,36.0663,stop -0.66%
+2026-12-18T19:26:27+02:00,BUY,LTCUSDT,0.048,41.29,0.001942,0,34.0825,breakout >41.3 vol x2.1 atr 0.13% cost $1.982
