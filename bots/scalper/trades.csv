@@ -880,3 +880,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-18T00:34:56+02:00,BUY,LTCUSDT,0.047,41.91,0.00193,0,32.9604,breakout >41.81 vol x4.4 atr 0.16% cost $1.970
 2026-12-18T00:44:03+02:00,SELL,ZECUSDT,0.002,673.45,0.00132,-0.005823,34.306,time-stop 23m -0.24%
 2026-12-18T00:57:10+02:00,SELL,LTCUSDT,0.047,41.67959977,0.00192,-0.014679,36.263,stop -0.50% (candle replay)
+2026-12-18T02:06:32+02:00,BUY,ZECUSDT,0.003,660.54,0.001942,0,34.2794,breakout >657.65 vol x5.9 atr 0.17% cost $1.982
