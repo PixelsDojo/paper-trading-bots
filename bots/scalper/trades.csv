@@ -881,3 +881,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-18T00:44:03+02:00,SELL,ZECUSDT,0.002,673.45,0.00132,-0.005823,34.306,time-stop 23m -0.24%
 2026-12-18T00:57:10+02:00,SELL,LTCUSDT,0.047,41.67959977,0.00192,-0.014679,36.263,stop -0.50% (candle replay)
 2026-12-18T02:06:32+02:00,BUY,ZECUSDT,0.003,660.54,0.001942,0,34.2794,breakout >657.65 vol x5.9 atr 0.17% cost $1.982
+2026-12-18T02:11:16+02:00,BUY,AVAXUSDT,0.33,5.971,0.001931,0,32.3071,breakout >5.957 vol x3.0 atr 0.17% cost $1.970
