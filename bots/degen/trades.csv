@@ -64,3 +64,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-18T05:21:48+02:00,BUY,Ban-USDC,21.348780,0.04684108,0.00582,,9.1179,momentum 1h=+6.6% 5m=+6.9% 6h=+3.8% volx=3.3 buy=76% rt_cost=1.31% impact=0.00% [jupiter]
 2026-12-18T06:05:51+02:00,BUY,jellyjelly-USDC,14.200225,0.07042142,0.00582,,8.1179,momentum 1h=+5.7% 5m=+0.6% 6h=+6.0% volx=4.1 buy=55% rt_cost=1.55% impact=0.33% [jupiter]
 2026-12-18T06:49:35+02:00,BUY,BIRB-USDC,13.147099,0.07606241,0.00582,,7.1179,momentum 1h=+7.1% 5m=+3.9% 6h=+3.8% volx=2.5 buy=56% rt_cost=1.18% impact=0.01% [jupiter]
+2026-12-18T09:38:39+02:00,SELL,Ban-USDC,21.348780,0.05359846,0.00584,0.14426,8.2622,take-profit +14.4% [jupiter]
