@@ -970,3 +970,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-18T20:06:03+02:00,SELL,SUIUSDT,3.4,0.5844,0.001947,-0.002873,36.0446,time-stop 22m +0.05%
 2026-12-18T20:19:13+02:00,BUY,ETHUSDT,0.0013,1507.5,0.001921,0,34.0829,breakout >1504.11 vol x2.4 atr 0.12% cost $1.960
 2026-12-18T20:28:03+02:00,BUY,SUIUSDT,3.4,0.5863,0.001954,0,32.0876,breakout >0.5854 vol x4.4 atr 0.14% cost $1.993
+2026-12-18T20:37:01+02:00,BUY,SOLUSDT,0.034,57.74,0.001924,0,30.1225,breakout >57.8 vol x2.7 atr 0.15% cost $1.963
