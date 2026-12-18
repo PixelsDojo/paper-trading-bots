@@ -991,3 +991,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-18T22:34:15+02:00,BUY,TAOUSDT,0.012,163.41,0.001922,0,33.9873,breakout >164.24 vol x3.7 atr 0.15% cost $1.961
 2026-12-18T22:51:56+02:00,BUY,ONDOUSDT,9.28,0.2153,0.001958,0,31.9873,breakout >0.215 vol x14.1 atr 0.17% cost $1.998
 2026-12-18T22:56:16+02:00,SELL,TAOUSDT,0.012,163.49,0.001923,-0.002884,33.9473,time-stop 22m +0.05%
+2026-12-18T23:05:01+02:00,SELL,ONDOUSDT,9.28,0.21519235,0.001957,-0.004914,35.9423,"lock-stop +0.15% (peak 0.65%, candle replay)"
