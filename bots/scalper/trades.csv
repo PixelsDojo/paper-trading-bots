@@ -1035,3 +1035,8 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-19T03:34:06+02:00,BUY,ONDOUSDT,8.97,0.2229,0.001959,0,26.1705,breakout >0.222 vol x6.9 atr 0.25% cost $1.999
 2026-12-19T03:38:15+02:00,SELL,BCHUSDT,0.01,183.48316253,0.001798,-0.001763,28.0035,"lock-stop +0.15% (peak 0.65%, candle replay)"
 2026-12-19T03:38:24+02:00,BUY,ZECUSDT,0.002,691.8,0.001356,0,26.6186,breakout >689.51 vol x4.7 atr 0.19% cost $1.384
+2026-12-19T03:43:16+02:00,SELL,XRPUSDT,2.5,0.7860068,0.003851,-0.008187,28.5797,"lock-stop +0.15% (peak 0.55%, candle replay)"
+2026-12-19T03:43:16+02:00,SELL,AVAXUSDT,0.32,6.13693,0.001925,-0.006114,30.5416,"lock-stop +0.15% (peak 0.50%, candle replay)"
+2026-12-19T03:43:17+02:00,SELL,ETHUSDT,0.0012,1553.632795,0.001827,-0.00496,32.4041,"lock-stop +0.15% (peak 0.69%, candle replay)"
+2026-12-19T03:43:18+02:00,SELL,ONDOUSDT,8.97,0.2228885,0.001959,-0.004022,34.4015,"lock-stop +0.15% (peak 0.58%, candle replay)"
+2026-12-19T03:43:23+02:00,BUY,HYPEUSDT,0.02,67.079,0.001315,0,33.0586,breakout >66.976 vol x6.4 atr 0.18% cost $1.342
