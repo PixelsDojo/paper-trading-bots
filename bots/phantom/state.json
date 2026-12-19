@@ -21,8 +21,8 @@
  "halt_reason": "",
  "realized_total": -0.09771525760011579,
  "start_equity": 11.0,
- "equity": 10.898479,
+ "equity": 10.899735,
  "cooldown_until": 1797673943.1476347,
- "last_pass_ts": 1797720444.298698,
+ "last_pass_ts": 1797721330.0986166,
  "mode": "paper"
 }
