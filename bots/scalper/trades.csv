@@ -1076,3 +1076,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-19T07:47:48+02:00,BUY,AVAXUSDT,0.32,6.159,0.001931,0,27.8311,breakout >6.148 vol x4.8 atr 0.16% cost $1.971
 2026-12-19T07:47:49+02:00,BUY,ONDOUSDT,8.9,0.2246,0.001959,0,25.8303,breakout >0.2244 vol x3.4 atr 0.18% cost $1.999
 2026-12-19T07:56:28+02:00,SELL,SOLUSDT,0.033,60.23,0.001948,-0.002905,27.8159,time-stop 22m +0.05%
+2026-12-19T08:05:21+02:00,BUY,WLDUSDT,7.5,0.2648,0.001946,0,25.8279,breakout >0.2642 vol x3.4 atr 0.40% cost $1.986
