@@ -1,22 +1,13 @@
 {
- "cash": 33.5391897223278,
- "positions": {
-  "TAOUSDT": {
-   "qty": 0.011,
-   "entry": 180.71,
-   "entry_fee": 0.0019480538,
-   "time": "2026-12-19T11:58:38+02:00",
-   "t0": 1797674318.776151,
-   "peak": 0.0
-  }
- },
+ "cash": 35.51413439247856,
+ "positions": {},
  "day": "2026-12-19",
  "day_start_equity": 35.93726669155278,
- "day_pnl": -0.41336723304499784,
- "consec_losses": 8,
+ "day_pnl": -0.4281806166942323,
+ "consec_losses": 9,
  "halted": false,
  "halt_reason": "",
- "realized_total": -3.991052223872286,
+ "realized_total": -4.00586560752152,
  "start_equity": 39.52,
  "cooldowns": {
   "ZECUSDT": 1797645454.4401202,
@@ -26,7 +17,7 @@
   "ETHUSDT": 1797661174.8854704,
   "HYPEUSDT": 1797645454.4421892,
   "LTCUSDT": 1797673001.448349,
-  "TAOUSDT": 1797670143.9784253,
+  "TAOUSDT": 1797675462.870403,
   "AVAXUSDT": 1797668783.2909427,
   "XRPUSDT": 1797648197.587398,
   "ONDOUSDT": 1797664584.1245675,
