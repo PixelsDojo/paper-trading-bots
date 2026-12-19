@@ -70,3 +70,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-18T13:03:07+02:00,SELL,BIRB-USDC,13.147099,0.07432731,0.00581,-0.02281,9.1723,max hold 6h [jupiter]
 2026-12-18T16:40:57+02:00,SELL,ANSEM-USDC,62.742808,0.01551053,0.00581,-0.02683,10.1454,max hold 6h [jupiter]
 2026-12-18T23:17:55+02:00,BUY,ANSEM-USDC,57.693437,0.01733299,0.00600,,9.1454,momentum 1h=+5.0% 5m=+2.9% 6h=+11.1% volx=3.8 buy=58% rt_cost=1.59% impact=0.00% [jupiter]
+2026-12-19T04:05:12+02:00,SELL,ANSEM-USDC,57.693437,0.01858451,0.00626,0.07220,10.2176,"trailing stop (peak +11.8%, now +7.2%) [jupiter]"

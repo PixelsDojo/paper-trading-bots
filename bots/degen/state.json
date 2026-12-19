@@ -1,27 +1,17 @@
 {
- "cash": 9.14542712594935,
- "positions": {
-  "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": {
-   "sym": "ANSEM",
-   "qty": 57.693437,
-   "qty_raw": 57693437,
-   "entry_px": 0.017332994045752552,
-   "cost_usd": 1.0,
-   "entry_ts": 1797628675.1794546,
-   "mark": 1.0974650636803736,
-   "peak": 1.1179607084568408,
-   "last_ok_ts": 1797645038.734683
-  }
- },
+ "cash": 10.217631341804577,
+ "positions": {},
  "day": "2026-12-19",
  "day_start_equity": 10.130823019300022,
- "day_pnl": 0.11206917032970232,
+ "day_pnl": 0.08680832250455417,
  "halted": false,
  "halt_reason": "",
- "realized_total": -0.8545728740506492,
+ "realized_total": -0.7823686581954233,
  "start_equity": 11.0,
- "equity": 10.242892,
- "cooldowns": {},
- "last_pass_ts": 1797645038.734683,
+ "equity": 10.217631,
+ "cooldowns": {
+  "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1797653111.9720862
+ },
+ "last_pass_ts": 1797645911.9720862,
  "mode": "paper"
 }
