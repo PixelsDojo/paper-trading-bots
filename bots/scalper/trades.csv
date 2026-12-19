@@ -1019,3 +1019,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-19T02:36:27+02:00,BUY,AVAXUSDT,0.32,6.141,0.001926,0,29.9315,breakout >6.106 vol x13.9 atr 0.20% cost $1.965
 2026-12-19T02:36:29+02:00,BUY,ZECUSDT,0.002,689.06,0.001351,0,28.5521,breakout >679.66 vol x3.9 atr 0.23% cost $1.378
 2026-12-19T02:36:30+02:00,BUY,SUIUSDT,3.3,0.5994,0.001938,0,26.5721,breakout >0.596 vol x3.8 atr 0.17% cost $1.978
+2026-12-19T02:49:08+02:00,SELL,ONDOUSDT,9.12,0.21859065,0.001954,-0.008557,28.5637,"lock-stop +0.15% (peak 0.55%, candle replay)"
