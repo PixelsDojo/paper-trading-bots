@@ -86,3 +86,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-20T11:24:26+02:00,BUY,Pnut-USDC,147.890657,0.00676175,0.00626,,9.1100,momentum 1h=+19.1% 5m=+3.3% 6h=+22.6% volx=3.3 buy=69% rt_cost=1.74% impact=0.00% [jupiter]
 2026-12-20T11:39:06+02:00,BUY,neet-USDC,41.254056,0.02424004,0.00628,,8.1100,momentum 1h=+5.2% 5m=+2.2% 6h=+4.9% volx=3.9 buy=82% rt_cost=1.42% impact=0.00% [jupiter]
 2026-12-20T12:23:11+02:00,SELL,Pnut-USDC,147.890657,0.00702707,0.00626,0.03924,9.1493,"trailing stop (peak +9.3%, now +3.9%) [jupiter]"
+2026-12-20T12:52:33+02:00,BUY,GRIFFAIN-USDC,108.136639,0.00924756,0.00627,,8.1493,momentum 1h=+9.3% 5m=+2.3% 6h=+13.4% volx=4.3 buy=66% rt_cost=1.29% impact=0.00% [jupiter]
