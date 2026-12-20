@@ -1186,3 +1186,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-20T19:25:57+02:00,BUY,AVAXUSDT,0.33,6.04,0.001953,0,31.268,breakout >6.035 vol x2.3 atr 0.13% cost $1.993
 2026-12-20T19:30:14+02:00,BUY,SOLUSDT,0.033,60.42,0.001954,0,29.2722,breakout >60.32 vol x4.4 atr 0.13% cost $1.994
 2026-12-20T19:30:15+02:00,BUY,LINKUSDT,0.25,7.97,0.001953,0,27.2778,breakout >7.95 vol x3.8 atr 0.21% cost $1.992
+2026-12-20T19:38:54+02:00,SELL,LTCUSDT,0.045,44.17,0.001948,-0.001644,29.2635,time-stop 23m +0.11%
