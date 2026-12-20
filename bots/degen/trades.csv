@@ -90,3 +90,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-20T13:51:23+02:00,SELL,GRIFFAIN-USDC,108.136639,0.00866630,0.00628,-0.06286,9.0864,hard stop -6.3% [jupiter]
 2026-12-20T16:01:17+02:00,BUY,ANSEM-USDC,55.031430,0.01817143,0.00633,,8.0864,momentum 1h=+4.8% 5m=+0.5% 6h=+3.8% volx=2.5 buy=59% rt_cost=1.64% impact=0.00% [jupiter]
 2026-12-20T17:43:21+02:00,SELL,neet-USDC,41.254056,0.02312131,0.00627,-0.04615,9.0403,max hold 6h [jupiter]
+2026-12-20T17:57:45+02:00,BUY,Pnut-USDC,122.540971,0.00816054,0.00630,,8.0403,momentum 1h=+19.6% 5m=+1.1% 6h=+15.0% volx=1.9 buy=65% rt_cost=1.77% impact=0.37% [jupiter]
