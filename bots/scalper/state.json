@@ -1,9 +1,9 @@
 {
  "cash": 35.230393133755236,
  "positions": {},
- "day": "2026-12-20",
- "day_start_equity": 35.328016371611895,
- "day_pnl": -0.10209086665666041,
+ "day": "2026-12-21",
+ "day_start_equity": 35.230393133755236,
+ "day_pnl": 0.0,
  "consec_losses": 4,
  "halted": false,
  "halt_reason": "",
