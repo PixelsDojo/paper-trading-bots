@@ -81,3 +81,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-19T19:03:44+02:00,BUY,USELESS-USDC,9.260000,0.10799136,0.00632,,8.1372,momentum 1h=+6.0% 5m=+2.0% 6h=+9.1% volx=2.2 buy=71% rt_cost=1.35% impact=0.20% [jupiter]
 2026-12-19T21:02:54+02:00,SELL,Pnut-USDC,271.528500,0.00360492,0.00628,-0.02116,9.1160,max hold 6h [jupiter]
 2026-12-20T01:08:55+02:00,SELL,USELESS-USDC,9.260000,0.11437054,0.00633,0.05907,10.1751,max hold 6h [jupiter]
+2026-12-20T02:22:30+02:00,BUY,Pnut-USDC,176.389778,0.00566926,0.00630,,9.1751,momentum 1h=+26.9% 5m=+1.4% 6h=+58.7% volx=3.6 buy=64% rt_cost=1.74% impact=0.38% [jupiter]
