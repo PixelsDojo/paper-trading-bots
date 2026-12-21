@@ -94,3 +94,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-20T18:26:26+02:00,SELL,Pnut-USDC,122.540971,0.00923118,0.00629,0.13120,9.1715,take-profit +13.1% [jupiter]
 2026-12-20T22:09:21+02:00,SELL,ANSEM-USDC,55.031430,0.01808434,0.00634,-0.00479,10.1667,max hold 6h [jupiter]
 2026-12-21T00:16:39+02:00,BUY,neet-USDC,39.212165,0.02550229,0.00625,,9.1667,momentum 1h=+6.5% 5m=+0.3% 6h=+9.1% volx=4.2 buy=69% rt_cost=1.27% impact=0.09% [jupiter]
+2026-12-21T04:33:18+02:00,SELL,neet-USDC,39.212165,0.02572315,0.00620,0.00866,10.1753,"trailing stop (peak +5.9%, now +0.9%) [jupiter]"
