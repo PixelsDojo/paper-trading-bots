@@ -1,12 +1,12 @@
 # Paper leaderboard (practice money only)
 
-Updated 2026-12-22T00:41:55+02:00 SAST. Sorted by return %. Equity = cash + open positions at best bid (on-chain bots: executable sell quote). No real money, no keys.
+Updated 2026-12-22T00:42:30+02:00 SAST. Sorted by return %. Equity = cash + open positions at best bid (on-chain bots: executable sell quote). No real money, no keys.
 
 | # | Bot | Equity $ | Return | Closed trades | Win % | Fees $ | Max DD % | Open |
 |---|---|---|---|---|---|---|---|---|
 | 1 | Desk (bot 5 pumpfun memory) | 11.5308 | +4.83% | 3 | 67% | 0.0362 | 5.81 | 0 |
 | 2 | Tortoise (bot 1 trend) | 39.4402 | -0.20% | 4 | 0% | 0.0100 | 0.31 | 0 |
-| 3 | Phantom (bot 3 solana) | 10.8829 | -1.06% | 23 | 0% | 0.0675 | 1.08 | 1 |
+| 3 | Phantom (bot 3 solana) | 10.8862 | -1.03% | 23 | 0% | 0.0675 | 1.08 | 1 |
 | 4 | Degen (bot 4 memecoins) | 10.1213 | -7.99% | 50 | 32% | 0.6141 | 9.19 | 1 |
 | 5 | Hare (bot 2 scalper) | 34.9776 | -11.49% | 624 | 12% | 2.4563 | 11.62 | 0 |
 
