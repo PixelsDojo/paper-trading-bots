@@ -1,17 +1,29 @@
 {
- "cash": 10.218507572911955,
- "positions": {},
+ "cash": 9.218507572911955,
+ "positions": {
+  "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": {
+   "sym": "Pnut",
+   "qty": 135.602193,
+   "qty_raw": 135602193,
+   "entry_px": 0.00737451200365174,
+   "cost_usd": 1.0,
+   "entry_ts": 1797858160.7763638,
+   "mark": 0.9889402075885578,
+   "peak": 0.9889402075885578,
+   "last_ok_ts": 1797858160.7763638
+  }
+ },
  "day": "2026-12-21",
  "day_start_equity": 10.16667088836923,
- "day_pnl": 0.0518366845427245,
+ "day_pnl": 0.04077689213128188,
  "halted": false,
  "halt_reason": "",
  "realized_total": -0.7814924270880439,
  "start_equity": 11.0,
- "equity": 10.218508,
+ "equity": 10.207448,
  "cooldowns": {
   "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1797859260.5296626
  },
- "last_pass_ts": 1797857283.6507173,
+ "last_pass_ts": 1797858160.7763638,
  "mode": "paper"
 }
