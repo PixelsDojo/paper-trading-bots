@@ -1237,3 +1237,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-21T18:29:45+02:00,BUY,LTCUSDT,0.047,41.67,0.001919,0,33.066,breakout >41.64 vol x6.0 atr 0.13% cost $1.958
 2026-12-21T18:38:19+02:00,BUY,XDCUSDT,83.9,0.0240649,0.001979,0,31.045,breakout >0.0242 vol x2.7 atr 0.41% cost $2.019
 2026-12-21T18:42:33+02:00,SELL,XDCUSDT,83.9,0.02375811,0.001953,-0.029671,33.0363,stop -0.50% (candle replay)
+2026-12-21T18:51:36+02:00,SELL,LTCUSDT,0.047,41.67,0.001919,-0.003839,34.9929,time-stop 22m +0.00%
