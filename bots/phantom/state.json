@@ -1,15 +1,15 @@
 {
  "cash": 10.88534910720812,
  "positions": {},
- "day": "2026-12-21",
- "day_start_equity": 10.894353088251387,
- "day_pnl": -0.009003981043267828,
+ "day": "2026-12-22",
+ "day_start_equity": 10.88534910720812,
+ "day_pnl": 0.0,
  "halted": false,
  "halt_reason": "",
  "realized_total": -0.11465089279188423,
  "start_equity": 11.0,
  "equity": 10.885349,
  "cooldown_until": 1797840029.4837599,
- "last_pass_ts": 1797889822.3418236,
+ "last_pass_ts": 1797890717.2158978,
  "mode": "paper"
 }
