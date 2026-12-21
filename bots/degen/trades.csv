@@ -98,3 +98,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-21T09:42:05+02:00,BUY,GRIFFAIN-USDC,109.231109,0.00915490,0.00620,,9.1753,momentum 1h=+4.7% 5m=+0.9% 6h=+7.9% volx=2.1 buy=66% rt_cost=1.28% impact=0.00% [jupiter]
 2026-12-21T13:21:00+02:00,SELL,GRIFFAIN-USDC,109.231109,0.00955018,0.00607,0.04318,10.2185,"trailing stop (peak +9.6%, now +4.3%) [jupiter]"
 2026-12-21T15:02:41+02:00,BUY,Pnut-USDC,135.602193,0.00737451,0.00605,,9.2185,momentum 1h=+6.4% 5m=+0.9% 6h=+3.5% volx=2.8 buy=66% rt_cost=1.71% impact=0.16% [jupiter]
+2026-12-21T16:58:59+02:00,SELL,Pnut-USDC,135.602193,0.00657035,0.00605,-0.10905,10.1095,hard stop -10.9% [jupiter]
