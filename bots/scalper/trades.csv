@@ -1201,3 +1201,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-21T04:11:16+02:00,BUY,HYPEUSDT,0.02,67.429,0.001322,0,33.8558,breakout >67.146 vol x3.7 atr 0.12% cost $1.349
 2026-12-21T04:15:21+02:00,BUY,SOLUSDT,0.033,59.08,0.001911,0,31.9043,breakout >59.19 vol x5.0 atr 0.14% cost $1.950
 2026-12-21T04:19:53+02:00,SELL,HYPEUSDT,0.02,67.968432,0.001332,0.008135,33.2623,take-profit +0.80% (candle replay)
+2026-12-21T04:24:03+02:00,BUY,LTCUSDT,0.046,43.12,0.001944,0,31.2768,breakout >43.18 vol x4.4 atr 0.18% cost $1.984
