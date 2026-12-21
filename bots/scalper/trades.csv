@@ -1216,3 +1216,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-21T06:42:58+02:00,SELL,HYPEUSDT,0.02,67.38052788,0.001321,-0.010098,35.1507,stop -0.50% (candle replay)
 2026-12-21T08:28:06+02:00,BUY,ONDOUSDT,10.72,0.1864,0.001958,0,33.1505,breakout >0.1869 vol x5.8 atr 0.21% cost $1.998
 2026-12-21T08:41:13+02:00,SELL,ONDOUSDT,10.72,0.1861069,0.001955,-0.007055,35.1436,"lock-stop +0.15% (peak 0.54%, candle replay)"
+2026-12-21T10:08:59+02:00,BUY,ONDOUSDT,10.75,0.1859,0.001958,0,33.1432,breakout >0.1851 vol x2.7 atr 0.19% cost $1.998
