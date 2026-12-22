@@ -1342,3 +1342,6 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-23T00:16:12+02:00,SELL,SUIUSDT,3.4,0.585,0.001949,-0.00594,30.9745,lock-stop -0.10% (peak 0.67%)
 2026-12-23T00:20:35+02:00,SELL,BCHUSDT,0.01,188.496,0.001847,0.01128,32.8577,take-profit +0.80% (candle replay)
 2026-12-23T00:20:40+02:00,BUY,LTCUSDT,0.046,43.37,0.001955,0,30.8607,breakout >43.31 vol x4.9 atr 0.20% cost $1.995
+2026-12-23T00:24:51+02:00,SELL,ETHUSDT,0.0012,1561.448885,0.001836,-0.005007,32.7326,"lock-stop +0.15% (peak 0.51%, candle replay)"
+2026-12-23T00:24:56+02:00,BUY,AVAXUSDT,0.33,5.971,0.001931,0,30.7602,breakout >5.939 vol x9.3 atr 0.28% cost $1.970
+2026-12-23T00:24:56+02:00,BUY,TAOUSDT,0.011,173.81,0.001874,0,28.8464,breakout >173.84 vol x3.4 atr 0.26% cost $1.912
