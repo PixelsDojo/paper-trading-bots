@@ -1340,3 +1340,5 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-23T00:11:50+02:00,BUY,BCHUSDT,0.01,187.0,0.001833,0,27.0655,breakout >187 vol x3.0 atr 0.27% cost $1.870
 2026-12-23T00:16:06+02:00,SELL,LINKUSDT,0.24,8.01599,0.001885,-0.002332,28.9875,"lock-stop +0.15% (peak 0.62%, candle replay)"
 2026-12-23T00:16:12+02:00,SELL,SUIUSDT,3.4,0.585,0.001949,-0.00594,30.9745,lock-stop -0.10% (peak 0.67%)
+2026-12-23T00:20:35+02:00,SELL,BCHUSDT,0.01,188.496,0.001847,0.01128,32.8577,take-profit +0.80% (candle replay)
+2026-12-23T00:20:40+02:00,BUY,LTCUSDT,0.046,43.37,0.001955,0,30.8607,breakout >43.31 vol x4.9 atr 0.20% cost $1.995
