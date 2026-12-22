@@ -1,7 +1,7 @@
 {
  "cash": 11.530795370411804,
  "positions": {},
- "day": "2026-12-16",
+ "day": "2026-12-22",
  "day_start_equity": 11.530795370411804,
  "day_pnl": 0.0,
  "halted": false,
@@ -10,15 +10,15 @@
  "start_equity": 11.0,
  "equity": 11.530795,
  "cooldowns": {},
- "last_pass_ts": 1797401657.1734993,
+ "last_pass_ts": 1797957960.4149015,
  "mode": "paper",
  "loss_streak": 0,
  "pause_until": 0,
  "last_loss_ids": [],
  "stats": {
   "KILL": {
-   "dumped": 2935,
-   "flat": 17363,
+   "dumped": 2938,
+   "flat": 17560,
    "up2x": 69
   },
   "SKIP": {
