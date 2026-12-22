@@ -138,11 +138,17 @@ def decide(f, mem, item, t_unix):
     return "CLEAR", why
 
 PATTERN_KILLS = {"dev_holds_big", "top10_concentrated", "serial_dev", "chased_pump"}   # kills that are real patterns (not just "too small to bother")
+def usable_px(x):
+    """True when x is a finite price we can divide by / compare."""
+    try: return x is not None and float(x) > 0
+    except (TypeError, ValueError): return False
 def outcome_cat(ev_px, lo, hi, last):
-    if last is None or last <= 0: return "dumped"
-    ch = lambda x: (x / ev_px - 1) * 100
-    if ch(last) <= CFG["dump"] or (lo is not None and ch(lo) <= CFG["dump"]): return "dumped"
-    if hi is not None and ch(hi) >= CFG["up2x"]: return "up2x"
+    if not usable_px(last): return "dumped"
+    if not usable_px(ev_px): return "dumped"     # no evaluation price: cannot score the path; treat as dumped, do not crash
+    ev_px = float(ev_px)
+    ch = lambda x: (float(x) / ev_px - 1) * 100
+    if ch(last) <= CFG["dump"] or (usable_px(lo) and ch(lo) <= CFG["dump"]): return "dumped"
+    if usable_px(hi) and ch(hi) >= CFG["up2x"]: return "up2x"
     return "flat"
 
 def main():
@@ -153,6 +159,8 @@ def main():
                                   mode="paper", loss_streak=0, pause_until=0, last_loss_ids=[])
     for k, v in dict(loss_streak=0, pause_until=0).items(): s.setdefault(k, v)
     watch = jload(WATCH, {}); mem = jload(MEMORY, [])
+    if not isinstance(watch, dict): watch = {}
+    if not isinstance(mem, list): mem = []
     stats = s.setdefault("stats", {})     # stats[decision][category] counts of resolved coins
     if "--reset-halt" in sys.argv: s["halted"] = False; s["halt_reason"] = ""
     solp = sol_price(); fee = net_fee_usd(solp); notes = []; kills = {}; new_seen = 0
@@ -173,9 +181,9 @@ def main():
                 if c and t_unix - c < 120: watch[t["id"]] = dict(sym=t["symbol"], c=c, dev=t.get("dev")); new_seen += 1
         except Exception as e: notes.append(f"scout failed {type(e).__name__}")
         if len(watch) > CFG["watch_cap"]:       # drop the oldest never-evaluated ones first
-            for k in sorted((k for k, v in watch.items() if "ev" not in v), key=lambda k: watch[k]["c"])[: len(watch) - CFG["watch_cap"]]: del watch[k]
+            for k in sorted((k for k, v in watch.items() if isinstance(v, dict) and "ev" not in v and v.get("c") is not None), key=lambda k: watch[k]["c"])[: len(watch) - CFG["watch_cap"]]: del watch[k]
         # refresh stats for everything old enough to matter + open positions (one batched call per 50 ids) -------------
-        ids = [k for k, v in watch.items() if t_unix - v["c"] >= CFG["eval_min_s"] - 60] + [m for m in s["positions"] if m not in watch]
+        ids = [k for k, v in watch.items() if isinstance(v, dict) and v.get("c") is not None and t_unix - v["c"] >= CFG["eval_min_s"] - 60] + [m for m in s["positions"] if m not in watch]
         data = {}
         for i in range(0, len(ids), 50):
             try:
@@ -217,25 +225,35 @@ def main():
         blocked = "KILL file" if os.path.exists(KILL) else ("halted: " + s["halt_reason"] if s["halted"] else ("RISK pause" if s["pause_until"] > t_unix else None))
         bought = 0
         for mint, v in list(watch.items()):
+            if not isinstance(v, dict) or v.get("c") is None:
+                notes.append(f"drop malformed watch {str(mint)[:8]}"); del watch[mint]; continue
             t = data.get(mint); age = t_unix - v["c"]
             f = facts(t, t_unix) if t else None
             if "ev" in v:                                   # already evaluated: track price path for the outcome
+                ev = v["ev"] if isinstance(v.get("ev"), dict) else {}
+                if v.get("ev_ts") is None:
+                    notes.append(f"drop malformed ev {v.get('sym', str(mint)[:8])}"); del watch[mint]; continue
                 px = f["px"] if f else None
-                v["miss"] = 0 if px else v.get("miss", 0) + 1
-                if px: v["lo"] = min(v.get("lo") or px, px); v["hi"] = max(v.get("hi") or px, px); v["last"] = px
+                v["miss"] = 0 if usable_px(px) else v.get("miss", 0) + 1
+                if usable_px(px):
+                    v["lo"] = min(v["lo"], px) if usable_px(v.get("lo")) else px
+                    v["hi"] = max(v["hi"], px) if usable_px(v.get("hi")) else px
+                    v["last"] = px
                 if t_unix - v["ev_ts"] >= CFG["horizon_s"] or v["miss"] >= 3:
                     last = v.get("last") if v["miss"] < 3 else 0
-                    cat = outcome_cat(v["ev"]["px"], v.get("lo"), v.get("hi"), last)
+                    ev_px = ev.get("px")
+                    cat = outcome_cat(ev_px, v.get("lo"), v.get("hi"), last)
                     d = v.get("dec", "NOEVAL"); stats.setdefault(d, {}); stats[d][cat] = stats[d].get(cat, 0) + 1
                     if cat == "dumped" and (v.get("dec") in ("SKIP", "CLEAR") or v.get("why") in PATTERN_KILLS):
-                        chg = ((last or 0) / v["ev"]["px"] - 1) * 100
-                        add_memory(dict(id=f"V-{mint[:6]}", ts=iso(), src="virtual_loss", dev=v.get("dev"), pattern=pattern_of(v["ev"]), f=v["ev"], entry_reason=f"decision was {d}: {v.get('why','')}"[:120],
-                                        res=f"dumped {chg:+.0f}% within {CFG['horizon_s']/60:.0f}m", lesson=f"{pattern_of(v['ev'])}: coin with these facts lost 50%+"))
+                        chg = ((last or 0) / ev_px - 1) * 100 if usable_px(ev_px) else -100.0
+                        add_memory(dict(id=f"V-{mint[:6]}", ts=iso(), src="virtual_loss", dev=v.get("dev"), pattern=pattern_of(ev), f=ev, entry_reason=f"decision was {d}: {v.get('why','')}"[:120],
+                                        res=f"dumped {chg:+.0f}% within {CFG['horizon_s']/60:.0f}m", lesson=f"{pattern_of(ev)}: coin with these facts lost 50%+"))
                     del watch[mint]
                 continue
             if age > CFG["eval_max_s"] and "ev" not in v: del watch[mint]; continue
             if not f or age < CFG["eval_min_s"]: continue
             if v.get("dec") == "BOUGHT": continue
+            if not usable_px(f.get("px")): continue          # never persist an evaluation with px=None/0; retry until eval_max
             dec, why = decide(f, mem, v, t_unix)
             if dec == "WATCH":
                 v.setdefault("watch_ts", t_unix); v["why"] = why
