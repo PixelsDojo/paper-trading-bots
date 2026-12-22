@@ -111,3 +111,5 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-22T22:32:33+02:00,BUY,ANSEM-USDC,61.646187,0.01622160,0.00619,,8.1728,momentum 1h=+4.9% 5m=+2.5% 6h=+3.6% volx=2.2 buy=72% rt_cost=1.63% impact=0.33% [jupiter]
 2026-12-22T22:32:34+02:00,BUY,USELESS-USDC,8.976306,0.11140440,0.00619,,7.1728,momentum 1h=+4.8% 5m=+0.4% 6h=+3.3% volx=2.1 buy=70% rt_cost=1.51% impact=0.00% [jupiter]
 2026-12-22T22:59:21+02:00,SELL,Pnut-USDC,188.895827,0.00629822,0.00627,0.18971,8.3625,take-profit +19.0% [jupiter]
+2026-12-23T00:28:09+02:00,SELL,ANSEM-USDC,61.646187,0.01820599,0.00652,0.12233,9.4848,take-profit +12.2% [jupiter]
+2026-12-23T00:28:09+02:00,BUY,$WIF-USDC,8.740883,0.11440492,0.00652,,8.4848,momentum 1h=+4.5% 5m=+0.9% 6h=+10.0% volx=2.3 buy=63% rt_cost=1.30% impact=0.00% [jupiter]
