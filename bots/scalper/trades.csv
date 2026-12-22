@@ -1336,3 +1336,5 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-23T00:07:42+02:00,BUY,LINKUSDT,0.24,8.01,0.001884,0,31.4289,breakout >8.01 vol x4.0 atr 0.31% cost $1.922
 2026-12-23T00:07:43+02:00,BUY,ETHUSDT,0.0012,1562.56,0.001838,0,29.552,breakout >1558.19 vol x4.0 atr 0.18% cost $1.875
 2026-12-23T00:07:43+02:00,BUY,SUIUSDT,3.4,0.5856,0.001951,0,27.559,breakout >0.5845 vol x2.3 atr 0.25% cost $1.991
+2026-12-23T00:11:41+02:00,SELL,HYPEUSDT,0.02,68.98565492,0.001352,-0.010339,28.9374,stop -0.50% (candle replay)
+2026-12-23T00:11:50+02:00,BUY,BCHUSDT,0.01,187.0,0.001833,0,27.0655,breakout >187 vol x3.0 atr 0.27% cost $1.870
