@@ -1320,3 +1320,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-22T23:09:12+02:00,SELL,SOLUSDT,0.033,60.13728,0.001945,0.011876,34.7393,take-profit +0.80% (candle replay)
 2026-12-22T23:09:16+02:00,BUY,TAOUSDT,0.011,170.01,0.001833,0,32.8674,breakout >169.74 vol x3.7 atr 0.22% cost $1.870
 2026-12-22T23:09:17+02:00,BUY,SUIUSDT,3.5,0.5698,0.001954,0,30.8711,breakout >0.5689 vol x2.5 atr 0.22% cost $1.994
+2026-12-22T23:13:42+02:00,BUY,HYPEUSDT,0.02,68.89,0.00135,0,29.4919,breakout >68.856 vol x4.0 atr 0.21% cost $1.378
