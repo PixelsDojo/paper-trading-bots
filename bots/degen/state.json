@@ -1,15 +1,27 @@
 {
- "cash": 10.11221311091752,
- "positions": {},
+ "cash": 9.11221311091752,
+ "positions": {
+  "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": {
+   "sym": "GRIFFAIN",
+   "qty": 98.527752,
+   "qty_raw": 98527752,
+   "entry_px": 0.01014942470218949,
+   "cost_usd": 1.0,
+   "entry_ts": 1797917816.1393337,
+   "mark": 0.9942951929718683,
+   "peak": 0.9942951929718683,
+   "last_ok_ts": 1797917816.1393337
+  }
+ },
  "day": "2026-12-22",
  "day_start_equity": 10.108916047968984,
- "day_pnl": 0.0032970629485351566,
+ "day_pnl": -0.002407744079595986,
  "halted": false,
  "halt_reason": "",
  "realized_total": -0.8877868890824809,
  "start_equity": 11.0,
- "equity": 10.112213,
+ "equity": 10.106508,
  "cooldowns": {},
- "last_pass_ts": 1797916950.1964405,
+ "last_pass_ts": 1797917816.1393337,
  "mode": "paper"
 }
