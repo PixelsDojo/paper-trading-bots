@@ -102,3 +102,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-21T22:57:20+02:00,BUY,neet-USDC,36.652099,0.02728357,0.00599,,9.1095,momentum 1h=+8.8% 5m=+0.1% 6h=+4.7% volx=4.3 buy=62% rt_cost=1.29% impact=0.14% [jupiter]
 2026-12-22T03:16:03+02:00,SELL,neet-USDC,36.652099,0.02735863,0.00605,0.00275,10.1122,"trailing stop (peak +5.9%, now +0.3%) [jupiter]"
 2026-12-22T07:36:56+02:00,BUY,GRIFFAIN-USDC,98.527752,0.01014942,0.00595,,9.1122,momentum 1h=+4.8% 5m=+0.8% 6h=+4.7% volx=1.9 buy=61% rt_cost=1.17% impact=0.00% [jupiter]
+2026-12-22T09:56:07+02:00,SELL,GRIFFAIN-USDC,98.527752,0.01021136,0.00598,0.00610,10.1183,"trailing stop (peak +5.4%, now +0.6%) [jupiter]"
