@@ -1,22 +1,13 @@
 {
- "cash": 32.72886586250258,
- "positions": {
-  "LINKUSDT": {
-   "qty": 0.25,
-   "entry": 7.7,
-   "entry_fee": 0.0018865,
-   "time": "2026-12-23T05:04:07+02:00",
-   "t0": 1797995047.7320473,
-   "peak": 0.0
-  }
- },
+ "cash": 34.64140704603633,
+ "positions": {},
  "day": "2026-12-23",
  "day_start_equity": 34.71059092854122,
- "day_pnl": -0.054368147638649514,
- "consec_losses": 8,
+ "day_pnl": -0.06871346410489942,
+ "consec_losses": 9,
  "halted": false,
  "halt_reason": "",
- "realized_total": -4.864247637497482,
+ "realized_total": -4.878592953963732,
  "start_equity": 39.52,
  "cooldowns": {
   "ZECUSDT": 1797971480.5285933,
@@ -33,7 +24,7 @@
   "OKBUSDT": 1797075725.5434403,
   "ANTXUSDT": 1796857784.328714,
   "WLDUSDT": 1797936965.584779,
-  "LINKUSDT": 1797978366.9609408,
+  "LINKUSDT": 1797996412.0617826,
   "BTWUSDT": 1797084165.6699755,
   "ASTERUSDT": 1797359901.175766,
   "XDCUSDT": 1797871953.3918314
