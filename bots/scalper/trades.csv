@@ -1406,3 +1406,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-23T17:28:26+02:00,SELL,XRPUSDT,2.6,0.7576,0.003861,-0.006679,34.4492,time-stop 22m +0.05%
 2026-12-23T17:32:57+02:00,BUY,TAOUSDT,0.012,161.31,0.001897,0,32.5116,breakout >161.56 vol x5.2 atr 0.16% cost $1.936
 2026-12-23T17:38:36+02:00,BUY,LTCUSDT,0.048,41.56,0.001955,0,30.5147,breakout >41.57 vol x4.2 atr 0.14% cost $1.995
+2026-12-23T17:47:40+02:00,BUY,ETHUSDT,0.0013,1496.13,0.001906,0,28.5678,breakout >1494 vol x2.3 atr 0.13% cost $1.945
