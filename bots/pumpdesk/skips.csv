@@ -43,3 +43,4 @@ time_sast,symbol,mint,decision,reason
 2026-12-22T20:58:28+02:00,Rato,HLUCS9aoq2LxaHn14aetXZwhTitcafAm9rUdVdYvpump,WATCH,"closest T-1796952283 (no_clear_pattern, -0.068 USD, hard stop -6.8%) match=70 [feature twin]"
 2026-12-22T23:15:35+02:00,RZH,ACqsBHafRs5CNGkmSq5ZavXxavn3QQdJRBFZm65Mpump,WATCH,"closest V-4UHjtt (chased_pump, dumped -84% within 60m) match=70 [feature twin]"
 2026-12-22T23:16:05+02:00,LUG,2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump,WATCH,"closest V-5taXap (serial_dev, dumped -88% within 60m) match=64 [feature twin]"
+2026-12-23T05:24:53+02:00,TOWDOLPH,ZDZBcUWhEyfvULv2rUTrxrRoxFNqSxNcQd7CBvEpump,BUY,"desk: clear [closest V-CKoxbu (chased_pump, dumped -75% within 60m) match=57 [feature twin]] 5m=+11.8% buy=62% age=12.8m mcap=25234 holders=375 rt_cost=3.60%"

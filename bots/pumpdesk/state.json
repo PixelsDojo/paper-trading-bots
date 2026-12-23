@@ -1,16 +1,47 @@
 {
- "cash": 11.530795370411804,
- "positions": {},
+ "cash": 10.530795370411804,
+ "positions": {
+  "ZDZBcUWhEyfvULv2rUTrxrRoxFNqSxNcQd7CBvEpump": {
+   "sym": "TOWDOLPH",
+   "qty": 37372.350659,
+   "qty_raw": 37372350659,
+   "entry_px": 2.6757749576000517e-05,
+   "cost_usd": 1.0,
+   "entry_ts": 1797996292.8060431,
+   "mark": 0.9490129123207175,
+   "peak": 0.9701579123207175,
+   "last_ok_ts": 1797996323.7873766,
+   "dev": "Fxc6qmYfPrUX7XccGRDJV4oby3BXtFRsjcAeJkLBgEGC",
+   "f": {
+    "age_min": 12.8,
+    "mcap": 25234.021888655996,
+    "holders": 375,
+    "liq": 4206.639848226929,
+    "top10": 16.422131711813446,
+    "dev_pct": 0.7300462994918359,
+    "dev_mints": 1,
+    "chg1h": 100.23688739017129,
+    "chg5m": 11.817567996724087,
+    "buy_share5m": 0.6182572614107884,
+    "net_buyers5m": 138,
+    "mint_off": true,
+    "freeze_off": true,
+    "px": 2.6246634897428294e-05,
+    "dev": "Fxc6qmYfPrUX7XccGRDJV4oby3BXtFRsjcAeJkLBgEGC"
+   },
+   "why": "desk: clear [closest V-CKoxbu (chased_pump, dumped -75% within 60m) match=57 [feature twin]] 5m=+11.8% buy=62% age=12.8m mcap=25234 holders=375 rt_cos"
+  }
+ },
  "day": "2026-12-23",
  "day_start_equity": 11.530795370411804,
- "day_pnl": 0.0,
+ "day_pnl": -0.05098708767928173,
  "halted": false,
  "halt_reason": "",
  "realized_total": 0.5307953704118035,
  "start_equity": 11.0,
- "equity": 11.530795,
+ "equity": 11.479808,
  "cooldowns": {},
- "last_pass_ts": 1797995739.5543501,
+ "last_pass_ts": 1797996324.7175624,
  "mode": "paper",
  "loss_streak": 0,
  "pause_until": 0,
@@ -18,7 +49,7 @@
  "stats": {
   "KILL": {
    "dumped": 2966,
-   "flat": 19321,
+   "flat": 19396,
    "up2x": 79
   },
   "SKIP": {
