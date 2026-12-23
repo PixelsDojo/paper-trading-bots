@@ -1443,3 +1443,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-23T20:44:40+02:00,SELL,TAOUSDT,0.011,166.98691478,0.0018,-0.013764,32.411,stop -0.50% (candle replay)
 2026-12-23T20:53:23+02:00,SELL,SUIUSDT,3.4,0.5743,0.001914,-0.009953,34.3617,time-stop 22m -0.31%
 2026-12-23T20:57:52+02:00,BUY,XRPUSDT,2.5,0.7739,0.003792,0,32.4232,breakout >0.7735 vol x2.3 atr 0.13% cost $1.935
+2026-12-23T21:10:53+02:00,BUY,ZECUSDT,0.002,718.01,0.001407,0,30.9858,breakout >719.26 vol x2.2 atr 0.19% cost $1.436
