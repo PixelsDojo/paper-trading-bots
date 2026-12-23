@@ -1,18 +1,18 @@
 {
- "built": 1798014843.4081583,
- "built_sast": "2026-12-23T10:34:03+02:00",
+ "built": 1798018536.3406487,
+ "built_sast": "2026-12-23T11:35:36+02:00",
  "pairs": [
   {
    "symbol": "ETHUSDT",
-   "quote_vol": 122086403.998,
-   "spread": 0.0004,
+   "quote_vol": 119376072.176,
+   "spread": 0.00053,
    "min_qty": 0.0003,
    "min_val": 1.0,
    "step": 0.0001
   },
   {
    "symbol": "XRPUSDT",
-   "quote_vol": 82256872.562,
+   "quote_vol": 81811559.766,
    "spread": 0.00065,
    "min_qty": 0.1,
    "min_val": 1.0,
@@ -20,91 +20,91 @@
   },
   {
    "symbol": "SOLUSDT",
-   "quote_vol": 33659231.304,
-   "spread": 0.00051,
+   "quote_vol": 34002507.623,
+   "spread": 0.00068,
    "min_qty": 0.008,
    "min_val": 1.0,
    "step": 0.001
   },
   {
    "symbol": "ZECUSDT",
-   "quote_vol": 16692184.097,
-   "spread": 0.00114,
+   "quote_vol": 16755988.92,
+   "spread": 0.00119,
    "min_qty": 0.001,
    "min_val": 1.0,
    "step": 0.001
   },
   {
    "symbol": "TRXUSDT",
-   "quote_vol": 6936708.27,
+   "quote_vol": 6630924.498,
    "spread": 0.0007,
    "min_qty": 2.2,
    "min_val": 1.0,
    "step": 0.1
   },
   {
-   "symbol": "ADAUSDT",
-   "quote_vol": 5708049.506,
-   "spread": 0.00235,
-   "min_qty": 1.0,
-   "min_val": 1.0,
-   "step": 0.01
-  },
-  {
    "symbol": "BNBUSDT",
-   "quote_vol": 5680303.733,
-   "spread": 0.00035,
+   "quote_vol": 5700256.802,
+   "spread": 2e-05,
    "min_qty": 0.0001,
    "min_val": 1.0,
    "step": 0.01
   },
   {
    "symbol": "HYPEUSDT",
-   "quote_vol": 4250119.443,
-   "spread": 0.00147,
+   "quote_vol": 4188212.558,
+   "spread": 0.00103,
    "min_qty": 0.01,
    "min_val": 1.0,
    "step": 0.01
   },
   {
    "symbol": "SUIUSDT",
-   "quote_vol": 2504482.227,
+   "quote_vol": 2488503.989,
    "spread": 0.00053,
    "min_qty": 0.8,
    "min_val": 1.0,
    "step": 0.1
   },
   {
+   "symbol": "ONDOUSDT",
+   "quote_vol": 2075862.281,
+   "spread": 0.00189,
+   "min_qty": 1.83,
+   "min_val": 1.0,
+   "step": 0.01
+  },
+  {
+   "symbol": "LINKUSDT",
+   "quote_vol": 2018876.213,
+   "spread": 0.00129,
+   "min_qty": 0.07,
+   "min_val": 1.0,
+   "step": 0.01
+  },
+  {
    "symbol": "LTCUSDT",
-   "quote_vol": 1991748.457,
+   "quote_vol": 1987604.819,
    "spread": 0.00095,
    "min_qty": 0.013,
    "min_val": 1.0,
    "step": 0.001
   },
   {
-   "symbol": "TAOUSDT",
-   "quote_vol": 1504013.168,
-   "spread": 0.00073,
-   "min_qty": 0.003,
-   "min_val": 1.0,
-   "step": 0.001
-  },
-  {
    "symbol": "AVAXUSDT",
-   "quote_vol": 1435086.681,
+   "quote_vol": 1429943.442,
    "spread": 0.0007,
    "min_qty": 0.08,
    "min_val": 1.0,
    "step": 0.01
   },
   {
-   "symbol": "MIRAUSDT",
-   "quote_vol": 1106858.263,
-   "spread": 0.00231,
-   "min_qty": 17.7,
+   "symbol": "TAOUSDT",
+   "quote_vol": 1404169.864,
+   "spread": 0.00074,
+   "min_qty": 0.003,
    "min_val": 1.0,
-   "step": 0.1
+   "step": 0.001
   }
  ]
 }
