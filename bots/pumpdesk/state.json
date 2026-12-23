@@ -10,15 +10,15 @@
  "start_equity": 11.0,
  "equity": 10.567586,
  "cooldowns": {},
- "last_pass_ts": 1798048516.1156092,
+ "last_pass_ts": 1798049081.0149024,
  "mode": "paper",
  "loss_streak": 1,
  "pause_until": 0,
  "last_loss_ids": [],
  "stats": {
   "KILL": {
-   "dumped": 3016,
-   "flat": 22093,
+   "dumped": 3018,
+   "flat": 22159,
    "up2x": 91
   },
   "SKIP": {
