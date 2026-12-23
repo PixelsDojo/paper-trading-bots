@@ -1417,3 +1417,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-23T18:14:41+02:00,SELL,SUIUSDT,3.5,0.56021975,0.001922,-0.004475,32.4706,"lock-stop +0.15% (peak 0.52%, candle replay)"
 2026-12-23T18:14:48+02:00,BUY,LTCUSDT,0.047,41.91,0.00193,0,30.4989,breakout >41.83 vol x6.7 atr 0.16% cost $1.970
 2026-12-23T18:19:16+02:00,SELL,LINKUSDT,0.26,7.61,0.001939,-0.006481,32.4755,time-stop 23m -0.13%
+2026-12-23T18:23:59+02:00,BUY,ZECUSDT,0.002,697.9,0.001368,0,31.0784,breakout >699.46 vol x2.2 atr 0.22% cost $1.396
