@@ -1462,3 +1462,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-24T00:09:10+02:00,BUY,SOLUSDT,0.033,59.21,0.001915,0,26.8797,breakout >59.1 vol x2.1 atr 0.13% cost $1.954
 2026-12-24T00:13:24+02:00,SELL,ZECUSDT,0.002,730.31616,0.001431,0.008741,28.3389,take-profit +0.80% (candle replay)
 2026-12-24T00:17:57+02:00,BUY,LTCUSDT,0.047,42.3,0.001948,0,26.3489,breakout >42.25 vol x5.9 atr 0.14% cost $1.988
+2026-12-24T00:26:45+02:00,SELL,SUIUSDT,3.5,0.569715,0.001954,-0.003505,28.3409,"lock-stop +0.15% (peak 0.54%, candle replay)"
