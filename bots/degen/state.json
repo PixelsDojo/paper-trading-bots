@@ -1,5 +1,5 @@
 {
- "cash": 9.439747876625106,
+ "cash": 8.439747876625106,
  "positions": {
   "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": {
    "sym": "Pnut",
@@ -8,20 +8,31 @@
    "entry_px": 0.0064053688264214545,
    "cost_usd": 1.0,
    "entry_ts": 1798030261.9747684,
-   "mark": 1.0530808757110262,
-   "peak": 1.0530808757110262,
-   "last_ok_ts": 1798031136.3384519
+   "mark": 1.0776812290853872,
+   "peak": 1.0776812290853872,
+   "last_ok_ts": 1798032016.8910718
+  },
+  "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": {
+   "sym": "GRIFFAIN",
+   "qty": 108.180777,
+   "qty_raw": 108180777,
+   "entry_px": 0.00924378644461021,
+   "cost_usd": 1.0,
+   "entry_ts": 1798032016.8910718,
+   "mark": 0.9888362290853873,
+   "peak": 0.9888362290853873,
+   "last_ok_ts": 1798032016.8910718
   }
  },
  "day": "2026-12-23",
  "day_start_equity": 10.523783631865063,
- "day_pnl": -0.030954879528930945,
+ "day_pnl": -0.01751829706918251,
  "halted": false,
  "halt_reason": "",
  "realized_total": -0.5602521233748929,
  "start_equity": 11.0,
- "equity": 10.492829,
+ "equity": 10.506265,
  "cooldowns": {},
- "last_pass_ts": 1798031136.3384519,
+ "last_pass_ts": 1798032016.8910718,
  "mode": "paper"
 }

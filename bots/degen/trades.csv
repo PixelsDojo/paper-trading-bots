@@ -116,3 +116,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-23T00:42:59+02:00,SELL,USELESS-USDC,8.976306,0.11334887,0.00642,0.01745,9.5023,"trailing stop (peak +6.8%, now +1.7%) [jupiter]"
 2026-12-23T03:18:28+02:00,SELL,$WIF-USDC,8.740883,0.10725012,0.00620,-0.06254,10.4397,hard stop -6.3% [jupiter]
 2026-12-23T14:51:02+02:00,BUY,Pnut-USDC,156.119035,0.00640537,0.00621,,9.4397,momentum 1h=+6.5% 5m=+1.8% 6h=-0.2% volx=2.3 buy=86% rt_cost=1.74% impact=0.00% [jupiter]
+2026-12-23T15:20:17+02:00,BUY,GRIFFAIN-USDC,108.180777,0.00924379,0.00618,,8.4397,momentum 1h=+9.3% 5m=+1.2% 6h=+1.7% volx=3.0 buy=57% rt_cost=1.73% impact=0.00% [jupiter]
