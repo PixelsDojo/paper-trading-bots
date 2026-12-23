@@ -8,9 +8,9 @@
    "entry_px": 0.0064053688264214545,
    "cost_usd": 1.0,
    "entry_ts": 1798030261.9747684,
-   "mark": 1.075783062155518,
+   "mark": 1.0717347962561237,
    "peak": 1.0776812290853872,
-   "last_ok_ts": 1798037256.6884646
+   "last_ok_ts": 1798038166.9231966
   },
   "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": {
    "sym": "GRIFFAIN",
@@ -19,20 +19,20 @@
    "entry_px": 0.00924378644461021,
    "cost_usd": 1.0,
    "entry_ts": 1798032016.8910718,
-   "mark": 1.044878062155518,
+   "mark": 1.0423907962561236,
    "peak": 1.044878062155518,
-   "last_ok_ts": 1798037256.6884646
+   "last_ok_ts": 1798038166.9231966
   }
  },
  "day": "2026-12-23",
  "day_start_equity": 10.523783631865063,
- "day_pnl": 0.036625369071078495,
+ "day_pnl": 0.03008983727228909,
  "halted": false,
  "halt_reason": "",
  "realized_total": -0.5602521233748929,
  "start_equity": 11.0,
- "equity": 10.560409,
+ "equity": 10.553873,
  "cooldowns": {},
- "last_pass_ts": 1798037256.6884646,
+ "last_pass_ts": 1798038166.9231966,
  "mode": "paper"
 }
