@@ -1352,3 +1352,5 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-23T01:12:57+02:00,SELL,AVAXUSDT,0.33,5.88248229,0.001902,-0.014546,34.6807,stop -0.50% (candle replay)
 2026-12-23T04:50:56+02:00,BUY,SOLUSDT,0.034,58.69,0.001956,0,32.6832,breakout >58.58 vol x2.8 atr 0.18% cost $1.995
 2026-12-23T04:50:57+02:00,BUY,ETHUSDT,0.0013,1521.72,0.001939,0,30.7031,breakout >1518.29 vol x2.0 atr 0.15% cost $1.978
+2026-12-23T05:04:07+02:00,BUY,LINKUSDT,0.25,7.7,0.001886,0,28.7762,breakout >7.7 vol x3.3 atr 0.24% cost $1.925
+2026-12-23T05:04:08+02:00,BUY,SUIUSDT,3.5,0.563,0.001931,0,26.8038,breakout >0.5618 vol x2.9 atr 0.15% cost $1.970
