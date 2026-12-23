@@ -1414,3 +1414,5 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-23T18:01:13+02:00,SELL,LTCUSDT,0.048,41.67,0.00196,0.001365,26.5664,time-stop 23m +0.26%
 2026-12-23T18:05:45+02:00,SELL,WLDUSDT,7.9,0.254016,0.001967,0.012009,28.5712,take-profit +0.80% (candle replay)
 2026-12-23T18:10:10+02:00,SELL,ETHUSDT,0.0013,1494.19253,0.001904,-0.006328,30.5117,"lock-stop +0.15% (peak 0.54%, candle replay)"
+2026-12-23T18:14:41+02:00,SELL,SUIUSDT,3.5,0.56021975,0.001922,-0.004475,32.4706,"lock-stop +0.15% (peak 0.52%, candle replay)"
+2026-12-23T18:14:48+02:00,BUY,LTCUSDT,0.047,41.91,0.00193,0,30.4989,breakout >41.83 vol x6.7 atr 0.16% cost $1.970
