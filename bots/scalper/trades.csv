@@ -1423,3 +1423,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-23T18:37:22+02:00,BUY,TAOUSDT,0.012,165.11,0.001942,0,32.4545,breakout >164.75 vol x2.4 atr 0.15% cost $1.981
 2026-12-23T18:59:46+02:00,SELL,TAOUSDT,0.012,164.39,0.001933,-0.012515,34.4252,time-stop 22m -0.44%
 2026-12-23T19:12:57+02:00,BUY,ZECUSDT,0.002,701.21,0.001374,0,33.0214,breakout >703.16 vol x2.4 atr 0.19% cost $1.402
+2026-12-23T19:17:21+02:00,BUY,LTCUSDT,0.047,42.24,0.001946,0,31.0342,breakout >42.19 vol x4.7 atr 0.14% cost $1.985
