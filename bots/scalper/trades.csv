@@ -1411,3 +1411,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-23T17:56:39+02:00,BUY,WLDUSDT,7.9,0.252,0.001951,0,28.5147,breakout >0.2518 vol x13.6 atr 0.31% cost $1.991
 2026-12-23T17:56:40+02:00,BUY,SUIUSDT,3.5,0.5604,0.001922,0,26.5513,breakout >0.5607 vol x5.4 atr 0.15% cost $1.961
 2026-12-23T17:56:42+02:00,BUY,LINKUSDT,0.26,7.62,0.001942,0,24.5682,breakout >7.62 vol x3.5 atr 0.24% cost $1.981
+2026-12-23T18:01:13+02:00,SELL,LTCUSDT,0.048,41.67,0.00196,0.001365,26.5664,time-stop 23m +0.26%
