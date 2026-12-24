@@ -1,5 +1,5 @@
 {
- "cash": 9.389896141357976,
+ "cash": 8.389896141357976,
  "positions": {
   "Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump": {
    "sym": "neet",
@@ -8,20 +8,31 @@
    "entry_px": 0.03068882510318887,
    "cost_usd": 1.0,
    "entry_ts": 1798124347.4720955,
-   "mark": 1.0107699098873326,
+   "mark": 1.0044924118784286,
    "peak": 1.0107699098873326,
-   "last_ok_ts": 1798125229.3300152
+   "last_ok_ts": 1798126106.8519025
+  },
+  "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": {
+   "sym": "ANSEM",
+   "qty": 51.305164,
+   "qty_raw": 51305164,
+   "entry_px": 0.019491215348224986,
+   "cost_usd": 1.0,
+   "entry_ts": 1798126106.8519025,
+   "mark": 0.9895274118784284,
+   "peak": 0.9895274118784284,
+   "last_ok_ts": 1798126106.8519025
   }
  },
  "day": "2026-12-24",
  "day_start_equity": 10.460582285392727,
- "day_pnl": -0.05991623414741731,
+ "day_pnl": -0.07666632027789255,
  "halted": false,
  "halt_reason": "",
  "realized_total": -0.6101038586420215,
  "start_equity": 11.0,
- "equity": 10.400666,
+ "equity": 10.383916,
  "cooldowns": {},
- "last_pass_ts": 1798125229.3300152,
+ "last_pass_ts": 1798126106.8519025,
  "mode": "paper"
 }

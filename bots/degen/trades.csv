@@ -124,3 +124,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-24T07:51:03+02:00,BUY,neet-USDC,33.982608,0.02942682,0.00624,,9.3942,momentum 1h=+12.3% 5m=+10.2% 6h=+11.6% volx=4.5 buy=80% rt_cost=1.27% impact=0.00% [jupiter]
 2026-12-24T13:57:20+02:00,SELL,neet-USDC,33.982608,0.02929891,0.00635,-0.00435,10.3899,max hold 6h [jupiter]
 2026-12-24T16:59:07+02:00,BUY,neet-USDC,32.585151,0.03068883,0.00642,,9.3899,momentum 1h=+4.1% 5m=+0.2% 6h=+4.2% volx=3.4 buy=67% rt_cost=1.44% impact=0.13% [jupiter]
+2026-12-24T17:28:26+02:00,BUY,ANSEM-USDC,51.305164,0.01949122,0.00649,,8.3899,momentum 1h=+6.2% 5m=+0.8% 6h=+5.9% volx=5.0 buy=60% rt_cost=1.70% impact=0.43% [jupiter]
