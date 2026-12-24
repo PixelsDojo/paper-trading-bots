@@ -1493,3 +1493,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-24T09:29:15+02:00,BUY,WLDUSDT,7.7,0.2596,0.001959,0,32.1753,breakout >0.2582 vol x3.2 atr 0.17% cost $1.999
 2026-12-24T09:40:58+02:00,SELL,WLDUSDT,7.7,0.25937025,0.001957,-0.005685,34.1705,"lock-stop +0.15% (peak 0.58%, candle replay)"
 2026-12-24T09:41:03+02:00,BUY,ONDOUSDT,12.01,0.1665,0.00196,0,32.1688,breakout >0.1662 vol x4.8 atr 0.20% cost $2.000
+2026-12-24T10:02:56+02:00,SELL,ONDOUSDT,12.01,0.1662,0.001956,-0.007519,34.163,time-stop 22m -0.18%
