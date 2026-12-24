@@ -1472,3 +1472,5 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-24T01:49:30+02:00,SELL,LTCUSDT,0.047,42.38,0.001952,-0.003434,34.2334,time-stop 22m +0.02%
 2026-12-24T01:58:29+02:00,BUY,WLDUSDT,7.7,0.2583,0.001949,0,32.2426,breakout >0.2582 vol x7.9 atr 0.17% cost $1.989
 2026-12-24T02:19:59+02:00,SELL,WLDUSDT,7.7,0.2580709,0.001947,-0.005661,34.2278,"lock-stop +0.15% (peak 0.50%, candle replay)"
+2026-12-24T03:16:39+02:00,BUY,AVAXUSDT,0.34,5.844,0.001947,0,32.2389,breakout >5.841 vol x5.6 atr 0.12% cost $1.987
+2026-12-24T03:16:41+02:00,BUY,TAOUSDT,0.011,169.31,0.001825,0,30.3746,breakout >169.16 vol x2.4 atr 0.12% cost $1.862
