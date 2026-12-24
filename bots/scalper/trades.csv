@@ -1499,3 +1499,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-24T11:12:18+02:00,BUY,SOLUSDT,0.033,60.39,0.001953,0,32.1619,breakout >60.28 vol x8.0 atr 0.13% cost $1.993
 2026-12-24T11:34:09+02:00,SELL,SOLUSDT,0.033,60.59,0.001959,0.002688,34.1594,time-stop 22m +0.33%
 2026-12-24T11:34:13+02:00,BUY,ZECUSDT,0.002,743.83,0.001458,0,32.6703,breakout >732.21 vol x21.7 atr 0.21% cost $1.488
+2026-12-24T11:51:35+02:00,SELL,ZECUSDT,0.002,749.78064,0.00147,0.008974,34.1684,take-profit +0.80% (candle replay)
