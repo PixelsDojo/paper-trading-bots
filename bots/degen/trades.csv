@@ -122,3 +122,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-24T04:42:06+02:00,BUY,MEW-USDC,3443.191600,0.00029043,0.00620,,9.4606,momentum 1h=+8.8% 5m=+3.5% 6h=+9.2% volx=5.7 buy=65% rt_cost=1.67% impact=0.00% [jupiter]
 2026-12-24T05:40:50+02:00,SELL,MEW-USDC,3443.191600,0.00027116,0.00618,-0.06634,10.3942,hard stop -6.6% [jupiter]
 2026-12-24T07:51:03+02:00,BUY,neet-USDC,33.982608,0.02942682,0.00624,,9.3942,momentum 1h=+12.3% 5m=+10.2% 6h=+11.6% volx=4.5 buy=80% rt_cost=1.27% impact=0.00% [jupiter]
+2026-12-24T13:57:20+02:00,SELL,neet-USDC,33.982608,0.02929891,0.00635,-0.00435,10.3899,max hold 6h [jupiter]
