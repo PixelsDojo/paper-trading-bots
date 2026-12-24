@@ -1,15 +1,27 @@
 {
- "cash": 10.460582285392727,
- "positions": {},
+ "cash": 9.460582285392727,
+ "positions": {
+  "MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5": {
+   "sym": "MEW",
+   "qty": 3443.1916,
+   "qty_raw": 344319160,
+   "entry_px": 0.0002904282178197693,
+   "cost_usd": 1.0,
+   "entry_ts": 1798080126.5860116,
+   "mark": 0.9894971371677617,
+   "peak": 0.9894971371677617,
+   "last_ok_ts": 1798080126.5860116
+  }
+ },
  "day": "2026-12-24",
  "day_start_equity": 10.460582285392727,
- "day_pnl": 0.0,
+ "day_pnl": -0.010502862832238335,
  "halted": false,
  "halt_reason": "",
  "realized_total": -0.5394177146072717,
  "start_equity": 11.0,
- "equity": 10.460582,
+ "equity": 10.450079,
  "cooldowns": {},
- "last_pass_ts": 1798079248.3592105,
+ "last_pass_ts": 1798080126.5860116,
  "mode": "paper"
 }
