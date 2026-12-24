@@ -1541,3 +1541,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-24T23:00:41+02:00,BUY,ONDOUSDT,12.36,0.1617,0.001959,0,32.0327,breakout >0.1615 vol x3.7 atr 0.17% cost $1.999
 2026-12-24T23:00:42+02:00,BUY,ZECUSDT,0.002,760.23,0.00149,0,30.5108,breakout >756.86 vol x3.2 atr 0.12% cost $1.520
 2026-12-24T23:00:43+02:00,BUY,XRPUSDT,2.5,0.7998,0.003919,0,28.5073,breakout >0.7983 vol x2.2 atr 0.12% cost $1.999
+2026-12-24T23:09:36+02:00,SELL,ZECUSDT,0.002,755.88187,0.001482,-0.011668,30.0176,stop -0.50% (candle replay)
