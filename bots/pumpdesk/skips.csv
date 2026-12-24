@@ -52,3 +52,4 @@ time_sast,symbol,mint,decision,reason
 2026-12-24T17:13:13+02:00,Sexmas,RRSYUobzC78zkYq1WSYz8iy48t2NW3Up2WRUY4hpump,WATCH,"closest V-BDuEX2 (chased_pump, dumped -84% within 60m) match=64 [feature twin]"
 2026-12-24T20:09:41+02:00,Etchz,HzBPThrLmoHZp5o9rf3Vq1k7ZAi7vwWp5WzAiMutpump,SKIP,"closest V-BDuEX2 (chased_pump, dumped -84% within 60m) match=87 [feature twin]"
 2026-12-24T20:10:11+02:00,PR,3YPW1FMgpCaZM7iJnPCJaNZs5PemsJ771MZmFToLpump,WATCH,"closest V-CcPxz7 (serial_dev, dumped -68% within 60m) match=72 [feature twin]"
+2026-12-24T21:44:25+02:00,FRESCO,7mdGzMaayZGJeHWBrTQetmgo2bGpWA5mRTPXd93Ypump,WATCH,"closest V-28g7Tk (no_clear_pattern, dumped -65% within 60m) match=62 [feature twin]"
