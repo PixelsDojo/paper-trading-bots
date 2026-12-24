@@ -531,3 +531,4 @@ time_sast,kills_json
 2026-12-24T15:44:05+02:00,"{""few_holders"": 1}"
 2026-12-24T15:53:24+02:00,"{""few_holders"": 2, ""thin_liquidity"": 2}"
 2026-12-24T16:03:16+02:00,"{""few_holders"": 11, ""thin_liquidity"": 22}"
+2026-12-24T16:12:33+02:00,"{""chased_pump"": 1, ""few_holders"": 7, ""thin_liquidity"": 40}"
