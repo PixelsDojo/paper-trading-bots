@@ -120,3 +120,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-23T18:30:33+02:00,SELL,GRIFFAIN-USDC,108.180777,0.00913167,0.00615,-0.01213,9.4276,"trailing stop (peak +9.1%, now -1.2%) [jupiter]"
 2026-12-23T19:14:43+02:00,SELL,Pnut-USDC,156.119035,0.00661651,0.00616,0.03296,10.4606,"trailing stop (peak +7.8%, now +3.3%) [jupiter]"
 2026-12-24T04:42:06+02:00,BUY,MEW-USDC,3443.191600,0.00029043,0.00620,,9.4606,momentum 1h=+8.8% 5m=+3.5% 6h=+9.2% volx=5.7 buy=65% rt_cost=1.67% impact=0.00% [jupiter]
+2026-12-24T05:40:50+02:00,SELL,MEW-USDC,3443.191600,0.00027116,0.00618,-0.06634,10.3942,hard stop -6.6% [jupiter]
