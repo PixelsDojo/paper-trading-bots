@@ -1548,3 +1548,5 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-24T23:58:50+02:00,SELL,ONDOUSDT,12.33,0.1625,0.001964,-0.000224,33.9947,time-stop 22m +0.18%
 2026-12-24T23:58:55+02:00,BUY,ZECUSDT,0.002,766.74,0.001503,0,32.4598,breakout >763.51 vol x22.4 atr 0.20% cost $1.533
 2026-12-24T23:58:56+02:00,BUY,BCHUSDT,0.01,183.5,0.001798,0,30.623,breakout >183.7 vol x2.4 atr 0.18% cost $1.835
+2026-12-25T00:12:15+02:00,SELL,ZECUSDT,0.002,765.826895,0.001501,-0.00483,32.1531,"lock-stop +0.15% (peak 0.69%, candle replay)"
+2026-12-25T00:12:23+02:00,BUY,SOLUSDT,0.033,60.48,0.001956,0,30.1553,breakout >60.5 vol x4.0 atr 0.12% cost $1.996
