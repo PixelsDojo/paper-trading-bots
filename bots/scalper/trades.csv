@@ -1501,3 +1501,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-24T11:34:13+02:00,BUY,ZECUSDT,0.002,743.83,0.001458,0,32.6703,breakout >732.21 vol x21.7 atr 0.21% cost $1.488
 2026-12-24T11:51:35+02:00,SELL,ZECUSDT,0.002,749.78064,0.00147,0.008974,34.1684,take-profit +0.80% (candle replay)
 2026-12-24T12:53:13+02:00,BUY,WLDUSDT,7.4,0.2671,0.001937,0,32.1899,breakout >0.2664 vol x2.5 atr 0.26% cost $1.977
+2026-12-24T13:01:37+02:00,SELL,WLDUSDT,7.4,0.2673669,0.001939,-0.001901,34.1665,"lock-stop +0.15% (peak 0.79%, candle replay)"
