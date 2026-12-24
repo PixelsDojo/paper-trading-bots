@@ -2299,3 +2299,6 @@ time_sast,symbol,price,ema_fast,ema_slow,decision
 2026-12-24T17:13:52+02:00,ETHUSDT,1601.23,1553.9916,1533.5898,signal blocked: halted: 3 losses in a row
 2026-12-24T17:13:54+02:00,SOLUSDT,61.99,60.0864,59.4242,signal blocked: halted: 3 losses in a row
 2026-12-24T17:13:56+02:00,XRPUSDT,0.8236,0.7884,0.777,signal blocked: halted: 3 losses in a row
+2026-12-24T17:43:23+02:00,ETHUSDT,1579.83,1552.0231,1532.7792,signal blocked: halted: 3 losses in a row
+2026-12-24T17:43:24+02:00,SOLUSDT,61.41,60.0302,59.401,signal blocked: halted: 3 losses in a row
+2026-12-24T17:43:26+02:00,XRPUSDT,0.8173,0.7878,0.7767,signal blocked: halted: 3 losses in a row
