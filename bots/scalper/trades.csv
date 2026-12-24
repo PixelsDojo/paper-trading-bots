@@ -1557,3 +1557,7 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-25T00:21:22+02:00,BUY,XRPUSDT,2.4,0.806,0.003791,0,28.0847,breakout >0.8022 vol x3.6 atr 0.15% cost $1.934
 2026-12-25T00:21:23+02:00,BUY,LINKUSDT,0.25,7.93,0.001943,0,26.1003,breakout >7.9 vol x3.5 atr 0.26% cost $1.982
 2026-12-25T00:21:24+02:00,BUY,SUIUSDT,3.4,0.5814,0.001937,0,24.1216,breakout >0.5792 vol x3.5 atr 0.15% cost $1.977
+2026-12-25T00:30:05+02:00,SELL,WLDUSDT,7.6,0.2615611,0.001948,-0.00191,26.1075,"lock-stop +0.15% (peak 0.61%, candle replay)"
+2026-12-25T00:30:08+02:00,SELL,SUIUSDT,3.4,0.58100935,0.001936,-0.005201,28.081,"lock-stop +0.15% (peak 0.53%, candle replay)"
+2026-12-25T00:30:17+02:00,BUY,HYPEUSDT,0.02,70.731,0.001386,0,26.665,breakout >70.273 vol x12.8 atr 0.19% cost $1.415
+2026-12-25T00:30:18+02:00,BUY,LTCUSDT,0.047,42.46,0.001956,0,24.6674,breakout >42.48 vol x3.3 atr 0.17% cost $1.996
