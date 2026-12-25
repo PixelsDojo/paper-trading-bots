@@ -59,3 +59,5 @@ time_sast,symbol,mint,decision,reason
 2026-12-25T16:27:35+02:00,Routez,8C6Cg6aueWin46p5BXuQWivwmd5XiuC8FtYSm3pwpump,CLEAR-NOBUY,"closest V-GMrFn8 (thin_holders, dumped -71% within 60m) match=53 [feature twin]; no entry signal"
 2026-12-25T17:37:40+02:00,Pumpmas,9qSojQDhhqsbnCsrFeK6KCV7ZJLcYBNW849ofsgBpump,SKIP,"closest T-1797996664 (chased_pump, -0.963 USD, hard stop -96.3%) match=80 [feature twin]"
 2026-12-25T18:19:09+02:00,RLINE,5tKpZHA6DfSNdjUKbLZe63mRbbPEsGiEfyXandsspump,WATCH,"closest V-GMrFn8 (thin_holders, dumped -71% within 60m) match=64 [feature twin]"
+2026-12-26T00:56:39+02:00,LATHEN,97vm32sEneqxMkuZr8bBLoHheVBxobb5ga4yXqxQpump,SKIP,"closest V-GMrFn8 (thin_holders, dumped -71% within 60m) match=87 [feature twin]"
+2026-12-26T00:56:39+02:00,JELLYLLM,75Peb7Eughb2ugQ5fezAPEq1r4dUXGPmjE5avTK7GdTT,WATCH,"closest V-8gPRnB (chased_pump, dumped -60% within 60m) match=72 [feature twin]"
