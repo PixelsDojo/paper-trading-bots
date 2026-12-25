@@ -54,3 +54,4 @@ time_sast,symbol,mint,decision,reason
 2026-12-24T20:10:11+02:00,PR,3YPW1FMgpCaZM7iJnPCJaNZs5PemsJ771MZmFToLpump,WATCH,"closest V-CcPxz7 (serial_dev, dumped -68% within 60m) match=72 [feature twin]"
 2026-12-24T21:44:25+02:00,FRESCO,7mdGzMaayZGJeHWBrTQetmgo2bGpWA5mRTPXd93Ypump,WATCH,"closest V-28g7Tk (no_clear_pattern, dumped -65% within 60m) match=62 [feature twin]"
 2026-12-25T02:54:14+02:00,entropy,5ZCEyzNcQzmeDcTofrVRvyVyBcxzRTg7pTwpEBtPpump,WATCH,"closest V-GMrFn8 (thin_holders, dumped -71% within 60m) match=71 [feature twin]"
+2026-12-25T13:22:04+02:00,ZBOND,AeUtyij6nnZm3yRd2FZaWWkhYJ48Br1aZfKDKDxwpump,WATCH,"closest V-GMrFn8 (thin_holders, dumped -71% within 60m) match=66 [feature twin]"
