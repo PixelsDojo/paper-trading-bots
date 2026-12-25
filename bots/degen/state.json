@@ -1,15 +1,27 @@
 {
- "cash": 10.31261364992156,
- "positions": {},
+ "cash": 9.31261364992156,
+ "positions": {
+  "Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump": {
+   "sym": "neet",
+   "qty": 31.593592,
+   "qty_raw": 31593592,
+   "entry_px": 0.03165198816266286,
+   "cost_usd": 1.0,
+   "entry_ts": 1798199783.468406,
+   "mark": 0.9917262671632787,
+   "peak": 0.9917262671632787,
+   "last_ok_ts": 1798199783.468406
+  }
+ },
  "day": "2026-12-25",
  "day_start_equity": 10.31261364992156,
- "day_pnl": 0.0,
+ "day_pnl": -0.008273732836721948,
  "halted": false,
  "halt_reason": "",
  "realized_total": -0.6873863500784371,
  "start_equity": 11.0,
- "equity": 10.312614,
+ "equity": 10.30434,
  "cooldowns": {},
- "last_pass_ts": 1798198901.5825202,
+ "last_pass_ts": 1798199783.468406,
  "mode": "paper"
 }
