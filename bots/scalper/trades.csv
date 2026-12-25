@@ -1595,3 +1595,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-25T09:56:08+02:00,BUY,SUIUSDT,3.3,0.5928,0.001917,0,27.8904,breakout >0.5907 vol x5.2 atr 0.16% cost $1.956
 2026-12-25T09:56:09+02:00,BUY,XRPUSDT,2.4,0.82,0.003857,0,25.9185,breakout >0.8177 vol x5.0 atr 0.15% cost $1.968
 2026-12-25T09:56:10+02:00,BUY,WLDUSDT,7.5,0.2655,0.001951,0,23.9253,breakout >0.2652 vol x4.6 atr 0.29% cost $1.991
+2026-12-25T10:00:35+02:00,SELL,WLDUSDT,7.5,0.2636,0.001937,-0.018139,25.9004,stop -0.72%
