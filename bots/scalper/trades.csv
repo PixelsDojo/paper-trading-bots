@@ -1589,3 +1589,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-25T07:47:03+02:00,BUY,BCHUSDT,0.01,186.8,0.001831,0,31.9462,breakout >186.3 vol x4.0 atr 0.18% cost $1.868
 2026-12-25T08:08:55+02:00,SELL,BCHUSDT,0.01,186.3,0.001826,-0.008656,33.8074,time-stop 22m -0.27%
 2026-12-25T09:13:35+02:00,BUY,BCHUSDT,0.01,186.8,0.001831,0,31.9376,breakout >186.7 vol x2.7 atr 0.16% cost $1.868
+2026-12-25T09:29:57+02:00,SELL,BCHUSDT,0.01,185.773067,0.001821,-0.013921,33.7935,stop -0.50% (candle replay)
