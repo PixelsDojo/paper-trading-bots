@@ -67,3 +67,5 @@ time_sast,symbol,mint,decision,reason
 2026-12-26T19:08:17+02:00,OWL,ERQDXR4SPkHwo4E28xdRQcHQoEGpBbvdKE43dPwtcow1,WATCH,"closest V-tWcmRG (chased_pump, dumped -52% within 60m) match=64 [feature twin]"
 2026-12-26T19:40:12+02:00,OSEIBO,3jxnC2TnpyaagRJ56jyNw2xN8UQeTLBp78FKwRRapump,WATCH,"closest V-tWcmRG (chased_pump, dumped -52% within 60m) match=66 [feature twin]"
 2026-12-26T20:46:35+02:00,NYNM,gLBEJu55VCwBYbUUte3VGRoazHeotxMYhuWCwcypump,SKIP,"closest V-HDnUzz (sellers_in_control, dumped -74% within 60m) match=83 [feature twin]"
+2026-12-26T23:13:10+02:00,BEEBRAIN,BTo5AX5ehDpGnYQqZBxRYprqPvgKknhHeYVwRnUjpump,WATCH,"closest V-5rV9rW (chased_pump, dumped -97% within 60m) match=75 [feature twin]"
+2026-12-26T23:13:40+02:00,BEEBRAIN,BTo5AX5ehDpGnYQqZBxRYprqPvgKknhHeYVwRnUjpump,SKIP,"closest V-5rV9rW (chased_pump, dumped -97% within 60m) match=82 [feature twin]"
