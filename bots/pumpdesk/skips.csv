@@ -65,3 +65,4 @@ time_sast,symbol,mint,decision,reason
 2026-12-26T03:15:20+02:00,ILy,tWcmRG9a6qMrYwjU3X27UBNtvSnAq99vWkrMSSppump,SKIP,"closest V-A6bwXx (no_clear_pattern, dumped -65% within 60m) match=82 [feature twin]"
 2026-12-26T14:06:27+02:00,Freepad,7dyHZRMPZmbsw8oho89Yj6ZX43o4MnkstyXyRrZRpump,WATCH,"closest V-aQfFns (no_clear_pattern, dumped -87% within 60m) match=74 [feature twin]"
 2026-12-26T19:08:17+02:00,OWL,ERQDXR4SPkHwo4E28xdRQcHQoEGpBbvdKE43dPwtcow1,WATCH,"closest V-tWcmRG (chased_pump, dumped -52% within 60m) match=64 [feature twin]"
+2026-12-26T19:40:12+02:00,OSEIBO,3jxnC2TnpyaagRJ56jyNw2xN8UQeTLBp78FKwRRapump,WATCH,"closest V-tWcmRG (chased_pump, dumped -52% within 60m) match=66 [feature twin]"
