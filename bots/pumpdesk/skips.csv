@@ -62,3 +62,4 @@ time_sast,symbol,mint,decision,reason
 2026-12-26T00:56:39+02:00,LATHEN,97vm32sEneqxMkuZr8bBLoHheVBxobb5ga4yXqxQpump,SKIP,"closest V-GMrFn8 (thin_holders, dumped -71% within 60m) match=87 [feature twin]"
 2026-12-26T00:56:39+02:00,JELLYLLM,75Peb7Eughb2ugQ5fezAPEq1r4dUXGPmjE5avTK7GdTT,WATCH,"closest V-8gPRnB (chased_pump, dumped -60% within 60m) match=72 [feature twin]"
 2026-12-26T02:00:35+02:00,ESTATE,5BhU6mkN9aMRA4HpcmC7dyiRJ6BXEwrpXGJwmnXTpump,SKIP,"closest V-CKoxbu (chased_pump, dumped -75% within 60m) match=82 [feature twin]"
+2026-12-26T03:15:20+02:00,ILy,tWcmRG9a6qMrYwjU3X27UBNtvSnAq99vWkrMSSppump,SKIP,"closest V-A6bwXx (no_clear_pattern, dumped -65% within 60m) match=82 [feature twin]"
