@@ -1648,3 +1648,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-26T01:15:31+02:00,BUY,LINKUSDT,0.25,7.95,0.001948,0,29.9836,breakout >7.95 vol x5.1 atr 0.17% cost $1.988
 2026-12-26T01:24:05+02:00,SELL,ZECUSDT,0.002,814.95501865,0.001597,-0.012213,31.6119,stop -0.50% (candle replay)
 2026-12-26T01:36:49+02:00,SELL,LINKUSDT,0.25,7.93,0.001943,-0.008891,33.5924,time-stop 21m -0.25%
+2026-12-26T07:33:29+02:00,BUY,TAOUSDT,0.011,173.11,0.001866,0,31.6864,breakout >172.76 vol x2.8 atr 0.13% cost $1.904
