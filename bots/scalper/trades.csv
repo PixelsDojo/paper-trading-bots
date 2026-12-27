@@ -1684,3 +1684,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-27T04:12:57+02:00,SELL,LINKUSDT,0.25,7.76706452,0.001903,-0.01455,33.4843,stop -0.50% (candle replay)
 2026-12-27T08:34:39+02:00,BUY,TAOUSDT,0.011,181.41,0.001956,0,31.4869,breakout >181.26 vol x9.5 atr 0.13% cost $1.996
 2026-12-27T08:56:33+02:00,SELL,TAOUSDT,0.011,180.89,0.00195,-0.009626,33.4747,time-stop 22m -0.29%
+2026-12-27T09:09:55+02:00,BUY,TAOUSDT,0.01,181.91,0.001783,0,31.6538,breakout >182.16 vol x3.5 atr 0.13% cost $1.819
