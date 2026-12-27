@@ -1,18 +1,18 @@
 {
- "built": 1798373510.6337755,
- "built_sast": "2026-12-27T14:11:50+02:00",
+ "built": 1798377151.2684329,
+ "built_sast": "2026-12-27T15:12:31+02:00",
  "pairs": [
   {
    "symbol": "ETHUSDT",
-   "quote_vol": 40189816.021,
-   "spread": 0.00028,
+   "quote_vol": 39882236.825,
+   "spread": 0.00023,
    "min_qty": 0.0003,
    "min_val": 1.0,
    "step": 0.0001
   },
   {
    "symbol": "XRPUSDT",
-   "quote_vol": 24367390.997,
+   "quote_vol": 24563870.818,
    "spread": 0.00062,
    "min_qty": 0.1,
    "min_val": 1.0,
@@ -20,7 +20,7 @@
   },
   {
    "symbol": "SOLUSDT",
-   "quote_vol": 10477800.062,
+   "quote_vol": 10466389.743,
    "spread": 0.00066,
    "min_qty": 0.008,
    "min_val": 1.0,
@@ -28,23 +28,31 @@
   },
   {
    "symbol": "ZECUSDT",
-   "quote_vol": 3007959.74,
-   "spread": 0.00082,
+   "quote_vol": 3078967.479,
+   "spread": 0.0014,
    "min_qty": 0.001,
    "min_val": 1.0,
    "step": 0.001
   },
   {
    "symbol": "BNBUSDT",
-   "quote_vol": 2709128.446,
-   "spread": 0.00045,
+   "quote_vol": 2753612.138,
+   "spread": 0.00034,
    "min_qty": 0.0001,
    "min_val": 1.0,
    "step": 0.01
   },
   {
+   "symbol": "ENAUSDT",
+   "quote_vol": 1946579.663,
+   "spread": 0.0023,
+   "min_qty": 4.48,
+   "min_val": 1.0,
+   "step": 0.01
+  },
+  {
    "symbol": "TRXUSDT",
-   "quote_vol": 1900790.442,
+   "quote_vol": 1893495.686,
    "spread": 0.0007,
    "min_qty": 2.2,
    "min_val": 1.0,
@@ -52,7 +60,7 @@
   },
   {
    "symbol": "TAOUSDT",
-   "quote_vol": 1846592.93,
+   "quote_vol": 1827977.254,
    "spread": 0.00064,
    "min_qty": 0.003,
    "min_val": 1.0,
@@ -60,15 +68,15 @@
   },
   {
    "symbol": "LTCUSDT",
-   "quote_vol": 1370195.476,
-   "spread": 0.0007,
+   "quote_vol": 1408187.672,
+   "spread": 0.00094,
    "min_qty": 0.013,
    "min_val": 1.0,
    "step": 0.001
   },
   {
    "symbol": "SUIUSDT",
-   "quote_vol": 1302768.736,
+   "quote_vol": 1129704.679,
    "spread": 0.00052,
    "min_qty": 0.8,
    "min_val": 1.0,
@@ -76,8 +84,8 @@
   },
   {
    "symbol": "HYPEUSDT",
-   "quote_vol": 1059112.579,
-   "spread": 0.00199,
+   "quote_vol": 1065457.732,
+   "spread": 0.0021,
    "min_qty": 0.01,
    "min_val": 1.0,
    "step": 0.01
