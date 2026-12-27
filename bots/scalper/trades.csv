@@ -1689,3 +1689,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-27T10:09:38+02:00,BUY,TAOUSDT,0.01,184.91,0.001812,0,31.6188,breakout >184.26 vol x13.6 atr 0.19% cost $1.849
 2026-12-27T10:13:40+02:00,SELL,TAOUSDT,0.01,183.89345728,0.001802,-0.01378,33.456,stop -0.50% (candle replay)
 2026-12-27T11:44:32+02:00,BUY,TAOUSDT,0.01,184.11,0.001804,0,31.6131,breakout >184.16 vol x22.6 atr 0.15% cost $1.841
+2026-12-27T12:06:15+02:00,SELL,TAOUSDT,0.01,184.04793,0.001804,-0.004229,33.4517,"lock-stop +0.15% (peak 0.57%, candle replay)"
