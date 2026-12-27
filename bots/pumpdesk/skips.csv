@@ -73,3 +73,4 @@ time_sast,symbol,mint,decision,reason
 2026-12-27T00:56:12+02:00,fly,CciLtQ2NZQFCoVza75ZvuoxYUHa8sgbXGH5NdKSFyzRx,SKIP,"closest V-97vm32 (thin_holders, dumped -67% within 60m) match=85 [feature twin]"
 2026-12-27T00:56:12+02:00,W3BBER,PzeLR28oqvKXeVUSNL2FQirncMijUbhmbwbawrbpump,WATCH,"closest V-97vm32 (thin_holders, dumped -67% within 60m) match=74 [feature twin]"
 2026-12-27T03:02:16+02:00,QPUMP,QNTHvMNPbj2fBVEFmsggwXGjP2xybWDC7FhtDjtJyvK,SKIP,"closest V-tWcmRG (chased_pump, dumped -52% within 60m) match=87 [feature twin]"
+2026-12-27T07:18:03+02:00,HANDOFF,CU39WfimPjZHrN4edWTtekE3b9YP6bwJsQUG5NREpump,WATCH,"closest V-tWcmRG (chased_pump, dumped -52% within 60m) match=75 [feature twin]"
