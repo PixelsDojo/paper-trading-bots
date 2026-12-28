@@ -149,3 +149,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-28T00:33:24+02:00,SELL,TROLL-USDC,41.665023,0.02366083,0.00630,-0.01417,10.3266,"trailing stop (peak +9.6%, now -1.4%) [jupiter]"
 2026-12-28T06:04:16+02:00,BUY,arc-USDC,32.711938,0.03056988,0.00623,,9.3266,momentum 1h=+4.5% 5m=+1.2% 6h=+8.0% volx=3.1 buy=66% rt_cost=1.42% impact=0.00% [jupiter]
 2026-12-28T11:08:09+02:00,BUY,Ban-USDC,16.348084,0.06116925,0.00615,,8.3266,momentum 1h=+4.8% 5m=+0.1% 6h=+13.9% volx=2.1 buy=57% rt_cost=1.72% impact=0.00% [jupiter]
+2026-12-28T12:06:15+02:00,SELL,arc-USDC,32.711938,0.03294932,0.00616,0.07784,9.4045,max hold 6h [jupiter]
