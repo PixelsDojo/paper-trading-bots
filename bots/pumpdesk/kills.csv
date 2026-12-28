@@ -1140,3 +1140,4 @@ time_sast,kills_json
 2026-12-28T18:05:58+02:00,"{""few_holders"": 1, ""thin_liquidity"": 27}"
 2026-12-28T18:15:46+02:00,"{""few_holders"": 5, ""thin_liquidity"": 47}"
 2026-12-28T18:25:23+02:00,"{""few_holders"": 2, ""thin_liquidity"": 22}"
+2026-12-28T18:34:49+02:00,"{""few_holders"": 3, ""serial_dev"": 1, ""thin_liquidity"": 15}"
