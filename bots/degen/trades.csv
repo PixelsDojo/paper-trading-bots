@@ -151,3 +151,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-28T11:08:09+02:00,BUY,Ban-USDC,16.348084,0.06116925,0.00615,,8.3266,momentum 1h=+4.8% 5m=+0.1% 6h=+13.9% volx=2.1 buy=57% rt_cost=1.72% impact=0.00% [jupiter]
 2026-12-28T12:06:15+02:00,SELL,arc-USDC,32.711938,0.03294932,0.00616,0.07784,9.4045,max hold 6h [jupiter]
 2026-12-28T15:44:40+02:00,BUY,USELESS-USDC,8.690836,0.11506373,0.00622,,8.4045,momentum 1h=+4.4% 5m=+2.0% 6h=+6.6% volx=2.0 buy=77% rt_cost=1.35% impact=0.08% [jupiter]
+2026-12-28T17:12:41+02:00,SELL,Ban-USDC,16.348084,0.06930401,0.00620,0.13299,9.5375,take-profit +13.3% [jupiter]
