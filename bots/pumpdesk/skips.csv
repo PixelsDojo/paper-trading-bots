@@ -77,3 +77,4 @@ time_sast,symbol,mint,decision,reason
 2026-12-27T12:30:21+02:00,APPBACK,4uaaJjuXdsFjA1FyQVHfLxh3kaDMcpscAwgDfS2Zpump,WATCH,"closest V-F2waa4 (serial_dev, dumped -28% within 60m) match=66 [feature twin]"
 2026-12-27T13:08:51+02:00,CIRCUIT,2osB66YQz2o9Vts2aPAFLskDXQBQEFTNKSpYCuFUpump,SKIP,"closest V-tWcmRG (chased_pump, dumped -52% within 60m) match=89 [feature twin]"
 2026-12-27T20:48:34+02:00,PAIRED,6QbyhA6KzHkvtkpnQGBvT7rnqqu1aDTUFDK5r5Hypump,WATCH,"closest V-CcPxz7 (serial_dev, dumped -68% within 60m) match=77 [feature twin]"
+2026-12-28T06:35:36+02:00,Cubecast,E1Cz59Adit2AYZxxPoh7kjxD8HPdcNSXb5kEZH74pump,WATCH,"closest V-97vm32 (thin_holders, dumped -67% within 60m) match=70 [feature twin]"
