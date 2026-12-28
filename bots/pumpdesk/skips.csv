@@ -79,3 +79,4 @@ time_sast,symbol,mint,decision,reason
 2026-12-27T20:48:34+02:00,PAIRED,6QbyhA6KzHkvtkpnQGBvT7rnqqu1aDTUFDK5r5Hypump,WATCH,"closest V-CcPxz7 (serial_dev, dumped -68% within 60m) match=77 [feature twin]"
 2026-12-28T06:35:36+02:00,Cubecast,E1Cz59Adit2AYZxxPoh7kjxD8HPdcNSXb5kEZH74pump,WATCH,"closest V-97vm32 (thin_holders, dumped -67% within 60m) match=70 [feature twin]"
 2026-12-28T07:30:15+02:00,NYNM,8diq8isehdz2Va6sCzjt4EjQTvcEcUvr5EpZgZzNpump,CLEAR-NOBUY,"closest V-28g7Tk (no_clear_pattern, dumped -65% within 60m) match=50 [feature twin]; no entry signal"
+2026-12-28T08:11:58+02:00,NYNM,CSGmuSDtFDGxXAqWW7gUa67grehyWoBTQDEVqmXJpump,WATCH,"closest V-gLBEJu (sellers_in_control, dumped -80% within 60m) match=79 [feature twin]"
