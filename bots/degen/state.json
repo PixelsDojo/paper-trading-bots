@@ -8,9 +8,9 @@
    "entry_px": 0.061169247723464104,
    "cost_usd": 1.0,
    "entry_ts": 1798448889.2389226,
-   "mark": 1.083924933043512,
-   "peak": 1.083924933043512,
-   "last_ok_ts": 1798467231.5127554
+   "mark": 1.0953993698031959,
+   "peak": 1.0953993698031959,
+   "last_ok_ts": 1798468106.1835876
   },
   "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk": {
    "sym": "USELESS",
@@ -19,20 +19,20 @@
    "entry_px": 0.11506372919705309,
    "cost_usd": 1.0,
    "entry_ts": 1798465480.5888379,
-   "mark": 0.993486933043512,
+   "mark": 0.9875663698031959,
    "peak": 0.9963480065653928,
-   "last_ok_ts": 1798467231.5127554
+   "last_ok_ts": 1798468106.1835876
   }
  },
  "day": "2026-12-28",
  "day_start_equity": 10.416486144133813,
- "day_pnl": 0.06540269152603884,
+ "day_pnl": 0.0709565650454067,
  "halted": false,
  "halt_reason": "",
  "realized_total": -0.5955230304271661,
  "start_equity": 11.0,
- "equity": 10.481889,
+ "equity": 10.487443,
  "cooldowns": {},
- "last_pass_ts": 1798467231.5127554,
+ "last_pass_ts": 1798468106.1835876,
  "mode": "paper"
 }
