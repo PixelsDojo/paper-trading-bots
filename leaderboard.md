@@ -1,6 +1,6 @@
 # Paper leaderboard (practice money only)
 
-Updated 2026-12-28T23:53:08+02:00 SAST. Sorted by return %. Equity = cash + open positions at best bid (on-chain bots: executable sell quote). No real money, no keys.
+Updated 2026-12-28T23:54:35+02:00 SAST. Sorted by return %. Equity = cash + open positions at best bid (on-chain bots: executable sell quote). No real money, no keys.
 
 | # | Bot | Equity $ | Return | Closed trades | Win % | Fees $ | Max DD % | Open |
 |---|---|---|---|---|---|---|---|---|
@@ -10,4 +10,4 @@ Updated 2026-12-28T23:53:08+02:00 SAST. Sorted by return %. Equity = cash + open
 | 4 | Desk (bot 5 pumpfun memory) | 10.5676 | -3.93% | 4 | 50% | 0.0485 | 13.68 | 0 |
 | 5 | Hare (bot 2 scalper) | 33.1348 | -16.16% | 883 | 12% | 3.4476 | 16.26 | 0 |
 
-Ticker: ALIVE (last heartbeat 2026-12-28T23:43:59+02:00 SAST, 9 min ago; last dispatch degen 23:42, hare 23:43, phantom 23:30, pumpdesk 23:40, tortoise 23:30).
+Ticker: ALIVE (last heartbeat 2026-12-28T23:43:59+02:00 SAST, 11 min ago; last dispatch degen 23:42, hare 23:43, phantom 23:30, pumpdesk 23:40, tortoise 23:30).
