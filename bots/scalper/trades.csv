@@ -1793,3 +1793,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-29T05:22:38+02:00,BUY,ENAUSDT,15.77,0.1268,0.00196,0,31.0822,breakout >0.1264 vol x3.8 atr 0.29% cost $2.000
 2026-12-29T05:27:02+02:00,SELL,ENAUSDT,15.77,0.1259,0.001946,-0.018098,33.0657,stop -0.71%
 2026-12-29T05:39:55+02:00,BUY,LINKUSDT,0.26,7.68,0.001957,0,31.067,breakout >7.67 vol x4.6 atr 0.20% cost $1.997
+2026-12-29T05:48:49+02:00,SELL,LINKUSDT,0.26,7.666165,0.001953,-0.007507,33.0582,"lock-stop +0.15% (peak 0.52%, candle replay)"
