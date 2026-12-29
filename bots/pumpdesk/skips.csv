@@ -95,3 +95,4 @@ time_sast,symbol,mint,decision,reason
 2026-12-29T16:04:18+02:00,RECOIL,FqFuMM8VVVJWV99KiGd899HSc4KR1dGzuXRosTRSpump,WATCH,"closest V-tWcmRG (chased_pump, dumped -52% within 60m) match=74 [feature twin]"
 2026-12-29T16:04:49+02:00,RECOIL,FqFuMM8VVVJWV99KiGd899HSc4KR1dGzuXRosTRSpump,SKIP,"closest V-tWcmRG (chased_pump, dumped -52% within 60m) match=82 [feature twin]"
 2026-12-29T17:02:23+02:00,gln,6spaaNia33sUnzhgN5ixfW6zCE7w8DysaRjxdTbRpump,SKIP,"closest V-BTo5AX (chased_pump, dumped -97% within 60m) match=88 [feature twin]"
+2026-12-29T22:34:30+02:00,FIREWORK,9jkGie4oSuWencCRgC5kuyYSjCt2k77ZdoJN2aj6pump,SKIP,"closest V-A6bwXx (no_clear_pattern, dumped -65% within 60m) match=83 [feature twin]"
