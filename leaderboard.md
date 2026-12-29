@@ -1,6 +1,6 @@
 # Paper leaderboard (practice money only)
 
-Updated 2026-12-30T00:19:19+02:00 SAST. Sorted by return %. Equity = cash + open positions at best bid (on-chain bots: executable sell quote). No real money, no keys.
+Updated 2026-12-30T00:20:08+02:00 SAST. Sorted by return %. Equity = cash + open positions at best bid (on-chain bots: executable sell quote). No real money, no keys.
 
 | # | Bot | Equity $ | Return | Closed trades | Win % | Fees $ | Max DD % | Open |
 |---|---|---|---|---|---|---|---|---|
@@ -8,6 +8,6 @@ Updated 2026-12-30T00:19:19+02:00 SAST. Sorted by return %. Equity = cash + open
 | 2 | Phantom (bot 3 solana) | 10.8041 | -1.78% | 41 | 2% | 0.1200 | 1.79 | 0 |
 | 3 | Desk (bot 5 pumpfun memory) | 10.5676 | -3.93% | 4 | 50% | 0.0485 | 13.68 | 0 |
 | 4 | Degen (bot 4 memecoins) | 10.4399 | -5.09% | 83 | 39% | 1.0275 | 9.19 | 1 |
-| 5 | Hare (bot 2 scalper) | 32.8416 | -16.90% | 925 | 12% | 3.6161 | 17.06 | 2 |
+| 5 | Hare (bot 2 scalper) | 32.8211 | -16.95% | 926 | 12% | 3.6178 | 17.06 | 1 |
 
-Ticker: ALIVE (last heartbeat 2026-12-30T00:09:58+02:00 SAST, 9 min ago; last dispatch degen 00:00, hare 00:06, phantom 00:07, pumpdesk 00:09, tortoise 23:49).
+Ticker: ALIVE (last heartbeat 2026-12-30T00:09:58+02:00 SAST, 10 min ago; last dispatch degen 00:00, hare 00:06, phantom 00:07, pumpdesk 00:09, tortoise 23:49).
