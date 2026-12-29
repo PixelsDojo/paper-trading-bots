@@ -10,9 +10,9 @@
    "peak": 0.0
   }
  },
- "day": "2026-12-29",
- "day_start_equity": 33.134780648967904,
- "day_pnl": -0.30567796025984867,
+ "day": "2026-12-30",
+ "day_start_equity": 32.82524730830804,
+ "day_pnl": 0.0,
  "consec_losses": 3,
  "halted": false,
  "halt_reason": "",
