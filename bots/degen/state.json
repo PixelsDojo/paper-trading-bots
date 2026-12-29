@@ -1,29 +1,18 @@
 {
- "cash": 9.533646722983978,
- "positions": {
-  "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv": {
-   "sym": "PENGU",
-   "qty": 293.077891,
-   "qty_raw": 293077891,
-   "entry_px": 0.0034120622220527716,
-   "cost_usd": 1.0,
-   "entry_ts": 1798545985.6893737,
-   "mark": 0.9573632201937506,
-   "peak": 1.0269544449007735,
-   "last_ok_ts": 1798566851.414164
-  }
- },
+ "cash": 10.487363313497985,
+ "positions": {},
  "day": "2026-12-29",
  "day_start_equity": 10.533857122993666,
- "day_pnl": -0.04284717981593822,
+ "day_pnl": -0.04649380949568105,
  "halted": false,
  "halt_reason": "",
- "realized_total": -0.46635327701601703,
+ "realized_total": -0.5126366865020099,
  "start_equity": 11.0,
- "equity": 10.49101,
+ "equity": 10.487363,
  "cooldowns": {
-  "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": 1798573181.7866895
+  "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": 1798573181.7866895,
+  "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv": 1798574913.4098988
  },
- "last_pass_ts": 1798566851.414164,
+ "last_pass_ts": 1798567713.4098988,
  "mode": "paper"
 }
