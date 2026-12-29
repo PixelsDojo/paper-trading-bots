@@ -165,3 +165,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-29T17:29:30+02:00,SELL,ZEREBRO-USDC,44.505994,0.02172073,0.00623,-0.03330,8.5824,max hold 6h [jupiter]
 2026-12-29T19:39:41+02:00,SELL,TROLL-USDC,31.606311,0.03009713,0.00625,-0.04874,9.5336,max hold 6h [jupiter]
 2026-12-29T20:08:33+02:00,SELL,PENGU-USDC,293.077891,0.00325414,0.00619,-0.04628,10.4874,max hold 6h [jupiter]
+2026-12-29T21:50:02+02:00,BUY,TROLL-USDC,30.858790,0.03240568,0.00617,,9.4874,momentum 1h=+7.0% 5m=+0.5% 6h=-0.1% volx=2.0 buy=75% rt_cost=1.42% impact=0.12% [jupiter]
