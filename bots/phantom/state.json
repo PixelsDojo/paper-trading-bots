@@ -1,28 +1,15 @@
 {
- "cash": 9.81324038644,
- "positions": {
-  "SOLUSDC": {
-   "qty": 0.016584899,
-   "entry": 60.20506205365848,
-   "entry_ts": 1798516756.779762,
-   "peak": 60.34,
-   "a": 0.003977461054027178,
-   "cost_usd": 1.0,
-   "cost_pct": 0.001505,
-   "tp": 60.803720277592774,
-   "stop": 59.904036743390186,
-   "src": "jupiter"
-  }
- },
+ "cash": 10.804138278303993,
+ "positions": {},
  "day": "2026-12-29",
  "day_start_equity": 10.822597905807767,
- "day_pnl": -0.01194169350776697,
+ "day_pnl": -0.01845962750377339,
  "halted": false,
  "halt_reason": "",
- "realized_total": -0.1867596135600057,
+ "realized_total": -0.19586172169601346,
  "start_equity": 11.0,
- "equity": 10.808936,
- "cooldown_until": 1798510089.9406874,
- "last_pass_ts": 1798526347.6385586,
+ "equity": 10.804138,
+ "cooldown_until": 1798533183.320528,
+ "last_pass_ts": 1798529583.3205602,
  "mode": "paper"
 }
