@@ -1845,3 +1845,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-29T23:13:12+02:00,BUY,ENAUSDT,16.96,0.1179,0.00196,0,30.8587,breakout >0.1179 vol x4.5 atr 0.16% cost $2.000
 2026-12-29T23:13:12+02:00,BUY,LTCUSDT,0.05,39.67,0.001944,0,28.8732,breakout >39.69 vol x4.3 atr 0.14% cost $1.984
 2026-12-29T23:13:13+02:00,BUY,TAOUSDT,0.011,176.31,0.001901,0,26.9319,breakout >175.55 vol x2.3 atr 0.21% cost $1.939
+2026-12-29T23:31:39+02:00,SELL,TAOUSDT,0.011,175.09,0.001887,-0.017208,28.856,stop -0.69%
