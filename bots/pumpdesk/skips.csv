@@ -94,3 +94,4 @@ time_sast,symbol,mint,decision,reason
 2026-12-29T15:04:07+02:00,Minedex,GCVRHNt7Hj8EPTfC8aQ9cRXLnbmgnHodNRT6gQn5pump,CLEAR-NOBUY,"closest V-FVQ5vP (no_clear_pattern, dumped -71% within 60m) match=54 [feature twin]; no entry signal"
 2026-12-29T16:04:18+02:00,RECOIL,FqFuMM8VVVJWV99KiGd899HSc4KR1dGzuXRosTRSpump,WATCH,"closest V-tWcmRG (chased_pump, dumped -52% within 60m) match=74 [feature twin]"
 2026-12-29T16:04:49+02:00,RECOIL,FqFuMM8VVVJWV99KiGd899HSc4KR1dGzuXRosTRSpump,SKIP,"closest V-tWcmRG (chased_pump, dumped -52% within 60m) match=82 [feature twin]"
+2026-12-29T17:02:23+02:00,gln,6spaaNia33sUnzhgN5ixfW6zCE7w8DysaRjxdTbRpump,SKIP,"closest V-BTo5AX (chased_pump, dumped -97% within 60m) match=88 [feature twin]"
