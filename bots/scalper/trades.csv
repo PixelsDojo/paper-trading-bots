@@ -1823,3 +1823,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-29T18:18:39+02:00,BUY,ZECUSDT,0.002,866.14,0.001698,0,31.2332,breakout >851 vol x3.3 atr 0.46% cost $1.732
 2026-12-29T18:22:49+02:00,SELL,ZECUSDT,0.002,860.22967,0.001686,-0.015204,32.952,stop -0.50% (candle replay)
 2026-12-29T18:53:17+02:00,BUY,TAOUSDT,0.011,176.01,0.001897,0,31.014,breakout >176.06 vol x12.3 atr 0.15% cost $1.936
+2026-12-29T19:15:30+02:00,SELL,TAOUSDT,0.011,175.49,0.001892,-0.009509,32.9425,time-stop 22m -0.30%
