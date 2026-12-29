@@ -88,3 +88,4 @@ time_sast,symbol,mint,decision,reason
 2026-12-28T23:02:08+02:00,NEARBY,FVQ5vPDydLuPveN4XLSAzYTLnxFFZWVuTzSBQmnearbY,SKIP,"closest V-A6bwXx (no_clear_pattern, dumped -65% within 60m) match=85 [feature twin]"
 2026-12-29T03:07:59+02:00,Consol,B8JAJWuRMwjuFRiVY4EL517ZgiDwH2kXaiGoagFPpump,WATCH,"closest V-2osB66 (chased_pump, dumped -79% within 60m) match=73 [feature twin]"
 2026-12-29T06:31:10+02:00,NYNM,CimEiwHYZCuQ3V4JcJF3ze94TYUe6jpe7vsa2Apipump,WATCH,"closest V-HDnUzz (sellers_in_control, dumped -74% within 60m) match=73 [feature twin]"
+2026-12-29T06:44:25+02:00,Fuel,DQyhzAhdy3hTT2xMr1KCdfGHS9aAQbrkYBZSEYQ9pump,SKIP,"closest V-2osB66 (chased_pump, dumped -79% within 60m) match=81 [feature twin]"
