@@ -9,18 +9,16 @@
  "realized_total": -1.090934723069761,
  "start_equity": 11.0,
  "equity": 9.909065,
- "cooldowns": {
-  "5UrY5g47ZY71DkS8h3ikwhHFSaD3yckC316Z4AUppump": 1798617852.00561
- },
- "last_pass_ts": 1798617448.6210806,
+ "cooldowns": {},
+ "last_pass_ts": 1798618039.3804262,
  "mode": "paper",
  "loss_streak": 2,
  "pause_until": 0,
  "last_loss_ids": [],
  "stats": {
   "KILL": {
-   "dumped": 3646,
-   "flat": 51503,
+   "dumped": 3650,
+   "flat": 51572,
    "up2x": 183
   },
   "SKIP": {
