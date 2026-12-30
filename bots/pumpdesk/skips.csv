@@ -108,3 +108,4 @@ time_sast,symbol,mint,decision,reason
 2026-12-30T19:51:20+02:00,RATMM,9pzDNjm3MDJLkTSBPbUHh75g3G58G3GyNwyjJHfHnRAT,SKIP,"closest V-3J6kHo (no_clear_pattern, dumped -73% within 60m) match=83 [feature twin]"
 2026-12-30T20:20:35+02:00,HOARD,DYsMhm3viL2L5v67B67Lr7Bqd3GGWqmySK8V4WCCpump,SKIP,"closest V-A6bwXx (no_clear_pattern, dumped -65% within 60m) match=83 [feature twin]"
 2026-12-30T21:56:36+02:00,MARGIN,4JpHj8GyJyFhYZDpgwP8y3qPGod3CQ9wVGU84d99pump,WATCH,"closest V-DQyhzA (chased_pump, dumped -55% within 60m) match=79 [feature twin]"
+2026-12-30T22:24:22+02:00,NŪ,4bmZnaBT7wj1SbkdXo7ci2578r8KMdYFZQzcvovgpump,SKIP,"closest V-aQfFns (no_clear_pattern, dumped -87% within 60m) match=87 [feature twin]"
