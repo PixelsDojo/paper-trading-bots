@@ -1,24 +1,55 @@
 {
- "cash": 10.567585739359801,
- "positions": {},
+ "cash": 9.567585739359801,
+ "positions": {
+  "5UrY5g47ZY71DkS8h3ikwhHFSaD3yckC316Z4AUppump": {
+   "sym": "FCR",
+   "qty": 209821.286812,
+   "qty_raw": 209821286812,
+   "entry_px": 4.765960666784017e-06,
+   "cost_usd": 1.0,
+   "entry_ts": 1798614907.954137,
+   "mark": 0.9681807125262971,
+   "peak": 0.9688097125262971,
+   "last_ok_ts": 1798615121.2803845,
+   "dev": "9RmQd4G711qXXEFsRJmfUqPcvNLsPUsUhD5BnaV3MfhW",
+   "f": {
+    "age_min": 17.4,
+    "mcap": 4704.24045269667,
+    "holders": 1011,
+    "liq": 3012.709587256197,
+    "top10": 1.069228388248,
+    "dev_pct": null,
+    "dev_mints": 1,
+    "chg1h": 0.7765989684942819,
+    "chg5m": 0.09111716056506408,
+    "buy_share5m": 0.9219512195121952,
+    "net_buyers5m": 322,
+    "mint_off": true,
+    "freeze_off": true,
+    "px": 4.704240452696671e-06,
+    "dev": "9RmQd4G711qXXEFsRJmfUqPcvNLsPUsUhD5BnaV3MfhW"
+   },
+   "why": "desk: clear [closest V-Hao1AW (chased_pump, dumped -85% within 60m) match=29 [feature twin]] 5m=+0.1% buy=92% age=17.4m mcap=4704 holders=1011 rt_cost"
+  }
+ },
  "day": "2026-12-30",
  "day_start_equity": 10.567585739359801,
- "day_pnl": 0.0,
+ "day_pnl": -0.03181928747370222,
  "halted": false,
  "halt_reason": "",
  "realized_total": -0.4324142606401986,
  "start_equity": 11.0,
- "equity": 10.567586,
+ "equity": 10.535766,
  "cooldowns": {},
- "last_pass_ts": 1798614548.8429625,
+ "last_pass_ts": 1798615121.6378407,
  "mode": "paper",
  "loss_streak": 1,
  "pause_until": 0,
  "last_loss_ids": [],
  "stats": {
   "KILL": {
-   "dumped": 3643,
-   "flat": 51412,
+   "dumped": 3646,
+   "flat": 51433,
    "up2x": 183
   },
   "SKIP": {

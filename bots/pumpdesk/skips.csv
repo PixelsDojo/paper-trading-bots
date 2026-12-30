@@ -100,3 +100,4 @@ time_sast,symbol,mint,decision,reason
 2026-12-30T07:01:43+02:00,1M,3J6kHomf9dEvtcC7C24NNWWNxBJehmwjAE2h74mnpump,SKIP,"closest V-tWcmRG (chased_pump, dumped -52% within 60m) match=81 [feature twin]"
 2026-12-30T08:08:36+02:00,VOX,4nrTd7mUu6NcsQqN5J6PzXMvgzA2EsJ9LXm8s2Ywpump,WATCH,"closest V-CciLtQ (thin_holders, dumped -49% within 60m) match=78 [feature twin]"
 2026-12-30T09:09:08+02:00,PUMPWALK,8vYZeVgDukY735VDzGgyRtE93rXRCu2YkRduS8R2pump,WATCH,"closest V-CciLtQ (thin_holders, dumped -49% within 60m) match=63 [feature twin]"
+2026-12-30T09:15:08+02:00,FCR,5UrY5g47ZY71DkS8h3ikwhHFSaD3yckC316Z4AUppump,BUY,"desk: clear [closest V-Hao1AW (chased_pump, dumped -85% within 60m) match=29 [feature twin]] 5m=+0.1% buy=92% age=17.4m mcap=4704 holders=1011 rt_cost=3.75%"
