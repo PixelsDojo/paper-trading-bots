@@ -1,15 +1,27 @@
 {
- "cash": 10.529310935806885,
- "positions": {},
+ "cash": 9.529310935806885,
+ "positions": {
+  "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr": {
+   "sym": "POPCAT",
+   "qty": 38.951895267,
+   "qty_raw": 38951895267,
+   "entry_px": 0.025672691743120365,
+   "cost_usd": 1.0,
+   "entry_ts": 1798643393.710317,
+   "mark": 0.9932526871496411,
+   "peak": 0.9932526871496411,
+   "last_ok_ts": 1798643393.710317
+  }
+ },
  "day": "2026-12-30",
  "day_start_equity": 10.43823614878489,
- "day_pnl": 0.09107478702199501,
+ "day_pnl": 0.08432747417163533,
  "halted": false,
  "halt_reason": "",
  "realized_total": -0.4706890641931114,
  "start_equity": 11.0,
- "equity": 10.529311,
+ "equity": 10.522564,
  "cooldowns": {},
- "last_pass_ts": 1798642530.4919336,
+ "last_pass_ts": 1798643393.710317,
  "mode": "paper"
 }
