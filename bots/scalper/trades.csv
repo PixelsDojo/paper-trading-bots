@@ -1964,3 +1964,5 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-31T01:42:24+02:00,BUY,LINKUSDT,0.26,7.56,0.001926,0,28.4294,breakout >7.57 vol x6.2 atr 0.24% cost $1.966
 2026-12-31T01:42:25+02:00,BUY,TAOUSDT,0.012,156.91,0.001845,0,26.5446,breakout >157.06 vol x4.5 atr 0.24% cost $1.883
 2026-12-31T01:42:26+02:00,BUY,SUIUSDT,3.6,0.5501,0.001941,0,24.5623,breakout >0.5509 vol x2.5 atr 0.16% cost $1.980
+2026-12-31T01:50:59+02:00,SELL,LINKUSDT,0.26,7.55622,0.001925,-0.004834,26.525,"lock-stop +0.15% (peak 0.53%, candle replay)"
+2026-12-31T01:51:00+02:00,SELL,SUIUSDT,3.6,0.5495251,0.001939,-0.005949,28.5014,"lock-stop +0.15% (peak 0.51%, candle replay)"
