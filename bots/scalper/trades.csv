@@ -1938,3 +1938,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-30T23:36:15+02:00,BUY,ADAUSDT,16.16,0.1237,0.001959,0,28.496,breakout >0.1235 vol x5.2 atr 0.27% cost $1.999
 2026-12-30T23:40:39+02:00,BUY,XRPUSDT,2.6,0.7475,0.003809,0,26.5487,breakout >0.7485 vol x6.1 atr 0.14% cost $1.944
 2026-12-30T23:40:41+02:00,BUY,SUIUSDT,3.6,0.5406,0.001907,0,24.6007,breakout >0.5411 vol x2.6 atr 0.18% cost $1.946
+2026-12-30T23:49:28+02:00,BUY,ZECUSDT,0.002,969.44,0.0019,0,22.6599,breakout >964.56 vol x3.9 atr 0.17% cost $1.939
