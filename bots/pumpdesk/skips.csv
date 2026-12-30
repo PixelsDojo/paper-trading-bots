@@ -104,3 +104,5 @@ time_sast,symbol,mint,decision,reason
 2026-12-30T09:34:12+02:00,FCR,5UrY5g47ZY71DkS8h3ikwhHFSaD3yckC316Z4AUppump,SELL,hard stop -65.9% pnl=-0.6585
 2026-12-30T14:19:05+02:00,minds,FoEZYSAQeQmRoYrWCwQ2vpwy8ykMDxRegVoGFaWApump,WATCH,"closest V-A6bwXx (no_clear_pattern, dumped -65% within 60m) match=70 [feature twin]"
 2026-12-30T19:19:02+02:00,Neinhorn,DNMgZfE8MZCGqkubfEDDsxD9MXHL6Y7ed4j9P4jopump,SKIP,"closest V-BTo5AX (chased_pump, dumped -97% within 60m) match=85 [feature twin]"
+2026-12-30T19:48:17+02:00,memecat,3TgCtBsChAMQ5XrjoZt5YDdMBni7qwV7yoZuFVxPpump,SKIP,"closest V-3J6kHo (no_clear_pattern, dumped -73% within 60m) match=83 [feature twin]"
+2026-12-30T19:51:20+02:00,RATMM,9pzDNjm3MDJLkTSBPbUHh75g3G58G3GyNwyjJHfHnRAT,SKIP,"closest V-3J6kHo (no_clear_pattern, dumped -73% within 60m) match=83 [feature twin]"
