@@ -174,3 +174,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-30T07:52:55+02:00,BUY,TROLL-USDC,32.329979,0.03093104,0.00630,,7.5609,momentum 1h=+6.2% 5m=+1.4% 6h=+0.1% volx=1.8 buy=83% rt_cost=1.27% impact=0.00% [jupiter]
 2026-12-30T11:48:31+02:00,SELL,ANSEM-USDC,63.349302,0.01614631,0.00633,0.02286,8.5838,"trailing stop (peak +6.6%, now +2.3%) [jupiter]"
 2026-12-30T13:29:56+02:00,SELL,neet-USDC,31.701280,0.03023033,0.00635,-0.04166,9.5421,max hold 6h [jupiter]
+2026-12-30T13:59:29+02:00,SELL,TROLL-USDC,32.329979,0.03053486,0.00633,-0.01281,10.5293,max hold 6h [jupiter]
