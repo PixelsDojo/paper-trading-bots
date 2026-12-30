@@ -1,17 +1,29 @@
 {
- "cash": 10.431577517863602,
- "positions": {},
+ "cash": 9.431577517863602,
+ "positions": {
+  "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump": {
+   "sym": "Ban",
+   "qty": 12.166053,
+   "qty_raw": 12166053,
+   "entry_px": 0.08219592664934142,
+   "cost_usd": 1.0,
+   "entry_ts": 1798601143.7229831,
+   "mark": 0.9919972982053292,
+   "peak": 0.9919972982053292,
+   "last_ok_ts": 1798601143.7229831
+  }
+ },
  "day": "2026-12-30",
  "day_start_equity": 10.43823614878489,
- "day_pnl": -0.006658630921288378,
+ "day_pnl": -0.01466133271595993,
  "halted": false,
  "halt_reason": "",
  "realized_total": -0.5684224821363941,
  "start_equity": 11.0,
- "equity": 10.431578,
+ "equity": 10.423575,
  "cooldowns": {
   "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": 1798603075.522775
  },
- "last_pass_ts": 1798600264.0140285,
+ "last_pass_ts": 1798601143.7229831,
  "mode": "paper"
 }
