@@ -171,3 +171,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-30T06:09:51+02:00,BUY,ANSEM-USDC,63.349302,0.01578549,0.00618,,8.4316,momentum 1h=+4.7% 5m=+0.4% 6h=+1.5% volx=2.5 buy=58% rt_cost=1.84% impact=0.00% [jupiter]
 2026-12-30T07:23:30+02:00,SELL,Ban-USDC,12.166053,0.09282748,0.00632,0.12934,9.5609,take-profit +12.9% [jupiter]
 2026-12-30T07:23:30+02:00,BUY,neet-USDC,31.701280,0.03154447,0.00632,,8.5609,momentum 1h=+6.4% 5m=+7.2% 6h=-3.0% volx=3.5 buy=63% rt_cost=1.45% impact=0.04% [jupiter]
+2026-12-30T07:52:55+02:00,BUY,TROLL-USDC,32.329979,0.03093104,0.00630,,7.5609,momentum 1h=+6.2% 5m=+1.4% 6h=+0.1% volx=1.8 buy=83% rt_cost=1.27% impact=0.00% [jupiter]
