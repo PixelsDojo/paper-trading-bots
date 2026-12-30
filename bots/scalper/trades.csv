@@ -1867,3 +1867,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-30T04:30:43+02:00,BUY,LTCUSDT,0.05,39.6,0.00194,0,30.7884,breakout >39.55 vol x6.8 atr 0.13% cost $1.980
 2026-12-30T04:53:21+02:00,SELL,LTCUSDT,0.05,39.47,0.001934,-0.010374,32.7599,time-stop 23m -0.33%
 2026-12-30T05:06:21+02:00,BUY,TAOUSDT,0.011,181.01,0.001951,0,30.7669,breakout >180.86 vol x2.3 atr 0.17% cost $1.991
+2026-12-30T05:15:01+02:00,SELL,TAOUSDT,0.011,181.04943,0.001952,-0.003469,32.7565,"lock-stop +0.15% (peak 0.52%, candle replay)"
