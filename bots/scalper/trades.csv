@@ -1888,3 +1888,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-30T09:58:14+02:00,SELL,TAOUSDT,0.012,164.10285752,0.00193,-0.014756,32.6951,stop -0.50% (candle replay)
 2026-12-30T10:24:26+02:00,BUY,WLDUSDT,7.9,0.2518,0.001949,0,30.7039,breakout >0.2516 vol x2.2 atr 0.25% cost $1.989
 2026-12-30T10:30:56+02:00,SELL,WLDUSDT,7.9,0.25041573,0.001939,-0.014824,32.6803,stop -0.50% (candle replay)
+2026-12-30T10:48:38+02:00,BUY,ZECUSDT,0.002,958.13,0.001878,0,30.7621,breakout >952.96 vol x11.0 atr 0.14% cost $1.916
