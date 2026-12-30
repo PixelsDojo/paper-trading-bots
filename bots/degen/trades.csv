@@ -179,3 +179,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-30T18:08:21+02:00,BUY,ACT-USDC,126.428242,0.00790963,0.00627,,8.5293,momentum 1h=+12.5% 5m=+0.3% 6h=+10.3% volx=5.3 buy=62% rt_cost=1.75% impact=0.09% [jupiter]
 2026-12-30T18:37:47+02:00,SELL,ACT-USDC,126.428242,0.00724423,0.00626,-0.08412,9.4452,hard stop -8.4% [jupiter]
 2026-12-30T20:20:48+02:00,BUY,ANSEM-USDC,61.015083,0.01638939,0.00616,,8.4452,momentum 1h=+5.8% 5m=+9.1% 6h=+0.1% volx=3.6 buy=63% rt_cost=1.57% impact=0.09% [jupiter]
+2026-12-30T21:19:14+02:00,BUY,jellyjelly-USDC,36.004684,0.02777416,0.00615,,7.4452,momentum 1h=+4.3% 5m=+0.5% 6h=+5.4% volx=1.8 buy=63% rt_cost=1.72% impact=0.00% [jupiter]
