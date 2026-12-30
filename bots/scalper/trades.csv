@@ -1958,3 +1958,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-31T01:16:17+02:00,BUY,ZECUSDT,0.002,986.17,0.001933,0,28.3975,breakout >984.75 vol x2.6 atr 0.14% cost $1.972
 2026-12-31T01:20:29+02:00,SELL,WLDUSDT,7.8,0.258048,0.001973,0.012045,30.4083,take-profit +0.80% (candle replay)
 2026-12-31T01:20:35+02:00,BUY,ENAUSDT,15.72,0.1272,0.00196,0,28.4067,breakout >0.127 vol x2.0 atr 0.33% cost $2.000
+2026-12-31T01:25:09+02:00,SELL,ZECUSDT,0.002,980.45,0.001922,-0.015295,30.3657,stop -0.58%
