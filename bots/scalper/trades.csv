@@ -2004,3 +2004,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-31T05:40:47+02:00,BUY,ZECUSDT,0.002,988.95,0.001938,0,28.4136,breakout >991.66 vol x2.8 atr 0.12% cost $1.978
 2026-12-31T05:54:10+02:00,SELL,ZECUSDT,0.002,996.8616,0.001954,0.011931,30.4054,take-profit +0.80% (candle replay)
 2026-12-31T06:03:15+02:00,SELL,LINKUSDT,0.25,7.85,0.001923,-0.003846,32.3659,time-stop 22m +0.00%
+2026-12-31T06:07:56+02:00,BUY,LTCUSDT,0.048,41.01,0.001929,0,30.3955,breakout >40.98 vol x2.2 atr 0.12% cost $1.968
