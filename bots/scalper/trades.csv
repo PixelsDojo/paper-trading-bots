@@ -1970,3 +1970,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-31T01:59:50+02:00,SELL,SOLUSDT,0.033,60.04996,0.001942,-0.005537,28.5689,"lock-stop +0.15% (peak 0.55%, candle replay)"
 2026-12-31T02:04:04+02:00,SELL,TAOUSDT,0.012,156.89,0.001845,-0.00393,30.4498,time-stop 22m -0.01%
 2026-12-31T02:17:07+02:00,SELL,ETHUSDT,0.0012,1600.78,0.001883,0.006913,32.3688,time-stop 22m +0.56%
+2026-12-31T02:21:27+02:00,BUY,LINKUSDT,0.26,7.66,0.001952,0,30.3753,breakout >7.64 vol x2.4 atr 0.18% cost $1.992
