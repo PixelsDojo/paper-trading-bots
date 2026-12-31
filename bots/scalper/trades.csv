@@ -2000,3 +2000,5 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-31T04:22:07+02:00,BUY,ZECUSDT,0.002,997.88,0.001956,0,28.3731,breakout >996.26 vol x2.5 atr 0.16% cost $1.996
 2026-12-31T04:35:25+02:00,SELL,ZECUSDT,0.002,996.651425,0.001953,-0.006366,30.3645,"lock-stop +0.15% (peak 0.51%, candle replay)"
 2026-12-31T04:44:30+02:00,SELL,SUIUSDT,3.5,0.5701,0.001955,-0.006013,32.3579,time-stop 22m -0.11%
+2026-12-31T05:40:46+02:00,BUY,LINKUSDT,0.25,7.85,0.001923,0,30.3934,breakout >7.83 vol x3.2 atr 0.21% cost $1.962
+2026-12-31T05:40:47+02:00,BUY,ZECUSDT,0.002,988.95,0.001938,0,28.4136,breakout >991.66 vol x2.8 atr 0.12% cost $1.978
