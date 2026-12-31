@@ -2061,3 +2061,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-31T14:39:53+02:00,BUY,SOLUSDT,0.032,62.14,0.001949,0,26.2766,breakout >62.1 vol x2.8 atr 0.12% cost $1.988
 2026-12-31T14:48:28+02:00,SELL,LTCUSDT,0.047,41.5702045,0.001915,-0.01464,28.2285,stop -0.50% (candle replay)
 2026-12-31T14:52:55+02:00,SELL,SOLUSDT,0.032,62.63712,0.001964,0.011995,30.231,take-profit +0.80% (candle replay)
+2026-12-31T14:57:12+02:00,SELL,SUIUSDT,3.4,0.5736,0.001911,0.002304,32.1793,time-stop 22m +0.31%
