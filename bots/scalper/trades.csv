@@ -2089,3 +2089,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-31T23:24:39+02:00,BUY,SUIUSDT,3.6,0.5534,0.001952,0,30.1392,breakout >0.5506 vol x3.6 atr 0.13% cost $1.992
 2026-12-31T23:24:40+02:00,BUY,AVAXUSDT,0.36,5.532,0.001952,0,28.1458,breakout >5.513 vol x2.3 atr 0.13% cost $1.992
 2026-12-31T23:37:46+02:00,BUY,LTCUSDT,0.049,40.08,0.001925,0,26.1799,breakout >40.03 vol x3.2 atr 0.15% cost $1.964
+2026-12-31T23:42:10+02:00,BUY,TAOUSDT,0.012,157.9,0.001857,0,24.2833,breakout >157.76 vol x4.9 atr 0.13% cost $1.895
