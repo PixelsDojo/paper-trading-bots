@@ -185,3 +185,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-31T02:24:21+02:00,SELL,ANSEM-USDC,61.015083,0.01793814,0.00636,0.09450,8.5144,max hold 6h [jupiter]
 2026-12-31T03:23:02+02:00,SELL,jellyjelly-USDC,36.004684,0.02992704,0.00649,0.07751,9.5919,max hold 6h [jupiter]
 2026-12-31T06:23:25+02:00,SELL,neet-USDC,31.650638,0.03404431,0.00643,0.07752,10.6694,max hold 6h [jupiter]
+2026-12-31T11:44:46+02:00,BUY,BIRB-USDC,11.434494,0.08745468,0.00635,,9.6694,momentum 1h=+6.8% 5m=+3.8% 6h=+4.3% volx=2.5 buy=56% rt_cost=1.29% impact=0.00% [jupiter]
