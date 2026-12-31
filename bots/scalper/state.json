@@ -1,22 +1,13 @@
 {
- "cash": 30.200679097726358,
- "positions": {
-  "WLDUSDT": {
-   "qty": 7.8,
-   "entry": 0.2556,
-   "entry_fee": 0.0019538064,
-   "time": "2026-12-31T13:47:25+02:00",
-   "t0": 1798717645.3361871,
-   "peak": 0.0
-  }
- },
+ "cash": 32.18383369972636,
+ "positions": {},
  "day": "2026-12-31",
  "day_start_equity": 32.41331774112312,
- "day_pnl": -0.2170048369967551,
- "consec_losses": 6,
+ "day_pnl": -0.22948404139675502,
+ "consec_losses": 7,
  "halted": false,
  "halt_reason": "",
- "realized_total": -7.323687095873701,
+ "realized_total": -7.3361663002737005,
  "start_equity": 39.52,
  "cooldowns": {
   "ZECUSDT": 1798715102.455305,
@@ -32,7 +23,7 @@
   "ONDOUSDT": 1798150130.9494433,
   "OKBUSDT": 1798555503.2486753,
   "ANTXUSDT": 1796857784.328714,
-  "WLDUSDT": 1798707829.7816932,
+  "WLDUSDT": 1798719557.694911,
   "LINKUSDT": 1798690395.9905746,
   "BTWUSDT": 1797084165.6699755,
   "ASTERUSDT": 1797359901.175766,
