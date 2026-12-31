@@ -2084,3 +2084,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-31T21:22:37+02:00,SELL,OKBUSDT,0.022,91.03,0.001963,0.006865,32.1278,time-stop 22m +0.54%
 2026-12-31T21:31:28+02:00,BUY,WLDUSDT,8.7,0.2291,0.001953,0,30.1327,breakout >0.2292 vol x3.7 atr 0.25% cost $1.993
 2026-12-31T21:40:09+02:00,SELL,WLDUSDT,8.7,0.2309328,0.001969,0.012023,32.1398,take-profit +0.80% (candle replay)
+2026-12-31T23:07:21+02:00,BUY,TAOUSDT,0.012,155.81,0.001832,0,30.2683,breakout >155.66 vol x2.2 atr 0.12% cost $1.870
