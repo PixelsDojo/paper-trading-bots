@@ -1,29 +1,18 @@
 {
- "cash": 9.592631549710067,
- "positions": {
-  "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": {
-   "sym": "BIRB",
-   "qty": 11.434494,
-   "qty_raw": 11434494,
-   "entry_px": 0.08745467879907934,
-   "cost_usd": 1.0,
-   "entry_ts": 1798710286.0057619,
-   "mark": 0.9629239835778097,
-   "peak": 1.0235346668997487,
-   "last_ok_ts": 1798731848.7129629
-  }
- },
+ "cash": 10.55161655939429,
+ "positions": {},
  "day": "2026-12-31",
  "day_start_equity": 10.542925680671312,
- "day_pnl": 0.012629852616564463,
+ "day_pnl": 0.008690878722978468,
  "halted": false,
  "halt_reason": "",
- "realized_total": -0.4073684502899282,
+ "realized_total": -0.44838344060570445,
  "start_equity": 11.0,
- "equity": 10.555556,
+ "equity": 10.551617,
  "cooldowns": {
-  "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk": 1798738168.2601483
+  "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk": 1798738168.2601483,
+  "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": 1798739930.8847125
  },
- "last_pass_ts": 1798731848.7129629,
+ "last_pass_ts": 1798732730.8847125,
  "mode": "paper"
 }
