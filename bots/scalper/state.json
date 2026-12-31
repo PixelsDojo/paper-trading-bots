@@ -1,25 +1,16 @@
 {
- "cash": 31.21701921063459,
- "positions": {
-  "ZECUSDT": {
-   "qty": 0.001,
-   "entry": 1049.88,
-   "entry_fee": 0.0010288824000000002,
-   "time": "2026-12-31T11:37:32+02:00",
-   "t0": 1798709852.607597,
-   "peak": 0.0
-  }
- },
+ "cash": 32.26010426921558,
+ "positions": {},
  "day": "2026-12-31",
  "day_start_equity": 32.41331774112312,
- "day_pnl": -0.14538964808852908,
- "consec_losses": 7,
+ "day_pnl": -0.15321347190753495,
+ "consec_losses": 8,
  "halted": false,
  "halt_reason": "",
- "realized_total": -7.252071906965474,
+ "realized_total": -7.25989573078448,
  "start_equity": 39.52,
  "cooldowns": {
-  "ZECUSDT": 1798703390.9271836,
+  "ZECUSDT": 1798710718.0934875,
   "SOLUSDT": 1798680252.4236505,
   "SUIUSDT": 1798685670.9990463,
   "BCHUSDT": 1798190657.3839984,
