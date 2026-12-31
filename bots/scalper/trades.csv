@@ -1980,3 +1980,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-31T02:38:54+02:00,SELL,ETHUSDT,0.0012,1627.83936,0.001914,0.01169,24.5612,take-profit +0.80% (candle replay)
 2026-12-31T02:38:55+02:00,SELL,XRPUSDT,2.6,0.76416283,0.003894,-0.005801,26.5442,"lock-stop +0.15% (peak 0.60%, candle replay)"
 2026-12-31T02:38:58+02:00,SELL,SOLUSDT,0.032,61.04,0.001914,-0.002547,28.4955,lock-stop +0.07% (peak 0.61%)
+2026-12-31T02:47:58+02:00,SELL,TAOUSDT,0.012,158.59,0.001865,-0.002769,30.3967,time-stop 22m +0.05%
