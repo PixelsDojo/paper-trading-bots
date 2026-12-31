@@ -9,9 +9,7 @@
  "realized_total": -0.33056950413963204,
  "start_equity": 11.0,
  "equity": 10.66943,
- "cooldowns": {
-  "Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump": 1798698204.9649765
- },
- "last_pass_ts": 1798697939.0130925,
+ "cooldowns": {},
+ "last_pass_ts": 1798698806.4600337,
  "mode": "paper"
 }
