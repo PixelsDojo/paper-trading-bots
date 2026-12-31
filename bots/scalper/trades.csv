@@ -2037,3 +2037,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2026-12-31T11:46:15+02:00,BUY,TAOUSDT,0.012,154.81,0.001821,0,30.4006,breakout >154.45 vol x3.7 atr 0.16% cost $1.858
 2026-12-31T11:55:02+02:00,BUY,AVAXUSDT,0.35,5.695,0.001953,0,28.4054,breakout >5.683 vol x2.2 atr 0.13% cost $1.993
 2026-12-31T12:03:38+02:00,SELL,TAOUSDT,0.012,154.572675,0.001818,-0.006486,30.2584,"lock-stop +0.15% (peak 0.55%, candle replay)"
+2026-12-31T12:16:48+02:00,SELL,AVAXUSDT,0.35,5.681,0.001949,-0.008802,32.2448,time-stop 22m -0.25%
