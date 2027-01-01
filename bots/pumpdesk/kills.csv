@@ -1551,3 +1551,4 @@ time_sast,kills_json
 2027-01-01T04:25:24+02:00,"{""thin_liquidity"": 1}"
 2027-01-01T04:55:28+02:00,"{""few_holders"": 1, ""thin_liquidity"": 13}"
 2027-01-01T05:05:07+02:00,"{""few_holders"": 11, ""thin_liquidity"": 55}"
+2027-01-01T05:14:52+02:00,"{""few_holders"": 14, ""serial_dev"": 1, ""thin_liquidity"": 87, ""top10_concentrated"": 1}"
