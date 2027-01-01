@@ -1,15 +1,27 @@
 {
- "cash": 10.55161655939429,
- "positions": {},
+ "cash": 9.55161655939429,
+ "positions": {
+  "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": {
+   "sym": "TROLL",
+   "qty": 35.40797,
+   "qty_raw": 35407970,
+   "entry_px": 0.02824222908006305,
+   "cost_usd": 1.0,
+   "entry_ts": 1798766331.2768,
+   "mark": 0.9913503684787697,
+   "peak": 0.9913503684787697,
+   "last_ok_ts": 1798766331.2768
+  }
+ },
  "day": "2027-01-01",
  "day_start_equity": 10.55161655939429,
- "day_pnl": 0.0,
+ "day_pnl": -0.008649631521230106,
  "halted": false,
  "halt_reason": "",
  "realized_total": -0.44838344060570445,
  "start_equity": 11.0,
- "equity": 10.551617,
+ "equity": 10.542967,
  "cooldowns": {},
- "last_pass_ts": 1798766165.371415,
+ "last_pass_ts": 1798766331.2768,
  "mode": "paper"
 }
