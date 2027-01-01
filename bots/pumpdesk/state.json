@@ -1,24 +1,26 @@
 {
- "cash": 9.909065276930239,
+ "cash": 9.822762095890505,
  "positions": {},
  "day": "2027-01-01",
  "day_start_equity": 9.909065276930239,
- "day_pnl": 0.0,
+ "day_pnl": -0.08630318103973345,
  "halted": false,
  "halt_reason": "",
- "realized_total": -1.090934723069761,
+ "realized_total": -1.1772379041094938,
  "start_equity": 11.0,
- "equity": 9.909065,
- "cooldowns": {},
- "last_pass_ts": 1798811172.86581,
+ "equity": 9.822762,
+ "cooldowns": {
+  "21EBsA6ujJc49hcDXorqi4h8rzCaAEyR8sJt6shgpump": 1798813379.1284688
+ },
+ "last_pass_ts": 1798811732.36772,
  "mode": "paper",
- "loss_streak": 2,
- "pause_until": 0,
+ "loss_streak": 0,
+ "pause_until": 1798813379.1284688,
  "last_loss_ids": [],
  "stats": {
   "KILL": {
    "dumped": 4107,
-   "flat": 61207,
+   "flat": 61261,
    "up2x": 213
   },
   "SKIP": {

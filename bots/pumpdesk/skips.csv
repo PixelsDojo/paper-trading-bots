@@ -120,3 +120,5 @@ time_sast,symbol,mint,decision,reason
 2027-01-01T04:12:12+02:00,Pumpdrop,GZBVzYMBoZJ3D71fe7vn3fa1R9i4yhuGir4a1Hx7pump,WATCH,"closest V-GMrFn8 (thin_holders, dumped -71% within 60m) match=76 [feature twin]"
 2027-01-01T12:48:26+02:00,LAYER,GjeZxGPSa53ReRkbQumToTcVJbWW51hWrgewrXWRpump,SKIP,"closest V-9pzDNj (no_clear_pattern, dumped -75% within 60m) match=92 [feature twin]"
 2027-01-01T13:39:58+02:00,SSP,Avn8xi7uKaASfmeduDMCo9woZRXfNVqCMQ7iQ3n8pump,WATCH,"closest V-2osB66 (chased_pump, dumped -79% within 60m) match=69 [feature twin]"
+2027-01-01T15:52:29+02:00,Skynet,21EBsA6ujJc49hcDXorqi4h8rzCaAEyR8sJt6shgpump,BUY,"desk: clear [closest V-CKoxbu (chased_pump, dumped -75% within 60m) match=50 [feature twin]] 5m=+11.4% buy=58% age=10.5m mcap=5702 holders=1203 rt_cost=3.80%"
+2027-01-01T15:52:59+02:00,Skynet,21EBsA6ujJc49hcDXorqi4h8rzCaAEyR8sJt6shgpump,SELL,hard stop -8.6% pnl=-0.0863
