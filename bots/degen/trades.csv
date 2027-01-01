@@ -196,3 +196,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2027-01-01T09:21:15+02:00,SELL,TROLL-USDC,35.407970,0.02788660,0.00631,-0.01259,9.5342,max hold 6h [jupiter]
 2027-01-01T10:05:15+02:00,BUY,Fartcoin-USDC,15.663135,0.06384418,0.00632,,8.5342,momentum 1h=+5.0% 5m=+0.7% 6h=+7.0% volx=3.9 buy=80% rt_cost=1.27% impact=0.00% [jupiter]
 2027-01-01T10:48:37+02:00,BUY,arc-USDC,34.270467,0.02917964,0.00632,,7.5342,momentum 1h=+4.4% 5m=+1.1% 6h=+3.9% volx=4.3 buy=70% rt_cost=1.46% impact=0.00% [jupiter]
+2027-01-01T14:43:36+02:00,SELL,ANSEM-USDC,60.047339,0.01626172,0.00637,-0.02353,8.5106,max hold 6h [jupiter]
