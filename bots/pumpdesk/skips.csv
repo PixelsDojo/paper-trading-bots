@@ -116,3 +116,4 @@ time_sast,symbol,mint,decision,reason
 2026-12-31T17:10:51+02:00,SETI,CnJRuVQacTp2cz3p2wGu9DNtoHQWRGWMbij3w5w5pump,SKIP,"closest V-FVQ5vP (no_clear_pattern, dumped -71% within 60m) match=93 [feature twin]"
 2026-12-31T19:03:17+02:00,BLOODIFY,H4qhtRkndzrqMuoWoBA9tNfTKKCbcSQciWZjg4D4pump,SKIP,"closest V-97vm32 (thin_holders, dumped -67% within 60m) match=80 [feature twin]"
 2026-12-31T23:53:26+02:00,INFLATE,CFmS7QsHz5PVoqutAmPVyKN9bMPWjHytsrrsWv3Epump,WATCH,"closest V-Z2R1JK (serial_dev, dumped -41% within 60m) match=67 [feature twin]"
+2027-01-01T01:58:56+02:00,faucet,HGUoSEqadTF4wsG5AasR2akdqduuPyV2z4k4ZMvdpump,WATCH,"closest V-5xNcFo (chased_pump, dumped -62% within 60m) match=78 [feature twin]"
