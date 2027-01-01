@@ -8,9 +8,9 @@
    "entry_px": 0.030964796046272655,
    "cost_usd": 1.0,
    "entry_ts": 1798808269.5064468,
-   "mark": 1.034941985076077,
-   "peak": 1.034941985076077,
-   "last_ok_ts": 1798819588.9230871
+   "mark": 1.1123085388040672,
+   "peak": 1.1123085388040672,
+   "last_ok_ts": 1798820477.4770522
   },
   "ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82": {
    "sym": "BOME",
@@ -19,22 +19,22 @@
    "entry_px": 0.00045276554346419817,
    "cost_usd": 1.0,
    "entry_ts": 1798811744.6503942,
-   "mark": 0.970975985076077,
+   "mark": 0.9783685388040673,
    "peak": 0.9972174201393372,
-   "last_ok_ts": 1798819588.9230871
+   "last_ok_ts": 1798820477.4770522
   }
  },
  "day": "2027-01-01",
  "day_start_equity": 10.55161655939429,
- "day_pnl": 0.06994096362912039,
+ "day_pnl": 0.15470007108510053,
  "halted": false,
  "halt_reason": "",
  "realized_total": -0.3843604471287395,
  "start_equity": 11.0,
- "equity": 10.621558,
+ "equity": 10.706317,
  "cooldowns": {
   "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump": 1798822424.399414
  },
- "last_pass_ts": 1798819588.9230871,
+ "last_pass_ts": 1798820477.4770522,
  "mode": "paper"
 }
