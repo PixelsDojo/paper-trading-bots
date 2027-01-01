@@ -12,7 +12,7 @@
  "cooldowns": {
   "21EBsA6ujJc49hcDXorqi4h8rzCaAEyR8sJt6shgpump": 1798813379.1284688
  },
- "last_pass_ts": 1798811732.36772,
+ "last_pass_ts": 1798812330.304347,
  "mode": "paper",
  "loss_streak": 0,
  "pause_until": 1798813379.1284688,
@@ -20,8 +20,8 @@
  "stats": {
   "KILL": {
    "dumped": 4107,
-   "flat": 61261,
-   "up2x": 213
+   "flat": 61309,
+   "up2x": 214
   },
   "SKIP": {
    "dumped": 28,
