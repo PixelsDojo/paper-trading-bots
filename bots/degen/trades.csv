@@ -194,3 +194,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2027-01-01T06:56:19+02:00,SELL,Ban-USDC,10.424374,0.09546359,0.00629,-0.00485,9.5468,"trailing stop (peak +9.7%, now -0.5%) [jupiter]"
 2027-01-01T08:37:28+02:00,BUY,ANSEM-USDC,60.047339,0.01665353,0.00631,,8.5468,momentum 1h=+4.7% 5m=+0.5% 6h=+4.8% volx=3.0 buy=58% rt_cost=1.78% impact=0.30% [jupiter]
 2027-01-01T09:21:15+02:00,SELL,TROLL-USDC,35.407970,0.02788660,0.00631,-0.01259,9.5342,max hold 6h [jupiter]
+2027-01-01T10:05:15+02:00,BUY,Fartcoin-USDC,15.663135,0.06384418,0.00632,,8.5342,momentum 1h=+5.0% 5m=+0.7% 6h=+7.0% volx=3.9 buy=80% rt_cost=1.27% impact=0.00% [jupiter]
