@@ -10,10 +10,9 @@
  "start_equity": 11.0,
  "equity": 10.581205,
  "cooldowns": {
-  "ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82": 1798841330.4812846,
   "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump": 1798843945.5439973,
   "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1798845688.9115732
  },
- "last_pass_ts": 1798841130.1393678,
+ "last_pass_ts": 1798842010.6207635,
  "mode": "paper"
 }
