@@ -206,3 +206,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2027-01-01T22:08:50+02:00,SELL,BOME-USDC,2208.648636,0.00044096,0.00638,-0.02608,9.6468,max hold 6h [jupiter]
 2027-01-01T22:52:25+02:00,SELL,Ban-USDC,8.230669,0.12179456,0.00636,0.00245,10.6493,"trailing stop (peak +5.6%, now +0.2%) [jupiter]"
 2027-01-01T23:06:49+02:00,BUY,VINE-USDC,113.639167,0.00879978,0.00633,,9.6493,momentum 1h=+24.3% 5m=+6.8% 6h=+25.3% volx=5.4 buy=73% rt_cost=1.77% impact=0.40% [jupiter]
+2027-01-01T23:21:29+02:00,SELL,VINE-USDC,113.639167,0.00820081,0.00623,-0.06807,10.5812,hard stop -6.8% [jupiter]
