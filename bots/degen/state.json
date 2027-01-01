@@ -8,9 +8,9 @@
    "entry_px": 0.016653527311176936,
    "cost_usd": 1.0,
    "entry_ts": 1798785448.271492,
-   "mark": 0.9799009163395679,
+   "mark": 0.9805793160064026,
    "peak": 0.9885204260882235,
-   "last_ok_ts": 1798803057.0071719
+   "last_ok_ts": 1798803925.2510524
   },
   "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump": {
    "sym": "Fartcoin",
@@ -19,9 +19,9 @@
    "entry_px": 0.06384417934213042,
    "cost_usd": 1.0,
    "entry_ts": 1798790715.1279438,
-   "mark": 1.0342299163395678,
-   "peak": 1.0342299163395678,
-   "last_ok_ts": 1798803057.0071719
+   "mark": 1.0542363160064026,
+   "peak": 1.0542363160064026,
+   "last_ok_ts": 1798803925.2510524
   },
   "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump": {
    "sym": "arc",
@@ -30,20 +30,20 @@
    "entry_px": 0.029179643218751588,
    "cost_usd": 1.0,
    "entry_ts": 1798793317.7982295,
-   "mark": 0.9775339163395679,
+   "mark": 0.9781423160064026,
    "peak": 0.9988499137054936,
-   "last_ok_ts": 1798803057.0071719
+   "last_ok_ts": 1798803925.2510524
   }
  },
  "day": "2027-01-01",
  "day_start_equity": 10.55161655939429,
- "day_pnl": -0.02577899130118766,
+ "day_pnl": -0.004485792300682689,
  "halted": false,
  "halt_reason": "",
  "realized_total": -0.4658271809255954,
  "start_equity": 11.0,
- "equity": 10.525838,
+ "equity": 10.547131,
  "cooldowns": {},
- "last_pass_ts": 1798803057.0071719,
+ "last_pass_ts": 1798803925.2510524,
  "mode": "paper"
 }
