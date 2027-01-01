@@ -1,22 +1,13 @@
 {
- "cash": 30.07672387280933,
- "positions": {
-  "ENAUSDT": {
-   "qty": 15.5,
-   "entry": 0.129,
-   "entry_fee": 0.00195951,
-   "time": "2027-01-01T13:16:22+02:00",
-   "t0": 1798802182.5884895,
-   "peak": 0.0
-  }
- },
+ "cash": 32.07426436280933,
+ "positions": {},
  "day": "2027-01-01",
  "day_start_equity": 32.116362933476374,
- "day_pnl": -0.03817955066704531,
- "consec_losses": 2,
+ "day_pnl": -0.04209857066704531,
+ "consec_losses": 3,
  "halted": false,
  "halt_reason": "",
- "realized_total": -7.441816617190733,
+ "realized_total": -7.445735637190733,
  "start_equity": 39.52,
  "cooldowns": {
   "ZECUSDT": 1798786148.0432456,
@@ -38,7 +29,7 @@
   "ASTERUSDT": 1797359901.175766,
   "XDCUSDT": 1797871953.3918314,
   "QNTUSDT": 1798195093.3991394,
-  "ENAUSDT": 1798770519.7122207,
+  "ENAUSDT": 1798803040.5209281,
   "ADAUSDT": 1798715106.9609492
  }
 }
