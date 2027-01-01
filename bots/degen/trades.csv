@@ -198,3 +198,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2027-01-01T10:48:37+02:00,BUY,arc-USDC,34.270467,0.02917964,0.00632,,7.5342,momentum 1h=+4.4% 5m=+1.1% 6h=+3.9% volx=4.3 buy=70% rt_cost=1.46% impact=0.00% [jupiter]
 2027-01-01T14:43:36+02:00,SELL,ANSEM-USDC,60.047339,0.01626172,0.00637,-0.02353,8.5106,max hold 6h [jupiter]
 2027-01-01T14:57:49+02:00,BUY,POPCAT-USDC,32.294739,0.03096480,0.00637,,7.5106,momentum 1h=+5.0% 5m=+1.9% 6h=+21.1% volx=3.3 buy=55% rt_cost=1.37% impact=0.25% [jupiter]
+2027-01-01T15:41:14+02:00,SELL,Fartcoin-USDC,15.663135,0.07253960,0.00640,0.13620,8.6468,take-profit +13.6% [jupiter]
