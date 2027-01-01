@@ -8,9 +8,9 @@
    "entry_px": 0.02824222908006305,
    "cost_usd": 1.0,
    "entry_ts": 1798766331.2768,
-   "mark": 1.018822705044475,
+   "mark": 1.0169509496017202,
    "peak": 1.018822705044475,
-   "last_ok_ts": 1798775873.6234136
+   "last_ok_ts": 1798776752.557954
   },
   "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump": {
    "sym": "Ban",
@@ -19,20 +19,20 @@
    "entry_px": 0.09592902173310358,
    "cost_usd": 1.0,
    "entry_ts": 1798771531.8896568,
-   "mark": 1.038915705044475,
+   "mark": 1.05065094960172,
    "peak": 1.0678440685568173,
-   "last_ok_ts": 1798775873.6234136
+   "last_ok_ts": 1798776752.557954
   }
  },
  "day": "2027-01-01",
  "day_start_equity": 10.55161655939429,
- "day_pnl": 0.057738410088949976,
+ "day_pnl": 0.0676018992034404,
  "halted": false,
  "halt_reason": "",
  "realized_total": -0.44838344060570445,
  "start_equity": 11.0,
- "equity": 10.609355,
+ "equity": 10.619218,
  "cooldowns": {},
- "last_pass_ts": 1798775873.6234136,
+ "last_pass_ts": 1798776752.557954,
  "mode": "paper"
 }
