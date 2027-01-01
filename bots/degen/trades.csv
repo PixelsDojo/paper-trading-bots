@@ -200,3 +200,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2027-01-01T14:57:49+02:00,BUY,POPCAT-USDC,32.294739,0.03096480,0.00637,,7.5106,momentum 1h=+5.0% 5m=+1.9% 6h=+21.1% volx=3.3 buy=55% rt_cost=1.37% impact=0.25% [jupiter]
 2027-01-01T15:41:14+02:00,SELL,Fartcoin-USDC,15.663135,0.07253960,0.00640,0.13620,8.6468,take-profit +13.6% [jupiter]
 2027-01-01T15:55:45+02:00,BUY,BOME-USDC,2208.648636,0.00045277,0.00640,,7.6468,momentum 1h=+4.4% 5m=+0.6% 6h=+4.5% volx=4.8 buy=77% rt_cost=1.49% impact=0.00% [jupiter]
+2027-01-01T16:53:44+02:00,SELL,arc-USDC,34.270467,0.02826913,0.00634,-0.03120,8.6156,max hold 6h [jupiter]
