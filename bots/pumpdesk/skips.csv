@@ -125,3 +125,4 @@ time_sast,symbol,mint,decision,reason
 2027-01-01T17:03:14+02:00,CASINO,7DDECbHmN3qeQaZymgzNXXtDjqRqLmANZPhkkUo5pump,SKIP,"closest V-AyWPaU (no_clear_pattern, dumped -70% within 60m) match=84 [feature twin]"
 2027-01-01T17:09:47+02:00,ROM,4vRQKSNoVnr3gtisJEN5zgHawCkSQXday242LeFBpump,SKIP,"closest V-9pzDNj (no_clear_pattern, dumped -75% within 60m) match=86 [feature twin]"
 2027-01-01T21:21:04+02:00,1000,8DY8qgAMNQxWKGYNZpNJEBQKZxVRZLsTsCjiKXaxpump,SKIP,"closest V-GMrFn8 (thin_holders, dumped -71% within 60m) match=80 [feature twin]"
+2027-01-02T13:13:22+02:00,SAT,3MxStizhTp8xGfDXrYmea962p35WfbkTCNuVdHenETCH,SKIP,"closest V-9pzDNj (no_clear_pattern, dumped -75% within 60m) match=85 [feature twin]"
