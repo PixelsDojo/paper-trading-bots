@@ -2134,3 +2134,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2027-01-02T02:12:02+02:00,SELL,LTCUSDT,0.05,39.0640582,0.001914,-0.014636,32.0172,stop -0.50% (candle replay)
 2027-01-02T03:08:30+02:00,BUY,AVAXUSDT,0.37,5.36,0.001944,0,30.0321,breakout >5.35 vol x3.6 atr 0.13% cost $1.983
 2027-01-02T03:08:31+02:00,BUY,SUIUSDT,3.7,0.5313,0.001926,0,28.0643,breakout >0.5303 vol x2.2 atr 0.15% cost $1.966
+2027-01-02T03:17:13+02:00,SELL,SUIUSDT,3.7,0.5283357,0.001916,-0.01481,30.0173,stop -0.50% (candle replay)
