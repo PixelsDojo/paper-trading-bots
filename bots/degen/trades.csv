@@ -214,3 +214,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2027-01-02T09:39:36+02:00,BUY,Ban-USDC,7.089607,0.14105154,0.00602,,7.5961,momentum 1h=+11.1% 5m=+1.1% 6h=+15.0% volx=1.9 buy=60% rt_cost=1.70% impact=0.00% [jupiter]
 2027-01-02T10:23:47+02:00,SELL,Ban-USDC,7.089607,0.17508490,0.00603,0.24128,8.8374,take-profit +24.1% [jupiter]
 2027-01-02T10:38:30+02:00,SELL,arc-USDC,36.073970,0.02640393,0.00602,-0.04751,9.7899,max hold 6h [jupiter]
+2027-01-02T15:03:41+02:00,SELL,jellyjelly-USDC,31.622340,0.03098412,0.00604,-0.02021,10.7697,max hold 6h [jupiter]
