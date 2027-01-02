@@ -2141,3 +2141,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2027-01-02T04:06:00+02:00,BUY,ZECUSDT,0.002,987.65,0.001936,0,30.0155,breakout >987.67 vol x2.8 atr 0.14% cost $1.975
 2027-01-02T04:10:18+02:00,BUY,LTCUSDT,0.051,38.95,0.001947,0,28.0271,breakout >38.92 vol x3.0 atr 0.13% cost $1.986
 2027-01-02T04:14:38+02:00,SELL,ZECUSDT,0.002,982.22039412,0.001925,-0.01472,29.9896,stop -0.50% (candle replay)
+2027-01-02T04:32:13+02:00,SELL,LTCUSDT,0.051,38.8,0.001939,-0.011536,31.9665,time-stop 22m -0.39%
