@@ -1,26 +1,26 @@
 {
- "built": 1798851590.450391,
- "built_sast": "2027-01-02T02:59:50+02:00",
+ "built": 1798855300.6041143,
+ "built_sast": "2027-01-02T04:01:40+02:00",
  "pairs": [
   {
    "symbol": "ETHUSDT",
-   "quote_vol": 36097395.897,
-   "spread": 0.0001,
+   "quote_vol": 36449039.095,
+   "spread": 9e-05,
    "min_qty": 0.0003,
    "min_val": 1.0,
    "step": 0.0001
   },
   {
    "symbol": "SOLUSDT",
-   "quote_vol": 20443115.252,
-   "spread": 0.00087,
+   "quote_vol": 20865535.035,
+   "spread": 0.00052,
    "min_qty": 0.008,
    "min_val": 1.0,
    "step": 0.001
   },
   {
    "symbol": "ZECUSDT",
-   "quote_vol": 8626338.089,
+   "quote_vol": 8631466.331,
    "spread": 0.00141,
    "min_qty": 0.001,
    "min_val": 1.0,
@@ -28,7 +28,7 @@
   },
   {
    "symbol": "BNBUSDT",
-   "quote_vol": 4525937.47,
+   "quote_vol": 4448003.273,
    "spread": 0.00027,
    "min_qty": 0.0001,
    "min_val": 1.0,
@@ -36,40 +36,48 @@
   },
   {
    "symbol": "TRXUSDT",
-   "quote_vol": 4188433.064,
+   "quote_vol": 4204631.92,
    "spread": 0.0007,
    "min_qty": 2.2,
    "min_val": 1.0,
    "step": 0.1
   },
   {
+   "symbol": "XDCUSDT",
+   "quote_vol": 3325560.273,
+   "spread": 0.00045,
+   "min_qty": 22.2,
+   "min_val": 1.0,
+   "step": 0.1
+  },
+  {
    "symbol": "SUIUSDT",
-   "quote_vol": 2382371.331,
-   "spread": 0.00095,
+   "quote_vol": 2420792.471,
+   "spread": 0.00056,
    "min_qty": 0.8,
    "min_val": 1.0,
    "step": 0.1
   },
   {
    "symbol": "LTCUSDT",
-   "quote_vol": 1359847.405,
-   "spread": 0.00078,
+   "quote_vol": 1413309.451,
+   "spread": 0.00103,
    "min_qty": 0.013,
    "min_val": 1.0,
    "step": 0.001
   },
   {
    "symbol": "AVAXUSDT",
-   "quote_vol": 1304643.432,
-   "spread": 0.00094,
+   "quote_vol": 1327115.345,
+   "spread": 0.00056,
    "min_qty": 0.08,
    "min_val": 1.0,
    "step": 0.01
   },
   {
    "symbol": "TAOUSDT",
-   "quote_vol": 1252268.199,
-   "spread": 0.00083,
+   "quote_vol": 1259719.415,
+   "spread": 0.00081,
    "min_qty": 0.003,
    "min_val": 1.0,
    "step": 0.001
