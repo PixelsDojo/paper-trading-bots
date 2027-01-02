@@ -2189,3 +2189,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2027-01-02T19:51:54+02:00,BUY,AVAXUSDT,0.37,5.335,0.001934,0,25.9641,breakout >5.32 vol x3.9 atr 0.18% cost $1.974
 2027-01-02T19:56:17+02:00,BUY,SOLUSDT,0.034,57.56,0.001918,0,24.0051,breakout >57.5 vol x5.0 atr 0.14% cost $1.957
 2027-01-02T20:00:36+02:00,SELL,LINKUSDT,0.28,7.0410777,0.001932,-0.014773,25.9747,stop -0.50% (candle replay)
+2027-01-02T20:09:15+02:00,SELL,LTCUSDT,0.05,39.64464,0.001943,0.011862,27.955,take-profit +0.80% (candle replay)
