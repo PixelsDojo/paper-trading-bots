@@ -209,3 +209,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2027-01-01T23:21:29+02:00,SELL,VINE-USDC,113.639167,0.00820081,0.00623,-0.06807,10.5812,hard stop -6.8% [jupiter]
 2027-01-02T03:29:07+02:00,BUY,neet-USDC,33.414700,0.02992695,0.00609,,9.5812,momentum 1h=+4.4% 5m=+0.3% 6h=-4.5% volx=2.0 buy=79% rt_cost=1.33% impact=0.02% [jupiter]
 2027-01-02T04:27:20+02:00,BUY,arc-USDC,36.073970,0.02772082,0.00609,,8.5812,momentum 1h=+5.3% 5m=+0.2% 6h=-0.9% volx=4.1 buy=68% rt_cost=1.55% impact=0.00% [jupiter]
+2027-01-02T08:55:27+02:00,BUY,jellyjelly-USDC,31.622340,0.03162321,0.00603,,7.5812,momentum 1h=+5.8% 5m=+0.1% 6h=+4.2% volx=2.6 buy=71% rt_cost=1.71% impact=0.46% [jupiter]
