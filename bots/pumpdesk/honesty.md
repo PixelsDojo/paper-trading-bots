@@ -1,16 +1,16 @@
 # Desk honesty check (paper)
 
-Rebuilt 2027-01-02T03:37:29+02:00 SAST. Outcome = what the coin did in the 60 min after the desk judged it (dumped = down 50%+ at any point; up2x = up 100%+ at any point).
+Rebuilt 2027-01-02T03:47:15+02:00 SAST. Outcome = what the coin did in the 60 min after the desk judged it (dumped = down 50%+ at any point; up2x = up 100%+ at any point).
 A block (SKIP) is only worth something if the coin really went bad.
 
 | Desk decision | dumped | flat | up2x | total | % up2x |
 |---|---|---|---|---|---|
-| KILL | 4186 | 63323 | 237 | 67746 | 0% |
+| KILL | 4189 | 63381 | 237 | 67807 | 0% |
 | SKIP | 30 | 11 | 5 | 46 | 11% |
 | CLEAR | 3 | 7 | 2 | 12 | 17% |
 | BOUGHT | 3 | 3 | 0 | 6 | 0% |
 
-Memory: 318 loss records (virtual losses from watched coins + real paper losses). Per pattern: serial_dev 156, chased_pump 87, top10_concentrated 27, dev_holds_big 27, no_clear_pattern 15, thin_holders 3, sellers_in_control 3
-Open watch list: 447 coins. Memory needs 30 records before the desk may buy anything.
+Memory: 320 loss records (virtual losses from watched coins + real paper losses). Per pattern: serial_dev 157, chased_pump 88, top10_concentrated 27, dev_holds_big 27, no_clear_pattern 15, thin_holders 3, sellers_in_control 3
+Open watch list: 448 coins. Memory needs 30 records before the desk may buy anything.
 
 Not in this free version: GMGN bundle-in-block-0 and sniper % (needs a GMGN API key), known-rugger wallet clusters (only 'same dev wallet as a recorded loss' and 'dev launched 5+ coins').
