@@ -2198,3 +2198,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2027-01-02T20:18:07+02:00,BUY,LINKUSDT,0.28,7.1,0.001948,0,24.0613,breakout >7.08 vol x2.0 atr 0.24% cost $1.988
 2027-01-02T20:22:36+02:00,BUY,HYPEUSDT,0.02,70.274,0.001377,0,22.6545,breakout >70.23 vol x3.8 atr 0.14% cost $1.405
 2027-01-02T20:27:08+02:00,SELL,ZECUSDT,0.002,930.464535,0.001824,-0.01597,24.5136,stop -0.50% (candle replay)
+2027-01-02T20:31:10+02:00,SELL,WLDUSDT,8.8,0.22478755,0.001939,-0.005749,26.4898,"lock-stop +0.15% (peak 0.71%, candle replay)"
