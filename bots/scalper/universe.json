@@ -1,42 +1,34 @@
 {
- "built": 1798847947.9125202,
- "built_sast": "2027-01-02T01:59:07+02:00",
+ "built": 1798851590.450391,
+ "built_sast": "2027-01-02T02:59:50+02:00",
  "pairs": [
   {
    "symbol": "ETHUSDT",
-   "quote_vol": 35203814.323,
-   "spread": 3e-05,
+   "quote_vol": 36097395.897,
+   "spread": 0.0001,
    "min_qty": 0.0003,
    "min_val": 1.0,
    "step": 0.0001
   },
   {
    "symbol": "SOLUSDT",
-   "quote_vol": 18792786.511,
-   "spread": 0.00068,
+   "quote_vol": 20443115.252,
+   "spread": 0.00087,
    "min_qty": 0.008,
    "min_val": 1.0,
    "step": 0.001
   },
   {
    "symbol": "ZECUSDT",
-   "quote_vol": 8339873.833,
-   "spread": 0.00191,
+   "quote_vol": 8626338.089,
+   "spread": 0.00141,
    "min_qty": 0.001,
    "min_val": 1.0,
    "step": 0.001
   },
   {
-   "symbol": "ADAUSDT",
-   "quote_vol": 5061711.717,
-   "spread": 0.00163,
-   "min_qty": 1.0,
-   "min_val": 1.0,
-   "step": 0.01
-  },
-  {
    "symbol": "BNBUSDT",
-   "quote_vol": 4575646.85,
+   "quote_vol": 4525937.47,
    "spread": 0.00027,
    "min_qty": 0.0001,
    "min_val": 1.0,
@@ -44,7 +36,7 @@
   },
   {
    "symbol": "TRXUSDT",
-   "quote_vol": 4151629.424,
+   "quote_vol": 4188433.064,
    "spread": 0.0007,
    "min_qty": 2.2,
    "min_val": 1.0,
@@ -52,35 +44,35 @@
   },
   {
    "symbol": "SUIUSDT",
-   "quote_vol": 2238151.418,
-   "spread": 0.00093,
+   "quote_vol": 2382371.331,
+   "spread": 0.00095,
    "min_qty": 0.8,
    "min_val": 1.0,
    "step": 0.1
   },
   {
    "symbol": "LTCUSDT",
-   "quote_vol": 1248421.002,
-   "spread": 0.00102,
+   "quote_vol": 1359847.405,
+   "spread": 0.00078,
    "min_qty": 0.013,
    "min_val": 1.0,
    "step": 0.001
   },
   {
+   "symbol": "AVAXUSDT",
+   "quote_vol": 1304643.432,
+   "spread": 0.00094,
+   "min_qty": 0.08,
+   "min_val": 1.0,
+   "step": 0.01
+  },
+  {
    "symbol": "TAOUSDT",
-   "quote_vol": 1229900.712,
+   "quote_vol": 1252268.199,
    "spread": 0.00083,
    "min_qty": 0.003,
    "min_val": 1.0,
    "step": 0.001
-  },
-  {
-   "symbol": "AVAXUSDT",
-   "quote_vol": 1198559.321,
-   "spread": 0.00055,
-   "min_qty": 0.08,
-   "min_val": 1.0,
-   "step": 0.01
   }
  ]
 }
