@@ -212,3 +212,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2027-01-02T08:55:27+02:00,BUY,jellyjelly-USDC,31.622340,0.03162321,0.00603,,7.5812,momentum 1h=+5.8% 5m=+0.1% 6h=+4.2% volx=2.6 buy=71% rt_cost=1.71% impact=0.46% [jupiter]
 2027-01-02T09:39:36+02:00,SELL,neet-USDC,33.414700,0.03037372,0.00602,0.01493,8.5961,max hold 6h [jupiter]
 2027-01-02T09:39:36+02:00,BUY,Ban-USDC,7.089607,0.14105154,0.00602,,7.5961,momentum 1h=+11.1% 5m=+1.1% 6h=+15.0% volx=1.9 buy=60% rt_cost=1.70% impact=0.00% [jupiter]
+2027-01-02T10:23:47+02:00,SELL,Ban-USDC,7.089607,0.17508490,0.00603,0.24128,8.8374,take-profit +24.1% [jupiter]
