@@ -2175,3 +2175,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2027-01-02T17:49:16+02:00,BUY,ZECUSDT,0.002,903.41,0.001771,0,30.0695,breakout >896.38 vol x2.8 atr 0.21% cost $1.807
 2027-01-02T17:54:07+02:00,SELL,ZECUSDT,0.002,910.63728,0.001785,0.010899,31.889,take-profit +0.80% (candle replay)
 2027-01-02T17:54:12+02:00,BUY,ETHUSDT,0.0013,1500.5,0.001912,0,29.9365,breakout >1490.51 vol x2.0 atr 0.28% cost $1.951
+2027-01-02T17:58:30+02:00,SELL,ETHUSDT,0.0013,1492.25100125,0.001901,-0.014536,31.8745,stop -0.50% (candle replay)
