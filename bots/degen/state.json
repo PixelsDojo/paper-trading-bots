@@ -1,29 +1,18 @@
 {
- "cash": 9.769701607438693,
- "positions": {
-  "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": {
-   "sym": "VINE",
-   "qty": 128.24609,
-   "qty_raw": 128246090,
-   "entry_px": 0.0077975086803816,
-   "cost_usd": 1.0,
-   "entry_ts": 1798896760.77536,
-   "mark": 1.0567605574143657,
-   "peak": 1.0567605574143657,
-   "last_ok_ts": 1798897645.7735925
-  }
- },
+ "cash": 10.751623645167646,
+ "positions": {},
  "day": "2027-01-02",
  "day_start_equity": 10.581205049677962,
- "day_pnl": 0.24525711517509663,
+ "day_pnl": 0.17041859548968397,
  "halted": false,
  "halt_reason": "",
- "realized_total": -0.23029839256130258,
+ "realized_total": -0.24837635483234932,
  "start_equity": 11.0,
- "equity": 10.826462,
+ "equity": 10.751624,
  "cooldowns": {
-  "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump": 1798902221.5162508
+  "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump": 1798902221.5162508,
+  "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1798905729.642869
  },
- "last_pass_ts": 1798897645.7735925,
+ "last_pass_ts": 1798898529.642869,
  "mode": "paper"
 }
