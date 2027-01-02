@@ -129,3 +129,4 @@ time_sast,symbol,mint,decision,reason
 2027-01-02T14:14:44+02:00,FWD:,7DQA7pUN4vT9fXjET1E26cy9SATq97LMTXULjgSMpump,SKIP,"closest V-GsAMBQ (chased_pump, dumped +219% within 60m) match=100 [same dev wallet]"
 2027-01-02T14:53:13+02:00,Hacker,492KMhLZFd9vGpza8KRQ59tXd65Wt2yjApF1aeGopump,WATCH,"closest V-3MxSti (chased_pump, dumped -58% within 60m) match=76 [feature twin]"
 2027-01-02T15:15:37+02:00,GROKME,DZPQXuxBDDcVUsNbtKaEZ7T5HZY2LS4wVEf13hr1pump,WATCH,"closest V-2nFsF4 (serial_dev, dumped -19% within 60m) match=69 [feature twin]"
+2027-01-02T16:19:03+02:00,HYRAX,2VDLcsxhzm9M7RZCjn56A6MSetxCHquBvRTd3VNcpump,SKIP,"closest V-CciLtQ (thin_holders, dumped -49% within 60m) match=91 [feature twin]"
