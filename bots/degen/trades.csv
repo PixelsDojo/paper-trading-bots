@@ -218,3 +218,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2027-01-02T15:32:40+02:00,BUY,VINE-USDC,128.246090,0.00779751,0.00603,,9.7697,momentum 1h=+4.6% 5m=+2.9% 6h=+5.2% volx=2.0 buy=61% rt_cost=1.26% impact=0.00% [jupiter]
 2027-01-02T16:02:09+02:00,SELL,VINE-USDC,128.246090,0.00765655,0.00603,-0.01808,10.7516,"trailing stop (peak +5.7%, now -1.8%) [jupiter]"
 2027-01-02T17:16:00+02:00,BUY,ANSEM-USDC,61.372065,0.01629406,0.00598,,9.7516,momentum 1h=+6.5% 5m=+0.1% 6h=+2.9% volx=3.6 buy=66% rt_cost=1.56% impact=0.00% [jupiter]
+2027-01-02T20:06:54+02:00,BUY,USELESS-USDC,10.428926,0.09588715,0.00606,,8.7516,momentum 1h=+6.9% 5m=+0.3% 6h=+1.9% volx=2.1 buy=78% rt_cost=1.30% impact=0.00% [jupiter]
