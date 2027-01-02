@@ -131,3 +131,4 @@ time_sast,symbol,mint,decision,reason
 2027-01-02T15:15:37+02:00,GROKME,DZPQXuxBDDcVUsNbtKaEZ7T5HZY2LS4wVEf13hr1pump,WATCH,"closest V-2nFsF4 (serial_dev, dumped -19% within 60m) match=69 [feature twin]"
 2027-01-02T16:19:03+02:00,HYRAX,2VDLcsxhzm9M7RZCjn56A6MSetxCHquBvRTd3VNcpump,SKIP,"closest V-CciLtQ (thin_holders, dumped -49% within 60m) match=91 [feature twin]"
 2027-01-02T18:35:46+02:00,TITV,4uGsJsnGnpLhU3ZvvsU1HHVNsLgWM4MxQEn6ND1Mpump,SKIP,"closest T-1796952283 (no_clear_pattern, -0.068 USD, hard stop -6.8%) match=80 [feature twin]"
+2027-01-02T19:29:08+02:00,GSL,2Gvgz8V9gQoUtPwWomnJTt9aM7Wp5VkcVEmKShUepump,SKIP,"closest V-A6bwXx (no_clear_pattern, dumped -65% within 60m) match=85 [feature twin]"
