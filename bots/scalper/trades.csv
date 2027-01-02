@@ -2196,3 +2196,4 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2027-01-02T20:18:06+02:00,BUY,SUIUSDT,3.8,0.5239,0.001951,0,27.9263,breakout >0.5215 vol x2.3 atr 0.16% cost $1.991
 2027-01-02T20:18:07+02:00,BUY,ZECUSDT,0.002,936.62,0.001836,0,26.0513,breakout >933.77 vol x2.1 atr 0.24% cost $1.873
 2027-01-02T20:18:07+02:00,BUY,LINKUSDT,0.28,7.1,0.001948,0,24.0613,breakout >7.08 vol x2.0 atr 0.24% cost $1.988
+2027-01-02T20:22:36+02:00,BUY,HYPEUSDT,0.02,70.274,0.001377,0,22.6545,breakout >70.23 vol x3.8 atr 0.14% cost $1.405
