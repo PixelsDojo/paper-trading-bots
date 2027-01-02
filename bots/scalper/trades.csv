@@ -2173,3 +2173,5 @@ time_sast,action,symbol,qty,price,fee_usd,pnl_usd,cash_after,reason
 2027-01-02T15:51:13+02:00,SELL,LTCUSDT,0.051,38.950515,0.001947,-0.005399,30.0532,"lock-stop +0.15% (peak 0.54%, candle replay)"
 2027-01-02T15:55:40+02:00,SELL,ZECUSDT,0.002,913.36104103,0.00179,-0.013688,31.8781,stop -0.50% (candle replay)
 2027-01-02T17:49:16+02:00,BUY,ZECUSDT,0.002,903.41,0.001771,0,30.0695,breakout >896.38 vol x2.8 atr 0.21% cost $1.807
+2027-01-02T17:54:07+02:00,SELL,ZECUSDT,0.002,910.63728,0.001785,0.010899,31.889,take-profit +0.80% (candle replay)
+2027-01-02T17:54:12+02:00,BUY,ETHUSDT,0.0013,1500.5,0.001912,0,29.9365,breakout >1490.51 vol x2.0 atr 0.28% cost $1.951
